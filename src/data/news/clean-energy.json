@@ -1,0 +1,100 @@
+[
+  {
+    "slug": "dec-baihetan-1000mw-hydro",
+    "sector": "clean-energy",
+    "date": "2026-12-10",
+    "updatedDate": "2026-12-28",
+    "author": "DEC Hydropower Engineering Desk (DFEM)",
+    "readTime": "6 min read",
+    "image": "/images/dec/dec-hydro-1000mw.jpg",
+    "relatedProducts": ["hydro-turbines", "pumped-storage-hydro", "synchronous-condensers"],
+    "standards": ["IEC 60041", "IEC 60034", "ISO 9001:2015"],
+    "title": "1,000 MW Francis Hydro Generators: Engineering Lessons from Baihetan for Global Baseload Grids",
+    "summary": "How China Dongfang Electric Corporation (DFEM) achieved >96.7% hydraulic efficiency, zero full-load vibration, and 100% air-cooled stator reliability on the world's first 1,000 MW single-unit hydroelectric generator.",
+    "keyTakeaways": "Dongfang Electric's 1,000 MW Francis hydro turbine generator at Baihetan achieves 96.7% peak hydraulic efficiency and full-load stability across a 160–243 m head range using an 8.87 m long-short blade runner and fully air-cooled stator, cutting LCOE by up to 14% versus conventional 700 MW units.",
+    "sections": [
+      {
+        "heading": "Breaking the 1,000 MW Single-Unit Hydraulic & Structural Barrier",
+        "body": "Large river basins across South America, Africa, and Central Asia increasingly require ultra-high single-unit capacity to minimize civil cavern excavation and balance-of-plant capital cost. At Baihetan, Dongfang Electric Machinery (DFEM) engineered an 8.87-meter martensitic stainless-steel Francis runner employing an innovative 15 long + 15 short blade architecture. Computational Fluid Dynamics (CFD) optimization eliminated draft-tube pressure pulsations across partial-load operating bands (40%–100%), ensuring continuous dispatchable flexibility for grids integrating high shares of intermittent wind and solar."
+      },
+      {
+        "heading": "All-Air Cooling & Class-F/H Insulation Reliability",
+        "body": "Unlike older water-cooled gigawatt designs that introduce deionized-water leakage risks and higher O&M downtime, DEC's 1,000 MW generator relies on an advanced full-air evaporative/radial ventilation circuit paired with Sichuan Dongshu Class-F/H VPI mica-epoxy stator insulation. Operating temperatures remain well below IEC 60034 Class B rise limits under 24 kV terminal voltage, extending stator winding life beyond 40 years."
+      }
+    ],
+    "comparisonTable": {
+      "caption": "Technical Benchmark: DEC 1,000 MW Francis Unit vs Conventional 700 MW Hydro Unit",
+      "headers": ["Engineering Parameter", "DEC 1,000 MW Class (Baihetan)", "Conventional 700 MW Class"],
+      "rows": [
+        ["Single-Unit Rated Output", "1,000 MW (1,111 MVA)", "700 MW (778 MVA)"],
+        ["Peak Hydraulic Efficiency", "> 96.7% (IEC 60041 verified)", "94.8% – 95.5%"],
+        ["Runner Architecture", "8.87 m Long-Short Blade Francis", "Standard 13–15 Blade Francis"],
+        ["Generator Cooling System", "100% Full Air-Cooled (Zero Water-Leak Risk)", "Stator Water-Cooled + Air Rotor"],
+        ["Cavern Civil Volume per GW", "-18% to -22% excavation savings", "Baseline (100%)"]
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Can DEC scale its Baihetan Francis runner technology to 100 MW–500 MW international hydropower tenders?",
+        "answer": "Yes. DFEM applies the same CFD long-short blade hydraulic design and VPI insulation systems across 50 MW to 1,000 MW Francis, Pelton, Kaplan, and 10–450 MW pumped-storage hydro projects worldwide, including Ethiopia's 1,870 MW Gibe III station."
+      },
+      {
+        "question": "Why does full air cooling reduce O&M cost for utility hydropower operators?",
+        "answer": "Eliminating stator hollow-strand water cooling removes deionized water treatment plants, seal-ring leakage hazards, and unplanned winding dry-outs, cutting annual maintenance outages by up to 25%."
+      },
+      {
+        "question": "What international testing standards govern DEC hydropower equipment delivery?",
+        "answer": "All DEC hydro turbines and generators comply with IEC 60041 (hydraulic performance acceptance), IEC 60034 (rotating electrical machines), ASME/EN pressure standards, and third-party witness testing by SGS, TUV, or client owner's engineers."
+      }
+    ]
+  },
+  {
+    "slug": "dec-18mw-offshore-wind",
+    "sector": "clean-energy",
+    "date": "2026-12-18",
+    "updatedDate": "2026-12-28",
+    "author": "DEC Offshore Wind & Renewables Research",
+    "readTime": "6 min read",
+    "image": "/images/dec/dec-hero-official-wind.jpg",
+    "relatedProducts": ["wind-turbines", "wind-blade-resins", "anti-corrosion-coatings"],
+    "standards": ["IEC 61400-1 Class S", "DNV-ST-0437", "ISO 12944 C5-M / CX"],
+    "title": "18 MW–26 MW Direct-Drive Offshore Wind Platforms: Typhoon Resilience & LCOE Optimization",
+    "summary": "An engineering breakdown of DEC's 18 MW–26 MW direct-drive PMG offshore wind turbines, combining 260 m–310 m carbon-fiber rotors, Category-17 typhoon survival control, and Dongshu C5-M marine coatings.",
+    "keyTakeaways": "DEC's 18 MW–26 MW direct-drive permanent magnet offshore wind turbines generate 72–100 GWh per unit annually, survive 77 m/s super-typhoon gusts under IEC Class S, and reduce offshore foundation count by 30%+ compared to 12 MW platforms.",
+    "sections": [
+      {
+        "heading": "Why Ultra-Large Direct-Drive PMG Platforms Dominate Deepwater Offshore Economics",
+        "body": "Offshore foundation steel, monopile installation vessels, and inter-array subsea cables account for over 45% of offshore wind CAPEX. Upgrading from 10–12 MW turbines to DEC's 18 MW–26 MW direct-drive permanent magnet generator (PMG) platform reduces total turbine positions by more than 30% for a 1 GW wind farm. Eliminating the high-speed gearbox removes the #1 offshore mechanical failure point while full-power converters provide superior grid-forming fault ride-through."
+      },
+      {
+        "heading": "Integrated Blade Composites & C5-M Marine Corrosion Protection",
+        "body": "DEC's vertically integrated supply chain pairs 126 m–150 m aerodynamic blades infused with Sichuan Dongshu DNV GL certified epoxy resins and carbon-fiber pultruded spar caps (DQ230E) with ISO 12944 C5-M / CX multi-coat anti-corrosion tower systems. Active dual-redundant typhoon yaw and individual blade pitch damping keep structural loads within DNV-ST-0437 fatigue margins over a 25-year offshore design life."
+      }
+    ],
+    "comparisonTable": {
+      "caption": "1 GW Offshore Wind Farm Comparison: DEC 18–26 MW vs Legacy 12 MW Turbines",
+      "headers": ["Metric", "DEC 18 MW – 26 MW Direct-Drive", "Legacy 12 MW Geared Turbine"],
+      "rows": [
+        ["Turbines Required for 1 GW", "39 – 56 Units", "84 Units"],
+        ["Rotor Diameter", "260 m – 310 m", "220 m"],
+        ["Annual Energy Production / Unit", "72 – 100 GWh (@10 m/s)", "45 – 50 GWh (@10 m/s)"],
+        ["Extreme Gust Survival (IEC)", "77 m/s (Super-Typhoon Class S)", "57 – 70 m/s"],
+        ["Offshore BOP & Foundation CAPEX", "-22% to -28% reduction", "Baseline (100%)"]
+      ]
+    },
+    "faqs": [
+      {
+        "question": "How does DEC protect 18 MW–26 MW offshore turbines against extreme typhoons?",
+        "answer": "DEC integrates active typhoon-tracking yaw control, redundant battery-backed independent blade pitch systems, and reinforced aeroelastic carbon-fiber blades certified for 77 m/s extreme gusts under IEC 61400 Class S."
+      },
+      {
+        "question": "Are DEC offshore wind platforms available for international projects outside China?",
+        "answer": "Yes. DEC supplies IEC- and DNV-compliant onshore and offshore wind turbines globally, backed by EPC execution references including Ethiopia's Aysha Wind Farm and multi-GW utility tenders across Southeast Asia, Europe, and Latin America."
+      },
+      {
+        "question": "What maintenance advantage does direct-drive PMG offer offshore?",
+        "answer": "Removing the multi-stage gearbox eliminates gearbox oil changes, high-speed bearing wear, and heavy crane vessel replacements, significantly improving offshore availability above 98%."
+      }
+    ]
+  }
+]

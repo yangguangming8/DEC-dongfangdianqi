@@ -1,0 +1,51 @@
+[
+  {
+    "slug": "green-hydrogen-2000nm3-alkaline-vs-pem-electrolyzer",
+    "sector": "hydrogen-storage",
+    "date": "2026-12-24",
+    "updatedDate": "2026-12-29",
+    "author": "DEC Hydrogen & Energy Storage Engineering",
+    "readTime": "6 min read",
+    "image": "/images/dec/dec-hydrogen-bess.jpg",
+    "relatedProducts": ["water-electrolyzers", "battery-energy-storage", "compressed-air-storage"],
+    "standards": ["ISO 22734", "ISO 14687", "UL 9540A", "IEC 62619"],
+    "title": "2,000 Nm³/h Alkaline vs MW-Class PEM Electrolyzers: Choosing the Right Green Hydrogen Architecture",
+    "summary": "A practical engineering guide for green ammonia, green steel, and utility power-to-X developers comparing DEC's 2,000 Nm³/h pressurized alkaline stacks, MW-class PEM arrays, and hybrid BESS/CAES firming.",
+    "keyTakeaways": "Combining DEC's 2,000 Nm³/h alkaline electrolyzers (<4.3 kWh/Nm³ DC) for baseload production with MW-class PEM stacks (5%–110% dynamic load, second-level ramp) reduces levelized cost of green hydrogen (LCOH) by 18%–24% on fluctuating wind-solar projects.",
+    "sections": [
+      {
+        "heading": "Hybrid Alkaline + PEM Coupling for Direct Renewable Power-to-X",
+        "body": "Utility-scale green hydrogen and green ammonia hubs in the Middle East, North Africa, Australia, and Latin America must handle rapid solar and wind output swings without tripping downstream synthesis loops. DEC's hybrid architecture pairs high-efficiency 2,000 Nm³/h pressurized alkaline stacks (handling steady 70%–80% baseload at lowest CAPEX) with modular 1–10 MW PEM electrolyzers that absorb fast renewable ramps within seconds."
+      },
+      {
+        "heading": "Multi-Duration Storage Firming: 5 MWh Liquid-Cooled BESS & 300 MW CAES",
+        "body": "To maintain 99.999% ISO 14687 fuel-cell-grade hydrogen output continuously, DEC integrates 5.0 MWh UL 9540A liquid-cooled containerized BESS for millisecond-to-4-hour smoothing alongside 300 MW non-supplementary-fired compressed air energy storage (CAES) for 6–12 hour overnight firming—creating an integrated zero-carbon industrial energy park."
+      }
+    ],
+    "comparisonTable": {
+      "caption": "DEC Green Hydrogen Electrolyzer Selection Matrix",
+      "headers": ["Technical Parameter", "DEC 2,000 Nm³/h Alkaline Stack", "DEC MW-Class PEM Electrolyzer"],
+      "rows": [
+        ["Single-Stack Output", "500 – 2,000 Nm³/h (10 MW class)", "200 – 2,000 Nm³/h (1–10 MW modular)"],
+        ["DC Specific Energy Consumption", "< 4.3 kWh/Nm³ H₂", "4.4 – 4.7 kWh/Nm³ H₂"],
+        ["Dynamic Load Turndown", "25% – 110%", "5% – 110% (Second-Level Response)"],
+        ["Output Hydrogen Purity", "99.999% (ISO 14687 after purification)", "99.999% (ISO 14687 Direct)"],
+        ["Best-Fit Application", "Baseload Green Ammonia / Methanol / Refining", "Direct-Coupled Wind/Solar & Grid Ancillary"]
+      ]
+    },
+    "faqs": [
+      {
+        "question": "What hydrogen purity do DEC electrolyzer and purification skids deliver?",
+        "answer": "DEC's integrated de-oxygenation and drying purification skids consistently deliver 99.999% (5N) hydrogen meeting ISO 14687 fuel-cell vehicle and semiconductor-grade specifications."
+      },
+      {
+        "question": "Can DEC deliver containerized turnkey green hydrogen plants for remote desert or coastal sites?",
+        "answer": "Yes. DEC offers pre-assembled, factory-tested modular skids encompassing rectifiers, electrolyzers, gas-liquid separation, purification, 35/70 MPa refueling, and BESS controls."
+      },
+      {
+        "question": "When should a developer choose 300 MW CAES over lithium-ion BESS?",
+        "answer": "Lithium-ion 5 MWh BESS is optimal for 1–4 hour peak shaving and fast frequency response, whereas DEC's 300 MW compressed-air energy storage (CAES) achieves lower levelized cost of storage (LCOS) for 6–12+ hour long-duration shifting with a 30-year asset life."
+      }
+    ]
+  }
+]

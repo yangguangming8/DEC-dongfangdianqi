@@ -129,6 +129,22 @@ async function startServer() {
     if (req.path.length > 1 && req.path.endsWith('/') && !req.path.includes('.')) {
       return res.redirect(301, `${req.path.replace(/\/+$/, '')}${qs}`);
     }
+    // Legacy news URL 301 migration: /:lang/news/industry -> /:lang/news
+    const legacyNewsHub = req.path.match(/^\/(en|es|ru|ar|fr|pt|tr|vi|id|ur|de)\/news\/industry$/);
+    if (legacyNewsHub) {
+      return res.redirect(301, `/${legacyNewsHub[1]}/news${qs}`);
+    }
+    const legacyNewsArticle = req.path.match(/^\/(en|es|ru|ar|fr|pt|tr|vi|id|ur|de)\/news\/industry\/([^/]+)$/);
+    if (legacyNewsArticle) {
+      const legacySlugMap: Record<string, string> = {
+        'dec-baihetan-1000mw-hydro': 'clean-energy',
+        'dec-18mw-offshore-wind': 'clean-energy',
+        'honghua-middle-east-contract': 'oil-gas-rigs',
+        'dongshu-dnv-certification': 'advanced-materials',
+      };
+      const targetSec = legacySlugMap[legacyNewsArticle[2]] || 'clean-energy';
+      return res.redirect(301, `/${legacyNewsArticle[1]}/news/${targetSec}/${legacyNewsArticle[2]}${qs}`);
+    }
     next();
   });
 
@@ -359,7 +375,7 @@ async function startServer() {
       }
 
       // If no pre-rendered static page exists for this path, return true HTTP 404 (prevents Soft 404)
-      const isKnownRoute = /^\/(en|es|ru|ar|fr|pt|tr|vi|id|ur|de)(\/(about|products|cases|gallery|contact|news\/industry(\/[^/]+)?|product\/[^/]+))?$/.test(req.path);
+      const isKnownRoute = /^\/(en|es|ru|ar|fr|pt|tr|vi|id|ur|de)(\/(about|products|cases|gallery|contact|news(\/(clean-energy|oil-gas-rigs|advanced-materials|hydrogen-storage|env-automation|epc-services)(\/[^/]+)?)?|product\/[^/]+))?$/.test(req.path);
       if (!isKnownRoute) {
         res.status(404).set('Cache-Control', 'no-cache');
         const seo404 = resolveSeo('/en');

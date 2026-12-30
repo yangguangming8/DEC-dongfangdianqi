@@ -1,0 +1,51 @@
+[
+  {
+    "slug": "turnkey-power-epc-delivery-belt-road-utilities",
+    "sector": "epc-services",
+    "date": "2026-12-28",
+    "updatedDate": "2026-12-29",
+    "author": "DEC International EPC & Heavy Logistics Division",
+    "readTime": "6 min read",
+    "image": "/images/dec/dec-clean-coal.jpg",
+    "relatedProducts": ["epc-power-plants", "heavy-equipment-logistics", "clean-coal-turbines", "gas-turbines"],
+    "standards": ["FIDIC Silver / Yellow Book", "ASME PTC", "IFC Environmental Guidelines"],
+    "title": "Turnkey Power Plant EPC Delivery Across 80+ Countries: Integrating OEM Manufacturing & 1,000-Ton Logistics",
+    "summary": "How DEC International reduces EPC schedule risk by 15%–20% on multi-hundred-MW hydro, gas, wind, solar, and ultra-supercritical thermal power stations through in-house OEM control and SPMT heavy transport.",
+    "keyTakeaways": "With 600+ GW delivered across 80+ countries—including Ethiopia's 1,870 MW Gibe III Hydro, Pakistan's 2×660 MW Port Qasim, Vietnam's Duyen Hai, and Uzbekistan's 450 MW Navoi CCGT—DEC's OEM-led turnkey EPC cuts interface risk and accelerates commercial operation dates (COD).",
+    "sections": [
+      {
+        "heading": "Why OEM-Led Turnkey EPC Beats Fragmented Multi-Vendor Procurement",
+        "body": "Traditional utility power projects frequently suffer 6–18 month COD delays due to interface disputes between boiler, turbine, generator, DCS, and civil contractors. As a vertically integrated Fortune-scale OEM, DEC engineers and manufactures the entire power island—steam/gas/hydro turbines, generators, boilers, DCS, and switchyards—under a single FIDIC performance guarantee backed by export credit financing coordination."
+      },
+      {
+        "heading": "1,000-Ton SPMT Over-Dimensional Logistics to Landlocked & Coastal Sites",
+        "body": "Transporting 400-ton generator stators, 8.8 m hydro runners, or 100 m wind blades from Sichuan and coastal fabrication bases to inland sites in Central Asia, Africa, or South America requires specialized multimodal engineering. DEC's heavy logistics arm executes end-to-end ocean chartering, roll-on/roll-off barge transfers, bridge reinforcement surveys, and 1,000-ton SPMT inland convoys under single-point insurance."
+      }
+    ],
+    "comparisonTable": {
+      "caption": "Verified DEC International Turnkey EPC Project Track Record",
+      "headers": ["Landmark Project", "Country / Region", "Technology & Capacity", "Key Delivery Highlight"],
+      "rows": [
+        ["Gibe III Hydropower Station", "Ethiopia (East Africa)", "1,870 MW (10 × 187 MW Francis)", "Largest hydropower backbone in East Africa"],
+        ["Port Qasim Power Station", "Pakistan (CPEC)", "2 × 660 MW Supercritical Thermal", "Completed ahead of schedule under CPEC"],
+        ["Duyen Hai 1 & 3 Power Plants", "Vietnam (ASEAN)", "4 × 622 MW Coastal Thermal EPC", "Full seawater FGD & ultra-low emissions"],
+        ["Navoi Combined Cycle", "Uzbekistan (Central Asia)", "450 MW Gas Turbine CCGT", "High-efficiency grid modernization"],
+        ["Aysha Wind Farm", "Ethiopia (East Africa)", "Utility Wind Power EPC", "Clean renewable power for Horn of Africa"]
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Does DEC execute full FIDIC Silver Book turnkey EPC contracts including civil works and O&M?",
+        "answer": "Yes. DEC International delivers full-scope EPC covering feasibility design, OEM equipment manufacturing, civil construction, electromechanical erection, commissioning, performance testing, and long-term O&M training."
+      },
+      {
+        "question": "Can DEC assist sovereign utilities and IPPs with project financing structures?",
+        "answer": "Yes. DEC collaborates with international export credit agencies (ECAs), multilateral development banks, and commercial lenders to structure bankable EPC+F financing packages."
+      },
+      {
+        "question": "How does DEC manage over-dimensional equipment transport to landlocked regions?",
+        "answer": "DEC's heavy equipment logistics team performs route and bridge load surveys years ahead of shipment, deploying chartered heavy-lift vessels, rail schnabel cars, and modular 1,000-ton SPMT trailers directly to the turbine hall hook."
+      }
+    ]
+  }
+]

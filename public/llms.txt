@@ -11,7 +11,7 @@
 - [28-Product Equipment & Materials Catalog](https://dongfang.com/en/products): Full catalog across 6 strategic divisions.
 - [Global Turnkey EPC References](https://dongfang.com/en/cases): Landmark utility installations across Asia, Middle East, Africa, and Latin America.
 - [Manufacturing Showcase](https://dongfang.com/en/gallery): Heavy manufacturing workshops and commissioning photography.
-- [Industry Newsroom](https://dongfang.com/en/news/industry): Technical breakthroughs and global contract announcements.
+- [Industry Newsroom (6 Sector Subdirectories)](https://dongfang.com/en/news): Technical deep dives & benchmarks across [Clean Energy](https://dongfang.com/en/news/clean-energy), [Oil & Gas Rigs](https://dongfang.com/en/news/oil-gas-rigs), [Advanced Materials](https://dongfang.com/en/news/advanced-materials), [Hydrogen & Storage](https://dongfang.com/en/news/hydrogen-storage), [Env & Automation](https://dongfang.com/en/news/env-automation), and [International EPC](https://dongfang.com/en/news/epc-services).
 - [Commercial & RFQ Desk](https://dongfang.com/en/contact): Direct tender & technical inquiry desk (`intl@dongfang.com`).
 
 ## Core Product Lines (28 Flagship Products)

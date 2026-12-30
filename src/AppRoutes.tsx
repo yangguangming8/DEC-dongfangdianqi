@@ -54,9 +54,12 @@ export default function AppRoutes() {
           <Route path="product/:id" element={<ProductDetail />} />
           <Route path="gallery" element={<Gallery />} />
           <Route path="cases" element={<Cases />} />
-          <Route path="news/video" element={<Navigate to="../news/industry" replace />} />
-          <Route path="news/industry" element={<IndustryNews />} />
+          <Route path="news" element={<IndustryNews />} />
+          <Route path="news/video" element={<Navigate to="../news" replace />} />
+          <Route path="news/industry" element={<Navigate to="../news" replace />} />
           <Route path="news/industry/:id" element={<IndustryNewsDetail />} />
+          <Route path="news/:sector" element={<IndustryNews />} />
+          <Route path="news/:sector/:slug" element={<IndustryNewsDetail />} />
           <Route path="contact" element={<Contact />} />
         </Route>
       </Route>

@@ -92,7 +92,7 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <Link to={`/${currentLang}/news/industry`} className="hover:text-white transition-colors">
+                <Link to={`/${currentLang}/news`} className="hover:text-white transition-colors">
                   {loc.footer.entLinks.news}
                 </Link>
               </li>

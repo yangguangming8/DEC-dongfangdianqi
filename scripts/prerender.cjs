@@ -3,8 +3,10 @@ const path = require('path');
 const esbuild = require('esbuild');
 
 const distDir = path.join(__dirname, '../dist');
+const publicDir = path.join(__dirname, '../public');
 const templatePath = path.join(distDir, 'index.html');
 const serverBundlePath = path.join(distDir, 'server/entry-server.js');
+const onlyNewsMode = process.argv.includes('--only-news');
 
 if (!fs.existsSync(serverBundlePath)) {
   console.error('❌ Server bundle dist/server/entry-server.js not found.');
@@ -19,7 +21,7 @@ const seoBuild = esbuild.buildSync({
   bundle: true,
   write: false,
   format: 'cjs',
-  platform: 'node'
+  platform: 'node',
 });
 
 const seoModule = { exports: {} };
@@ -34,7 +36,32 @@ const { render } = entryServerModule;
 // Full 11 strategic languages
 const languages = ['en', 'es', 'ru', 'ar', 'fr', 'pt', 'tr', 'vi', 'id', 'ur', 'de'];
 
-// DEC core clean energy & materials products (28 products across "Six Power Sources & Six Synergistic Industries")
+// 6 strategic industry news sectors
+const newsSectors = [
+  'clean-energy',
+  'oil-gas-rigs',
+  'advanced-materials',
+  'hydrogen-storage',
+  'env-automation',
+  'epc-services',
+];
+
+// Dynamically load all news slugs per sector from src/data/news/{sector}.json
+const sectorArticlesMap = {};
+newsSectors.forEach((sec) => {
+  const secPath = path.join(__dirname, `../src/data/news/${sec}.json`);
+  if (fs.existsSync(secPath)) {
+    const items = JSON.parse(fs.readFileSync(secPath, 'utf8'));
+    sectorArticlesMap[sec] = items.map((item) => ({
+      slug: item.slug,
+      date: item.updatedDate || item.date || new Date().toISOString().slice(0, 10),
+    }));
+  } else {
+    sectorArticlesMap[sec] = [];
+  }
+});
+
+// DEC core clean energy & materials products (28 products)
 const products = [
   'hydro-turbines',
   'pumped-storage-hydro',
@@ -63,41 +90,38 @@ const products = [
   'high-voltage-vfd',
   'industrial-cybersecurity',
   'epc-power-plants',
-  'heavy-equipment-logistics'
+  'heavy-equipment-logistics',
 ];
 
-const subpages = [
-  '',
-  '/about',
-  '/products',
-  '/gallery',
-  '/cases',
-  '/news/industry',
-  '/contact'
-];
+const coreSubpages = ['', '/about', '/products', '/gallery', '/cases', '/news', '/contact'];
 
-const newsIds = [
-  'dec-baihetan-1000mw-hydro',
-  'dec-18mw-offshore-wind',
-  'honghua-middle-east-contract',
-  'dongshu-dnv-certification'
-];
+const coreRoutes = [];
+const newsRoutesBySector = {};
+newsSectors.forEach((s) => (newsRoutesBySector[s] = []));
 
-const routes = ['/'];
-
-languages.forEach(lang => {
-  subpages.forEach(sub => {
-    routes.push(`/${lang}${sub}`);
+languages.forEach((lang) => {
+  coreSubpages.forEach((sub) => {
+    coreRoutes.push(`/${lang}${sub}`);
   });
-  products.forEach(prodId => {
-    routes.push(`/${lang}/product/${prodId}`);
+  products.forEach((prodId) => {
+    coreRoutes.push(`/${lang}/product/${prodId}`);
   });
-  newsIds.forEach(nId => {
-    routes.push(`/${lang}/news/industry/${nId}`);
+  newsSectors.forEach((sec) => {
+    newsRoutesBySector[sec].push(`/${lang}/news/${sec}`);
+    sectorArticlesMap[sec].forEach((art) => {
+      newsRoutesBySector[sec].push(`/${lang}/news/${sec}/${art.slug}`);
+    });
   });
 });
 
-console.log(`🚀 Starting SSG Prerendering for ${routes.length} DEC static routes...`);
+const allNewsRoutes = newsSectors.flatMap((s) => newsRoutesBySector[s]);
+const routesToRender = onlyNewsMode
+  ? [...languages.map((l) => `/${l}/news`), ...allNewsRoutes]
+  : ['/', ...coreRoutes, ...allNewsRoutes];
+
+console.log(
+  `🚀 Starting SSG Prerendering (${onlyNewsMode ? 'INCREMENTAL NEWS' : 'FULL'}) for ${routesToRender.length} DEC static routes...`
+);
 
 function injectHead(tpl, seo, isRootFallback = false) {
   let out = tpl;
@@ -108,10 +132,7 @@ function injectHead(tpl, seo, isRootFallback = false) {
   );
   let block = headBlock(seo);
   if (isRootFallback) {
-    block = block.replace(
-      /<meta name="robots"[^>]*>/,
-      '<meta name="robots" content="noindex, follow" />'
-    );
+    block = block.replace(/<meta name="robots"[^>]*>/, '<meta name="robots" content="noindex, follow" />');
   }
   out = out.replace('</head>', `    ${block}\n  </head>`);
   return out;
@@ -119,12 +140,12 @@ function injectHead(tpl, seo, isRootFallback = false) {
 
 let generatedCount = 0;
 
-routes.forEach(routeUrl => {
+routesToRender.forEach((routeUrl) => {
   try {
     const isRoot = routeUrl === '/';
     const seo = resolveSeo(isRoot ? '/en' : routeUrl);
     const { html } = render(isRoot ? '/en' : routeUrl);
-    
+
     let fullHtml = injectHead(template, seo, isRoot);
     fullHtml = fullHtml.replace('<div id="root"></div>', `<div id="root">${html}</div>`);
 
@@ -145,43 +166,68 @@ routes.forEach(routeUrl => {
   }
 });
 
-console.log(`🎉 SSG Prerendering COMPLETE! Successfully generated ${generatedCount} static DEC HTML pages with full <body> content!`);
+console.log(`🎉 SSG Prerendering COMPLETE! Generated ${generatedCount} static DEC HTML pages!`);
 
-// Generate international multilingual sitemap.xml with xhtml:link hreflang annotations
+// Helper to build a multilingual hreflang urlset XML file
 const today = new Date().toISOString().slice(0, 10);
-const canonicalRoutes = routes.filter(r => r !== '/');
-let sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n        xmlns:xhtml="http://www.w3.org/1999/xhtml">\n`;
 
-canonicalRoutes.forEach(routeUrl => {
-  const fullUrl = `https://dongfang.com${routeUrl}`;
-  const suffix = routeUrl.replace(/^\/[a-z]{2}/, '');
-  let priority = '0.8';
-  let changefreq = 'weekly';
-  
-  if (languages.map(l => `/${l}`).includes(routeUrl)) {
-    priority = '1.0';
-    changefreq = 'daily';
-  } else if (routeUrl.includes('/product/')) {
-    priority = '0.9';
-    changefreq = 'weekly';
-  } else if (routeUrl.includes('/news/industry/')) {
-    priority = '0.6';
-    changefreq = 'monthly';
-  }
-
-  sitemapXml += `  <url>\n    <loc>${fullUrl}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>${changefreq}</changefreq>\n    <priority>${priority}</priority>\n`;
-  languages.forEach(altLang => {
-    sitemapXml += `    <xhtml:link rel="alternate" hreflang="${altLang}" href="https://dongfang.com/${altLang}${suffix}" />\n`;
+function buildUrlsetXml(routeList, priorityFn, changefreqFn) {
+  let xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n        xmlns:xhtml="http://www.w3.org/1999/xhtml">\n`;
+  routeList.forEach((routeUrl) => {
+    const fullUrl = `https://dongfang.com${routeUrl}`;
+    const suffix = routeUrl.replace(/^\/[a-z]{2}/, '');
+    const priority = priorityFn(routeUrl);
+    const changefreq = changefreqFn(routeUrl);
+    xml += `  <url>\n    <loc>${fullUrl}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>${changefreq}</changefreq>\n    <priority>${priority}</priority>\n`;
+    languages.forEach((altLang) => {
+      xml += `    <xhtml:link rel="alternate" hreflang="${altLang}" href="https://dongfang.com/${altLang}${suffix}" />\n`;
+    });
+    xml += `    <xhtml:link rel="alternate" hreflang="x-default" href="https://dongfang.com/en${suffix}" />\n`;
+    xml += `  </url>\n`;
   });
-  sitemapXml += `    <xhtml:link rel="alternate" hreflang="x-default" href="https://dongfang.com/en${suffix}" />\n`;
-  sitemapXml += `  </url>\n`;
+  xml += `</urlset>\n`;
+  return xml;
+}
+
+function writeBoth(filename, content) {
+  fs.writeFileSync(path.join(publicDir, filename), content, 'utf8');
+  fs.writeFileSync(path.join(distDir, filename), content, 'utf8');
+}
+
+// 1. Core sitemap (Home, About, Products, 28 Product Detail pages, Cases, Gallery, News Hub, Contact)
+const coreSitemapXml = buildUrlsetXml(
+  coreRoutes,
+  (r) => {
+    if (languages.map((l) => `/${l}`).includes(r)) return '1.0';
+    if (r.includes('/product/')) return '0.9';
+    return '0.8';
+  },
+  (r) => (languages.map((l) => `/${l}`).includes(r) || r.endsWith('/news') ? 'daily' : 'weekly')
+);
+writeBoth('sitemap-core.xml', coreSitemapXml);
+
+// 2. Sharded per-sector news sitemaps (scalable to 10,000+ articles cleanly)
+const sitemapIndexEntries = ['sitemap-core.xml'];
+newsSectors.forEach((sec) => {
+  const secFilename = `sitemap-news-${sec}.xml`;
+  const secXml = buildUrlsetXml(
+    newsRoutesBySector[sec],
+    (r) => (r.endsWith(`/news/${sec}`) ? '0.85' : '0.75'),
+    (r) => (r.endsWith(`/news/${sec}`) ? 'daily' : 'weekly')
+  );
+  writeBoth(secFilename, secXml);
+  sitemapIndexEntries.push(secFilename);
 });
 
-sitemapXml += `</urlset>\n`;
+// 3. Root Sitemap Index (sitemap.xml)
+let indexXml = `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n`;
+sitemapIndexEntries.forEach((file) => {
+  indexXml += `  <sitemap>\n    <loc>https://dongfang.com/${file}</loc>\n    <lastmod>${today}</lastmod>\n  </sitemap>\n`;
+});
+indexXml += `</sitemapindex>\n`;
+writeBoth('sitemap.xml', indexXml);
 
-const publicSitemapPath = path.join(__dirname, '../public/sitemap.xml');
-const distSitemapPath = path.join(distDir, 'sitemap.xml');
-
-fs.writeFileSync(publicSitemapPath, sitemapXml, 'utf8');
-fs.writeFileSync(distSitemapPath, sitemapXml, 'utf8');
-console.log(`🗺️ Multilingual hreflang sitemap.xml generated with ${canonicalRoutes.length} canonical URLs for https://dongfang.com`);
+const totalCanonicalUrls = coreRoutes.length + allNewsRoutes.length;
+console.log(
+  `🗺️ Sharded Sitemap Index generated (sitemap.xml -> ${sitemapIndexEntries.length} sub-sitemaps, ${totalCanonicalUrls} canonical URLs total)`
+);

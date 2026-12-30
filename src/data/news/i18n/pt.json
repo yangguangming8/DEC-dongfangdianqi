@@ -1,0 +1,456 @@
+{
+  "dec-baihetan-1000mw-hydro": {
+    "title": "Hidrogeradores Francis de 1.000 MW: Lições de Engenharia de Baihetan para Redes Elétricas Globais de Carga de Base",
+    "summary": "Como a China Dongfang Electric Corporation (DFEM) alcançou eficiência hidráulica >96,7%, vibração zero em plena carga e confiabilidade de estator 100% refrigerado a ar no primeiro hidrogerador de unidade única de 1.000 MW do mundo.",
+    "keyTakeaways": "O turbogerador hidráulico Francis de 1.000 MW da Dongfang Electric em Baihetan atinge 96,7% de eficiência hidráulica de pico e estabilidade em plena carga numa faixa de queda de 160–243 m usando um rotor de 8,87 m de pás longas e curtas e estator totalmente refrigerado a ar, reduzindo o LCOE em até 14% em relação às unidades convencionais de 700 MW.",
+    "sections": [
+      {
+        "heading": "Superando a Barreira Hidráulica e Estrutural da Unidade Única de 1.000 MW",
+        "body": "Grandes bacias hidrográficas na América do Sul, África e Ásia Central exigem capacidade unitária cada vez maior para minimizar a escavação de cavernas civis e o custo de capital do balance-of-plant. Em Baihetan, a Dongfang Electric Machinery (DFEM) projetou um rotor Francis de aço inoxidável martensítico de 8,87 metros com uma arquitetura inovadora de 15 pás longas + 15 pás curtas. A otimização por Dinâmica dos Fluidos Computacional (CFD) eliminou as pulsações de pressão no tubo de sucção em todas as faixas de carga parcial (40%–100%), garantindo flexibilidade despachável contínua para redes com alta participação de energia eólica e solar intermitente."
+      },
+      {
+        "heading": "Refrigeração Integral a Ar e Confiabilidade do Isolamento Classe F/H",
+        "body": "Diferentemente dos projetos antigos da classe gigawatt refrigerados a água, que introduzem riscos de vazamento de água deionizada e maiores paradas de O&M, o gerador de 1.000 MW da DEC utiliza um circuito avançado de ventilação radial/evaporativa 100% a ar combinado com isolamento de estator VPI de mica-epóxi Classe F/H da Sichuan Dongshu. As temperaturas operacionais permanecem bem abaixo dos limites de elevação Classe B da IEC 60034 sob tensão terminal de 24 kV, estendendo a vida útil do enrolamento do estator para além de 40 anos."
+      }
+    ],
+    "comparisonTable": {
+      "caption": "Referência Técnica: Unidade Francis DEC de 1.000 MW vs. Unidade Hidrelétrica Convencional de 700 MW",
+      "headers": [
+        "Parâmetro de Engenharia",
+        "Classe DEC 1.000 MW (Baihetan)",
+        "Classe Convencional 700 MW"
+      ],
+      "rows": [
+        [
+          "Potência Nominal por Unidade",
+          "1.000 MW (1.111 MVA)",
+          "700 MW (778 MVA)"
+        ],
+        [
+          "Eficiência Hidráulica de Pico",
+          "> 96,7% (verificada IEC 60041)",
+          "94,8% – 95,5%"
+        ],
+        [
+          "Arquitetura do Rotor",
+          "Francis de 8,87 m com pás longas e curtas",
+          "Francis padrão de 13–15 pás"
+        ],
+        [
+          "Sistema de Refrigeração do Gerador",
+          "100% refrigerado a ar (risco zero de vazamento de água)",
+          "Estator refrigerado a água + rotor a ar"
+        ],
+        [
+          "Volume Civil de Caverna por GW",
+          "Economia de escavação de -18% a -22%",
+          "Referência (100%)"
+        ]
+      ]
+    },
+    "faqs": [
+      {
+        "question": "A DEC pode escalar sua tecnologia de rotor Francis de Baihetan para licitações hidrelétricas internacionais de 100 MW–500 MW?",
+        "answer": "Sim. A DFEM aplica o mesmo projeto hidráulico CFD de pás longas e curtas e os sistemas de isolamento VPI em projetos Francis, Pelton e Kaplan de 50 MW a 1.000 MW, além de usinas reversíveis de 10–450 MW em todo o mundo, incluindo a usina Gibe III de 1.870 MW na Etiópia."
+      },
+      {
+        "question": "Por que a refrigeração integral a ar reduz o custo de O&M para operadores hidrelétricos?",
+        "answer": "Eliminar a refrigeração a água em condutores ocos do estator dispensa estações de tratamento de água deionizada, elimina riscos de vazamento em anéis de vedação e evita secagens não programadas de enrolamentos, reduzindo as paradas anuais de manutenção em até 25%."
+      },
+      {
+        "question": "Quais normas internacionais de ensaio regem a entrega de equipamentos hidrelétricos da DEC?",
+        "answer": "Todas as turbinas e geradores hidráulicos da DEC atendem às normas IEC 60041 (ensaios de aceitação hidráulica), IEC 60034 (máquinas elétricas girantes), normas de pressão ASME/EN e testes testemunhados por terceiros pela SGS, TÜV ou engenharia do proprietário."
+      }
+    ]
+  },
+  "dec-18mw-offshore-wind": {
+    "title": "Plataformas Eólicas Offshore de Acionamento Direto de 18 MW–26 MW: Resistência a Tufões e Otimização do LCOE",
+    "summary": "Análise de engenharia dos aerogeradores offshore PMG de acionamento direto de 18 MW–26 MW da DEC, combinando rotores em fibra de carbono de 260 m–310 m, controle de sobrevivência a tufões categoria 17 e revestimentos marítimos Dongshu C5-M.",
+    "keyTakeaways": "Os aerogeradores offshore de ímãs permanentes de acionamento direto de 18 MW–26 MW da DEC geram 72–100 GWh por unidade ao ano, resistem a rajadas de supertufão de 77 m/s sob IEC Classe S e reduzem em mais de 30% o número de fundações offshore em comparação a plataformas de 12 MW.",
+    "sections": [
+      {
+        "heading": "Por Que Plataformas PMG de Acionamento Direto Ultragrandes Dominam a Economia Offshore em Águas Profundas",
+        "body": "O aço das fundações marítimas, os navios de instalação de monopilotes e os cabos submarinos inter-array respondem por mais de 45% do CAPEX eólico offshore. Evoluir de turbinas de 10–12 MW para a plataforma PMG de acionamento direto de 18 MW–26 MW da DEC reduz em mais de 30% o total de posições de turbinas em um parque de 1 GW. Eliminar a caixa multiplicadora de alta velocidade remove o principal ponto de falha mecânica offshore, enquanto os conversores de potência plena entregam desempenho superior de suportabilidade a faltas e formação de rede."
+      },
+      {
+        "heading": "Compósitos Integrados de Pás e Proteção Anticorrosiva Marítima C5-M",
+        "body": "A cadeia de suprimentos verticalmente integrada da DEC combina pás aerodinâmicas de 126 m–150 m infundidas com resinas epóxi certificadas pela DNV GL e longarinas pultrudadas em fibra de carbono (DQ230E) da Sichuan Dongshu com sistemas multicamadas anticorrosivos ISO 12944 C5-M / CX para torres. O controle ativo duplamente redundante de guinada contra tufões e o amortecimento individual do passo de pá mantêm as cargas estruturais dentro das margens de fadiga DNV-ST-0437 ao longo de uma vida útil offshore de 25 anos."
+      }
+    ],
+    "comparisonTable": {
+      "caption": "Comparativo de Parque Eólico Offshore de 1 GW: DEC 18–26 MW vs. Turbinas Legadas de 12 MW",
+      "headers": [
+        "Indicador",
+        "DEC 18 MW – 26 MW Acionamento Direto",
+        "Turbina Legada de 12 MW com Multiplicadora"
+      ],
+      "rows": [
+        [
+          "Turbinas Necessárias para 1 GW",
+          "39 – 56 unidades",
+          "84 unidades"
+        ],
+        [
+          "Diâmetro do Rotor",
+          "260 m – 310 m",
+          "220 m"
+        ],
+        [
+          "Produção Anual de Energia / Unidade",
+          "72 – 100 GWh (a 10 m/s)",
+          "45 – 50 GWh (a 10 m/s)"
+        ],
+        [
+          "Sobrevivência a Rajadas Extremas (IEC)",
+          "77 m/s (Supertufão Classe S)",
+          "57 – 70 m/s"
+        ],
+        [
+          "CAPEX de BOP Offshore e Fundações",
+          "Redução de -22% a -28%",
+          "Referência (100%)"
+        ]
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Como a DEC protege os aerogeradores offshore de 18 MW–26 MW contra tufões extremos?",
+        "answer": "A DEC integra controle ativo de guinada com rastreamento de tufões, sistemas independentes de passo de pá com backup redundante de baterias e pás aeroelásticas reforçadas em fibra de carbono certificadas para rajadas extremas de 77 m/s sob IEC 61400 Classe S."
+      },
+      {
+        "question": "As plataformas eólicas offshore da DEC estão disponíveis para projetos internacionais fora da China?",
+        "answer": "Sim. A DEC fornece aerogeradores onshore e offshore em conformidade com IEC e DNV globalmente, respaldados por referências EPC como o Parque Eólico Aysha na Etiópia e licitações multi-GW no Sudeste Asiático, Europa e América Latina."
+      },
+      {
+        "question": "Qual vantagem de manutenção o acionamento direto PMG oferece no ambiente offshore?",
+        "answer": "Remover a caixa multiplicadora multiestágio elimina trocas de óleo, desgaste de rolamentos de alta velocidade e substituições com navios-guindaste pesados, elevando significativamente a disponibilidade offshore acima de 98%."
+      }
+    ]
+  },
+  "honghua-middle-east-contract": {
+    "title": "Sondas Terrestres VFD API de 9.000 m para Deserto e Fraturamento Elétrico de 6.000 HP: Redução de Custos em Bacias Severas",
+    "summary": "Como a Honghua Group (subsidiária da DEC, 00196.HK) combina sondas terrestres digitais VFD classificadas para deserto a +55 °C e frotas elétricas de fraturamento de 6.000 HP para reduzir o gasto de combustível em 40% e acelerar mudanças entre locações.",
+    "keyTakeaways": "As sondas terrestres digitais VFD de 9.000 m certificadas API Spec 4F/7K/8C da Honghua operam continuamente em temperaturas ambiente desérticas de +55 °C com sistemas de deslocamento rápido de 4 dias, enquanto suas frotas elétricas de fraturamento de 6.000 HP cortam custos de combustível e manutenção em mais de 40% frente a frotas a diesel.",
+    "sections": [
+      {
+        "heading": "Projetadas para Tempestades de Areia a +55 °C e Reservatórios Ultraprofundos de 9.000 m–12.000 m",
+        "body": "Petrolíferas nacionais na Arábia Saudita, EAU, Kuwait, Iraque e Omã enfrentam profundidades crescentes de perfuração e metas rigorosas de HSE e emissões. As sondas terrestres AC VFD totalmente digitais DBS da Honghua Group (3.000 m a 12.000 m) integram salas VFD pressurizadas à prova de areia, resfriamento por trocador de calor para +55 °C, chaves hidráulicas automatizadas e sistemas hidráulicos de deslocamento passo a passo capazes de se mover entre poços em cluster sem desmontagem."
+      },
+      {
+        "heading": "Fraturamento Elétrico de 6.000 HP: A Transição Além das Frotas a Diesel de Alta Manutenção",
+        "body": "Frotas convencionais de fraturamento a diesel de 2.500 HP apresentam alto consumo de combustível, exigem mais de 18 caminhões e geram elevada poluição sonora. A bomba elétrica de fraturamento de 6.000 HP da Honghua entrega 140 MPa (20.000 psi) de pressão contínua a partir da rede elétrica ou geradores a turbina a gás, reduzindo pela metade a área da locação e cortando de 40% a 55% o custo energético total de completação de poços."
+      }
+    ],
+    "comparisonTable": {
+      "caption": "Economia na Completação de Poços: Fraturamento Elétrico Honghua 6.000 HP vs. Diesel 2.500 HP",
+      "headers": [
+        "Parâmetro Operacional",
+        "Fraturamento Elétrico Honghua 6.000 HP",
+        "Fraturamento Diesel Convencional 2.500 HP"
+      ],
+      "rows": [
+        [
+          "Potência Hidráulica Contínua / Unidade",
+          "5.000 – 6.000 HP",
+          "2.000 – 2.500 HP"
+        ],
+        [
+          "Pressão Máxima de Tratamento",
+          "140 MPa (20.000 psi)",
+          "105 – 140 MPa"
+        ],
+        [
+          "OPEX de Combustível e Energia",
+          "-40% a -55% (Rede / Turbina a Gás)",
+          "Alto consumo de diesel"
+        ],
+        [
+          "Área da Locação e Unidades",
+          "50% menos caminhões de bombeamento",
+          "Referência (100%)"
+        ],
+        [
+          "Ruído e Emissões no Local",
+          "< 78 dB(A), zero escapamento diesel",
+          "> 95 dB(A), altas emissões de CO₂/NOx"
+        ]
+      ]
+    },
+    "faqs": [
+      {
+        "question": "As sondas de perfuração da Honghua possuem certificações API completas para licitações de NOCs do Oriente Médio?",
+        "answer": "Sim. A Honghua Group detém certificações ativas API Spec 4F (mastros e subestruturas), API Spec 7K (equipamentos de perfuração), API Spec 8C (equipamentos de içamento) e ISO 9001/14001/45001 aceitas pelas principais NOCs do Oriente Médio, Ásia Central e América Latina."
+      },
+      {
+        "question": "A Honghua fornece pacotes de perfuração tanto para deserto (+55 °C) quanto para o Ártico (-45 °C)?",
+        "answer": "Sim. A Honghua entrega sondas rápidas especializadas para deserto destinadas a operadores da região MENA, bem como sondas árticas totalmente invernizadas para -45 °C que operam com alta confiabilidade na Rússia e no Cazaquistão."
+      },
+      {
+        "question": "A DEC fornece pacotes chave na mão de geração por turbina a gás para bases remotas de fraturamento elétrico?",
+        "answer": "Sim. A DEC integra geração móvel compacta por turbina a gás ou bicombustível diretamente às frotas elétricas de fraturamento Honghua e inversores VFD de alta tensão para bacias de xisto fora da rede."
+      }
+    ]
+  },
+  "dongshu-dnv-certification": {
+    "title": "Resinas Epóxi de Infusão e Pultrusão de Carbono Certificadas pela DNV GL para Pás Eólicas Offshore de Mais de 120 m",
+    "summary": "Como a Sichuan Dongshu New Materials (dsxcl.dongfang.com) resolve a impregnação de pás ultralongas, a fadiga de longarinas de carbono e a corrosão marítima de 25 anos com sistemas de resinas compósitas certificados pela DNV.",
+    "keyTakeaways": "As resinas epóxi de infusão a vácuo certificadas pela DNV GL da Sichuan Dongshu apresentam viscosidade de mistura ultrabaixa (<260 mPa·s a 25 °C) e Tg >105 °C, viabilizando a infusão sem defeitos de pás eólicas offshore de 120 m–150 m e reduzindo o tempo de ciclo de molde em 12%–15%.",
+    "sections": [
+      {
+        "heading": "Infusão Livre de Vazios e Controle Exotérmico em Pás Offshore de 120 m–150 m",
+        "body": "À medida que as pás eólicas offshore ultrapassam 120 metros de comprimento, os laminados de raiz excedem 100 mm de espessura. Sistemas epóxi comuns sofrem picos exotérmicos excessivos ou impregnação incompleta das fibras. A Sichuan Dongshu New Materials (subsidiária da DEC) desenvolveu uma resina de infusão a vácuo de baixa viscosidade e reatividade ajustada combinada a pastas adesivas estruturais de alta tenacidade, entregando rápida impregnação completa e resistência superior ao cisalhamento interlaminar certificada pela DNV GL."
+      },
+      {
+        "heading": "Pultrusão de Fibra de Carbono (DQ230E) e Proteção Marítima ISO 12944 C5-M / CX",
+        "body": "Além das resinas de infusão, os sistemas epóxi de pultrusão DQ230E/DF127/DF128 e poliéster insaturado da Dongshu viabilizam a manufatura em alta velocidade de longarinas de fibra de carbono ultrarrígidas e carenagens de nacele de grau marítimo. Em conjunto com os revestimentos anticorrosivos ISO 12944 C5-M / CX de 25 anos e as resinas de enrolamento para tanques de hidrogênio Tipo IV de 70 MPa da Dongshu, os OEMs contam com um único parceiro químico qualificado para todo o hardware de energia limpa."
+      }
+    ],
+    "comparisonTable": {
+      "caption": "Desempenho de Materiais: Sistemas de Infusão e Pultrusão DNV da Dongshu vs. Grau Padrão",
+      "headers": [
+        "Propriedade",
+        "Grau Offshore Dongshu (DNV GL)",
+        "Epóxi Industrial Convencional"
+      ],
+      "rows": [
+        [
+          "Viscosidade de Mistura (25 °C)",
+          "200 – 260 mPa·s (impregnação rápida)",
+          "320 – 450 mPa·s"
+        ],
+        [
+          "Temperatura de Transição Vítrea (Tg)",
+          "> 105 °C (alta margem térmica)",
+          "75 °C – 85 °C"
+        ],
+        [
+          "Resistência à Tração (Curada)",
+          "> 75 MPa",
+          "58 – 68 MPa"
+        ],
+        [
+          "Compatibilidade de Comprimento de Pá",
+          "Pás offshore de 100 m – 150 m+",
+          "Pás onshore até 80 m"
+        ],
+        [
+          "Qualificação de Terceiros",
+          "Certificado DNV GL + ISO 9001",
+          "Não verificado / apenas local"
+        ]
+      ]
+    },
+    "faqs": [
+      {
+        "question": "A Sichuan Dongshu pode fornecer amostras técnicas e certificados DNV para fábricas de pás no exterior?",
+        "answer": "Sim. A Sichuan Dongshu New Materials exporta globalmente resinas de infusão, adesivos estruturais e sistemas de pultrusão certificados pela DNV GL, fornecendo amostras de qualificação laboratorial, pacotes TDS/MSDS e suporte de engenharia de processo em fábrica."
+      },
+      {
+        "question": "Quais classes de isolamento as resinas VPI da Dongshu cobrem para hidrogeradores e aerogeradores?",
+        "answer": "A Dongshu fabrica vernizes VPI epóxi isentos de solventes e modificados com silicone nas Classes F (155 °C), H (180 °C) e C (220 °C+), comprovados nos hidrogeradores Baihetan de 1.000 MW e nos PMGs eólicos offshore de 26 MW da DEC."
+      },
+      {
+        "question": "Os revestimentos marítimos C5-M da Dongshu atendem aos limites europeus e internacionais de VOC?",
+        "answer": "Sim. A Dongshu fornece sistemas de revestimento anticorrosivo de serviço pesado C5-M / CX de altos sólidos e à base d'água com baixo VOC que atendem aos requisitos de durabilidade ISO 12944 para torres eólicas offshore, pontes e usinas costeiras."
+      }
+    ]
+  },
+  "green-hydrogen-2000nm3-alkaline-vs-pem-electrolyzer": {
+    "title": "Eletrolisadores Alcalinos de 2.000 Nm³/h vs. PEM de Classe MW: Escolhendo a Arquitetura Certa de Hidrogênio Verde",
+    "summary": "Guia prático de engenharia para desenvolvedores de amônia verde, aço verde e projetos Power-to-X comparando as pilhas alcalinas pressurizadas de 2.000 Nm³/h, arranjos PEM de classe MW e firmeza híbrida BESS/CAES da DEC.",
+    "keyTakeaways": "Combinar os eletrolisadores alcalinos de 2.000 Nm³/h da DEC (<4,3 kWh/Nm³ CC) para produção de base com pilhas PEM de classe MW (carga dinâmica de 5%–110%, resposta em segundos) reduz o custo nivelado do hidrogênio verde (LCOH) em 18%–24% em projetos eólico-solares flutuantes.",
+    "sections": [
+      {
+        "heading": "Acoplamento Híbrido Alcalino + PEM para Power-to-X Renovável Direto",
+        "body": "Polos de hidrogênio verde e amônia verde em escala de rede no Oriente Médio, Norte da África, Austrália e América Latina precisam lidar com rápidas oscilações de geração solar e eólica sem desarmar os loops de síntese a jusante. A arquitetura híbrida da DEC combina pilhas alcalinas pressurizadas de alta eficiência de 2.000 Nm³/h (atendendo 70%–80% da carga de base com menor CAPEX) com eletrolisadores PEM modulares de 1–10 MW que absorvem rampas renováveis rápidas em segundos."
+      },
+      {
+        "heading": "Firmeza com Armazenamento Multiduração: BESS Refrigerado a Líquido de 5 MWh e CAES de 300 MW",
+        "body": "Para sustentar continuamente a produção de hidrogênio 99,999% grau célula a combustível ISO 14687, a DEC integra contêineres BESS de 5,0 MWh refrigerados a líquido certificados UL 9540A para suavização de milissegundos até 4 horas, em conjunto com armazenamento por ar comprimido (CAES) sem queima suplementar de 300 MW para firmeza noturna de 6–12 horas — formando um parque energético industrial carbono zero integrado."
+      }
+    ],
+    "comparisonTable": {
+      "caption": "Matriz de Seleção de Eletrolisadores de Hidrogênio Verde da DEC",
+      "headers": [
+        "Parâmetro Técnico",
+        "Pilha Alcalina DEC 2.000 Nm³/h",
+        "Eletrolisador PEM DEC Classe MW"
+      ],
+      "rows": [
+        [
+          "Produção por Pilha Única",
+          "500 – 2.000 Nm³/h (classe 10 MW)",
+          "200 – 2.000 Nm³/h (modular 1–10 MW)"
+        ],
+        [
+          "Consumo Específico de Energia CC",
+          "< 4,3 kWh/Nm³ H₂",
+          "4,4 – 4,7 kWh/Nm³ H₂"
+        ],
+        [
+          "Faixa de Modulação Dinâmica",
+          "25% – 110%",
+          "5% – 110% (resposta em segundos)"
+        ],
+        [
+          "Pureza do Hidrogênio na Saída",
+          "99,999% (ISO 14687 após purificação)",
+          "99,999% (ISO 14687 direta)"
+        ],
+        [
+          "Aplicação Ideal",
+          "Amônia verde / metanol / refino em carga de base",
+          "Acoplamento direto eólico/solar e serviços ancilares"
+        ]
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Qual pureza de hidrogênio os skids de eletrólise e purificação da DEC entregam?",
+        "answer": "Os skids integrados de desoxigenação e secagem da DEC entregam consistentemente hidrogênio 99,999% (5N), atendendo às especificações ISO 14687 para veículos a célula a combustível e grau semicondutor."
+      },
+      {
+        "question": "A DEC pode entregar plantas de hidrogênio verde conteinerizadas chave na mão para locais desérticos ou costeiros remotos?",
+        "answer": "Sim. A DEC oferece skids modulares pré-montados e testados em fábrica abrangendo retificadores, eletrolisadores, separação gás-líquido, purificação, abastecimento de 35/70 MPa e controle BESS."
+      },
+      {
+        "question": "Quando um desenvolvedor deve optar por CAES de 300 MW em vez de BESS de íons de lítio?",
+        "answer": "O BESS de lítio de 5 MWh é ideal para redução de picos de 1–4 horas e resposta rápida de frequência, enquanto o armazenamento por ar comprimido (CAES) de 300 MW da DEC alcança menor custo nivelado de armazenamento (LCOS) para deslocamentos de longa duração de 6–12+ horas com vida útil de 30 anos."
+      }
+    ]
+  },
+  "grid-forming-pcs-autonomous-dcs-power-plant-cybersecurity": {
+    "title": "PCS Formador de Rede, DCS Autônomo para Usinas e Defesa OT IEC 62443 em Redes com Alta Penetração Renovável",
+    "summary": "Como a Dongfang Automation (DEA) e a DEC Zhongneng estabilizam redes de transmissão fracas com PCS de máquina síncrona virtual, DCS autônomo de 1.000 MW e cibersegurança industrial em nível de protocolo.",
+    "keyTakeaways": "O PCS formador de rede da DEA fornece inércia sintética e capacidade de black-start para redes fracas com mais de 50% de penetração renovável, enquanto o DCS autônomo e os firewalls OT IEC 62443 da DEC protegem usinas de 1.000 MW contra ciberameaças em nível de protocolo.",
+    "sections": [
+      {
+        "heading": "Por Que Redes Renováveis Fracas Exigem PCS Formadores de Rede e SVGs de Alta Tensão",
+        "body": "À medida que geradores síncronos térmicos são descomissionados, operadores nacionais de transmissão na Europa, América Latina e Sudeste Asiático enfrentam queda na relação de curto-circuito (SCR) e instabilidade de tensão. A Dongfang Automation (DEA) e a Dongfang Hitachi combinam PCS de armazenamento formadores de rede (controle de máquina síncrona virtual), inversores VFD de alta tensão de 3 kV–10 kV (>98% de eficiência) e SVGs dinâmicos rápidos para fornecer suporte reativo de tensão em milissegundos e inércia sintética."
+      },
+      {
+        "heading": "Cibersegurança Confiança Zero IEC 62443 para DCS e SCADA de Usinas Elétricas",
+        "body": "Usinas elétricas modernas enfrentam requisitos rigorosos de cibersegurança como NERC CIP e IEC 62443. A DEC Zhongneng incorpora firewalls OT em hardware com inspeção profunda de pacotes para IEC 61850, IEC 60870-5-104, DNP3 e Modbus diretamente no DCS autônomo e nas arquiteturas SCADA renováveis da DEA, assegurando controle determinístico em tempo real sem movimentação lateral não autorizada."
+      }
+    ],
+    "comparisonTable": {
+      "caption": "Comparativo de Suporte e Controle de Rede: PCS Formador de Rede vs. Inversor Seguidor de Rede Convencional",
+      "headers": [
+        "Capacidade",
+        "PCS Formador de Rede DEA + DCS Autônomo",
+        "Inversor Seguidor de Rede Convencional"
+      ],
+      "rows": [
+        [
+          "Inércia Sintética e Modo Fonte de Tensão",
+          "Máquina Síncrona Virtual (VSM) integrada",
+          "Não suportado (exige rede forte)"
+        ],
+        [
+          "Relação Mínima de Curto-Circuito (SCR)",
+          "Opera estavelmente até SCR < 1,2 e em ilha",
+          "Instável abaixo de SCR 2,0"
+        ],
+        [
+          "Capacidade de Black-Start",
+          "Black-start autônomo completo em ilha",
+          "Nenhuma"
+        ],
+        [
+          "Conformidade de Cibersegurança OT",
+          "Inspeção profunda de protocolos IEC 62443",
+          "Apenas firewall de TI básico"
+        ],
+        [
+          "Conformidade De-NOx de Gases (Térmica)",
+          ">90% eficiência catalisador SCR (<1% conv. SO₂)",
+          "N/A"
+        ]
+      ]
+    },
+    "faqs": [
+      {
+        "question": "O DCS autônomo da DEA pode modernizar usinas térmicas ou hidrelétricas existentes de terceiros?",
+        "answer": "Sim. A DEA fornece pacotes de migração DCS/DEH online em fases compatíveis com E/S de campo e instrumentação de turbina existentes, reduzindo janelas de parada de retrofit e eliminando dependência de fabricantes OEM legados."
+      },
+      {
+        "question": "Quais protocolos industriais de rede são inspecionados pelos firewalls OT da DEC Zhongneng?",
+        "answer": "Os dispositivos de cibersegurança IEC 62443 da DEC realizam inspeção profunda de pacotes em velocidade de linha para IEC 61850, IEC 60870-5-104, DNP3, OPC UA e Modbus TCP em subestações e usinas elétricas."
+      },
+      {
+        "question": "A DEC fornece regeneração de catalisadores SCR De-NOx além de módulos novos tipo colmeia e placa?",
+        "answer": "Sim. A DEC Kaitairui fornece catalisadores SCR novos tipo colmeia e placa de emissões ultrabaixas (>90% de remoção de NOx), além de regeneração química completa e programas de reciclagem em conformidade ambiental."
+      }
+    ]
+  },
+  "turnkey-power-epc-delivery-belt-road-utilities": {
+    "title": "Entrega EPC Chave na Mão de Usinas Elétricas em Mais de 80 Países: Integrando Manufatura OEM e Logística de 1.000 Toneladas",
+    "summary": "Como a DEC International reduz em 15%–20% o risco de cronograma EPC em usinas hidrelétricas, a gás, eólicas, solares e térmicas ultrassupercríticas de centenas de MW por meio de controle OEM próprio e transporte pesado SPMT.",
+    "keyTakeaways": "Com mais de 600 GW entregues em mais de 80 países — incluindo Gibe III de 1.870 MW na Etiópia, Port Qasim de 2×660 MW no Paquistão, Duyen Hai no Vietnã e Navoi CCGT de 450 MW no Uzbequistão —, o EPC chave na mão liderado por OEM da DEC reduz riscos de interface e antecipa a data de operação comercial (COD).",
+    "sections": [
+      {
+        "heading": "Por Que o EPC Chave na Mão Liderado por OEM Supera a Contratação Fragmentada Multifornecedor",
+        "body": "Projetos elétricos tradicionais frequentemente sofrem atrasos de 6 a 18 meses na entrada em operação comercial (COD) devido a disputas de interface entre fornecedores de caldeira, turbina, gerador, DCS e obras civis. Como fabricante OEM verticalmente integrado de porte global, a DEC projeta e fabrica toda a ilha de geração — turbinas a vapor/gás/hidráulicas, geradores, caldeiras, DCS e subestações — sob uma garantia única de desempenho FIDIC apoiada por coordenação de financiamento de crédito à exportação."
+      },
+      {
+        "heading": "Logística Superdimensionada SPMT de 1.000 Toneladas para Locais Costeiros e Sem Litoral",
+        "body": "Transportar estatores de geradores de 400 toneladas, rotores hidráulicos de 8,8 m ou pás eólicas de 100 m de Sichuan e das bases costeiras de fabricação até locais no interior da Ásia Central, África ou América do Sul exige engenharia multimodal especializada. A divisão de logística pesada da DEC executa afretamento marítimo ponta a ponta, transbordo em barcaças Ro-Ro, estudos de reforço de pontes e comboios rodoviários SPMT de 1.000 toneladas sob apólice única."
+      }
+    ],
+    "comparisonTable": {
+      "caption": "Histórico Verificado de Projetos EPC Chave na Mão da DEC International",
+      "headers": [
+        "Projeto Emblemático",
+        "País / Região",
+        "Tecnologia e Capacidade",
+        "Destaque Principal de Entrega"
+      ],
+      "rows": [
+        [
+          "Usina Hidrelétrica Gibe III",
+          "Etiópia (África Oriental)",
+          "1.870 MW (10 × 187 MW Francis)",
+          "Maior espinha dorsal hidrelétrica da África Oriental"
+        ],
+        [
+          "Usina Elétrica Port Qasim",
+          "Paquistão (CPEC)",
+          "2 × 660 MW Térmica Supercrítica",
+          "Concluída antes do prazo no âmbito do CPEC"
+        ],
+        [
+          "Usinas Duyen Hai 1 e 3",
+          "Vietnã (ASEAN)",
+          "4 × 622 MW EPC Térmico Costeiro",
+          "FGD completo por água do mar e emissões ultrabaixas"
+        ],
+        [
+          "Ciclo Combinado Navoi",
+          "Uzbequistão (Ásia Central)",
+          "450 MW Turbina a Gás CCGT",
+          "Modernização de rede de alta eficiência"
+        ],
+        [
+          "Parque Eólico Aysha",
+          "Etiópia (África Oriental)",
+          "EPC Eólico em Escala de Rede",
+          "Energia renovável limpa para o Chifre da África"
+        ]
+      ]
+    },
+    "faqs": [
+      {
+        "question": "A DEC executa contratos EPC chave na mão completos pelo Livro Prata da FIDIC, incluindo obras civis e O&M?",
+        "answer": "Sim. A DEC International entrega escopo EPC completo cobrindo projeto de viabilidade, fabricação de equipamentos OEM, construção civil, montagem eletromecânica, comissionamento, testes de desempenho e treinamento de O&M de longo prazo."
+      },
+      {
+        "question": "A DEC pode apoiar concessionárias estatais e produtores independentes (IPPs) na estruturação de financiamento?",
+        "answer": "Sim. A DEC colabora com agências internacionais de crédito à exportação (ECAs), bancos multilaterais de desenvolvimento e instituições financeiras comerciais para estruturar pacotes financiáveis EPC+F."
+      },
+      {
+        "question": "Como a DEC gerencia o transporte de equipamentos superdimensionados para regiões sem saída para o mar?",
+        "answer": "A equipe de logística pesada da DEC realiza levantamentos de rotas e capacidade de pontes anos antes do embarque, mobilizando navios heavy-lift afretados, vagões ferroviários schnabel e carretas modulares SPMT de 1.000 toneladas diretamente até o gancho da casa de força."
+      }
+    ]
+  }
+}

@@ -1,0 +1,282 @@
+{
+  "dec-baihetan-1000mw-hydro": {
+    "title": "Generator Hidro Francis 1.000 MW: Pelajaran Rekayasa dari Baihetan bagi Jaringan Beban Dasar Global",
+    "summary": "Bagaimana China Dongfang Electric Corporation (DFEM) mencapai efisiensi hidrolik >96,7%, getaran nol pada beban penuh, serta keandalan stator berpendingin udara 100% pada generator hidroelektrik unit tunggal 1.000 MW pertama di dunia.",
+    "keyTakeaways": "Generator turbin hidro Francis 1.000 MW milik Dongfang Electric di Baihetan mencapai efisiensi hidrolik puncak 96,7% dan stabilitas beban penuh pada rentang head 160–243 m dengan runner bilah panjang-pendek 8,87 m serta stator berpendingin udara penuh, menekan LCOE hingga 14% dibandingkan unit konvensional 700 MW.",
+    "sections": [
+      {
+        "heading": "Menembus Batas Hidrolik & Struktural Unit Tunggal 1.000 MW",
+        "body": "Daerah aliran sungai besar di Amerika Selatan, Afrika, dan Asia Tengah semakin membutuhkan kapasitas unit tunggal ultra-besar untuk meminimalkan penggalian gua bawah tanah dan biaya modal infrastruktur pendukung (BOP). Di Baihetan, Dongfang Electric Machinery (DFEM) merekayasa runner Francis baja tahan karat martensitik berdiameter 8,87 meter dengan arsitektur inovatif 15 bilah panjang + 15 bilah pendek. Optimasi Computational Fluid Dynamics (CFD) menghilangkan pulsasi tekanan pipa isap (draft-tube) pada seluruh rentang operasi beban parsial (40%–100%), menjamin fleksibilitas pasokan terjadwal berkelanjutan bagi jaringan dengan penetrasi tinggi energi angin dan surya yang intermiten."
+      },
+      {
+        "heading": "Pendinginan Udara Penuh & Keandalan Isolasi Kelas F/H",
+        "body": "Berbeda dari desain kelas gigawatt berpendingin air generasi lama yang berisiko mengalami kebocoran air deionisasi dan waktu henti O&M lebih tinggi, generator 1.000 MW DEC mengandalkan sirkuit ventilasi radial/evaporatif udara penuh yang dipadukan dengan isolasi stator mika-epoksi VPI Kelas F/H produksi Sichuan Dongshu. Suhu operasi tetap jauh di bawah batas kenaikan suhu Kelas B IEC 60034 pada tegangan terminal 24 kV, memperpanjang umur belitan stator melampaui 40 tahun."
+      }
+    ],
+    "comparisonTable": {
+      "caption": "Tolok Ukur Teknis: Unit Francis 1.000 MW DEC vs Unit Hidro Konvensional 700 MW",
+      "headers": ["Parameter Rekayasa", "Kelas 1.000 MW DEC (Baihetan)", "Kelas Konvensional 700 MW"],
+      "rows": [
+        ["Daya Terukur Unit Tunggal", "1.000 MW (1.111 MVA)", "700 MW (778 MVA)"],
+        ["Efisiensi Hidrolik Puncak", "> 96,7% (Terverifikasi IEC 60041)", "94,8% – 95,5%"],
+        ["Arsitektur Runner", "Francis Bilah Panjang-Pendek 8,87 m", "Francis Standar 13–15 Bilah"],
+        ["Sistem Pendinginan Generator", "100% Pendingin Udara Penuh (Nol Risiko Bocor Air)", "Stator Pendingin Air + Rotor Udara"],
+        ["Volume Galian Sipil Gua per GW", "Penghematan galian 18% hingga 22%", "Basis Awal (100%)"]
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Apakah DEC dapat menskalakan teknologi runner Francis Baihetan untuk tender PLTA internasional 100 MW–500 MW?",
+        "answer": "Ya. DFEM menerapkan desain hidrolik bilah panjang-pendek berbasis CFD dan sistem isolasi VPI yang sama untuk proyek PLTA Francis, Pelton, Kaplan 50 MW hingga 1.000 MW serta PLTA pompa 10–450 MW di seluruh dunia, termasuk PLTA Gibe III 1.870 MW di Ethiopia."
+      },
+      {
+        "question": "Mengapa pendinginan udara penuh menurunkan biaya O&M bagi operator PLTA utilitas?",
+        "answer": "Penghapusan sistem pendingin air melalui konduktor berongga stator meniadakan instalasi pengolahan air deionisasi, risiko kebocoran cincin segel, serta pengeringan belitan tak terencana, sehingga memangkas waktu henti pemeliharaan tahunan hingga 25%."
+      },
+      {
+        "question": "Standar pengujian internasional apa yang berlaku pada pengiriman peralatan PLTA DEC?",
+        "answer": "Seluruh turbin dan generator hidro DEC mematuhi IEC 60041 (uji penerimaan kinerja hidrolik), IEC 60034 (mesin listrik berputar), standar tekan ASME/EN, serta pengujian saksi pihak ketiga oleh SGS, TUV, atau konsultan teknik pemilik proyek."
+      }
+    ]
+  },
+  "dec-18mw-offshore-wind": {
+    "title": "Platform Turbin Angin Lepas Pantai Penggerak Langsung 18 MW–26 MW: Ketahanan Topan & Optimasi LCOE",
+    "summary": "Ulasan rekayasa mengenai turbin angin lepas pantai PMG penggerak langsung 18 MW–26 MW milik DEC, yang memadukan rotor serat karbon 260 m–310 m, kontrol ketahanan topan Kategori 17, dan pelapis maritim C5-M Dongshu.",
+    "keyTakeaways": "Turbin angin lepas pantai magnet permanen penggerak langsung 18 MW–26 MW DEC menghasilkan 72–100 GWh per unit setiap tahun, tahan hembusan super-topan 77 m/s sesuai IEC Class S, dan mengurangi jumlah fondasi lepas pantai lebih dari 30% dibanding platform 12 MW.",
+    "sections": [
+      {
+        "heading": "Mengapa Platform PMG Penggerak Langsung Ultra-Besar Mendominasi Keekonomian Laut Dalam",
+        "body": "Baja fondasi lepas pantai, kapal pemasang monopile, dan kabel bawah laut antar-turbin menyumbang lebih dari 45% CAPEX ladang angin lepas pantai. Beralih dari turbin 10–12 MW ke platform generator magnet permanen penggerak langsung (PMG) 18 MW–26 MW DEC mengurangi jumlah titik turbin lebih dari 30% untuk ladang angin 1 GW. Penghapusan gearbox kecepatan tinggi menghilangkan titik kegagalan mekanis nomor satu di lepas pantai, sementara konverter daya penuh menghadirkan kapabilitas pembentuk jaringan (grid-forming) dan fault ride-through yang unggul."
+      },
+      {
+        "heading": "Komposit Bilah Terintegrasi & Perlindungan Korosi Laut C5-M",
+        "body": "Rantai pasok terintegrasi vertikal DEC memadukan bilah aerodinamis 126 m–150 m yang diinfusi resin epoksi bersertifikasi DNV GL serta spar cap pultrusi serat karbon (DQ230E) dari Sichuan Dongshu dengan sistem pelapis anti-korosi menara berlapis ISO 12944 C5-M / CX. Kontrol yaw tahan topan redundan ganda aktif dan peredaman pitch bilah independen menjaga beban struktural tetap dalam margin fatik DNV-ST-0437 selama umur desain lepas pantai 25 tahun."
+      }
+    ],
+    "comparisonTable": {
+      "caption": "Perbandingan Ladang Angin Lepas Pantai 1 GW: Turbin DEC 18–26 MW vs Turbin 12 MW Lama",
+      "headers": ["Metrik", "DEC 18 MW – 26 MW Penggerak Langsung", "Turbin Ber-Gearbox 12 MW Lama"],
+      "rows": [
+        ["Jumlah Turbin untuk 1 GW", "39 – 56 Unit", "84 Unit"],
+        ["Diameter Rotor", "260 m – 310 m", "220 m"],
+        ["Produksi Energi Tahunan / Unit", "72 – 100 GWh (pada 10 m/s)", "45 – 50 GWh (pada 10 m/s)"],
+        ["Ketahanan Hembusan Ekstrem (IEC)", "77 m/s (Super-Topan Class S)", "57 – 70 m/s"],
+        ["CAPEX BOP & Fondasi Lepas Pantai", "Penghematan 22% hingga 28%", "Basis Awal (100%)"]
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Bagaimana DEC melindungi turbin lepas pantai 18 MW–26 MW terhadap topan ekstrem?",
+        "answer": "DEC mengintegrasikan kontrol yaw pelacak topan aktif, sistem pitch bilah independen berdaya baterai redundan, serta bilah serat karbon aeroelastis diperkuat yang tersertifikasi untuk hembusan ekstrem 77 m/s berdasarkan IEC 61400 Class S."
+      },
+      {
+        "question": "Apakah platform turbin angin lepas pantai DEC tersedia untuk proyek internasional di luar Tiongkok?",
+        "answer": "Ya. DEC memasok turbin angin darat dan lepas pantai sesuai standar IEC dan DNV secara global, didukung referensi eksekusi EPC termasuk Ladang Angin Aysha di Ethiopia serta tender utilitas multi-GW di Asia Tenggara, Eropa, dan Amerika Latin."
+      },
+      {
+        "question": "Keunggulan pemeliharaan apa yang ditawarkan PMG penggerak langsung di lepas pantai?",
+        "answer": "Menghilangkan gearbox multi-tahap meniadakan penggantian oli gearbox, keausan bantalan kecepatan tinggi, dan penyewaan kapal derek berat, sehingga meningkatkan ketersediaan operasi lepas pantai di atas 98%."
+      }
+    ]
+  },
+  "honghua-middle-east-contract": {
+    "title": "Rig Gurun VFD 9.000 m Standar API & Perekahan Listrik 6.000 HP: Menekan Biaya Pengeboran di Cekungan Ekstrem",
+    "summary": "Bagaimana Honghua Group (anak perusahaan DEC, 00196.HK) memadukan rig darat VFD digital bersuhu gurun +55°C dengan armada perekahan listrik 6.000 HP untuk memangkas biaya bahan bakar 40% dan mempercepat perpindahan rig antar-lokasi.",
+    "keyTakeaways": "Rig darat VFD digital 9.000 m bersertifikasi API Spec 4F/7K/8C milik Honghua beroperasi kontinu pada suhu gurun +55°C dengan sistem berjalan cepat 4 hari, sementara armada perekahan listrik 6.000 HP menekan biaya bahan bakar dan pemeliharaan lebih dari 40% dibanding unit diesel.",
+    "sections": [
+      {
+        "heading": "Dirancang untuk Badai Pasir Gurun +55°C & Reservoir Ultra-Dalam 9.000 m–12.000 m",
+        "body": "Perusahaan minyak nasional (NOC) di Arab Saudi, UEA, Kuwait, Irak, dan Oman menghadapi kedalaman pengeboran yang kian meningkat serta target emisi HSE yang ketat. Rig darat AC VFD digital penuh seri DBS dari Honghua Group (3.000 m hingga 12.000 m) mengintegrasikan ruang VFD bertekanan kedap pasir, pendingin penukar panas untuk suhu ambien +55°C, iron roughneck otomatis, dan sistem berjalan hidrolik yang mampu berpindah antar-sumur gugus tanpa pembongkaran menara."
+      },
+      {
+        "heading": "Perekahan Listrik 6.000 HP: Beralih dari Armada Diesel Berbiaya Pemeliharaan Tinggi",
+        "body": "Unit perekahan diesel konvensional 2.500 HP memiliki konsumsi bahan bakar tinggi, membutuhkan ruang untuk lebih dari 18 truk, dan menimbulkan polusi suara. Pompa perekahan listrik 6.000 HP milik Honghua menghasilkan tekanan kontinu 140 MPa (20.000 psi) dari jaringan listrik atau generator turbin gas alam, memangkas separuh luas lokasi pad dan menurunkan total biaya energi penyelesaian sumur sebesar 40%–55%."
+      }
+    ],
+    "comparisonTable": {
+      "caption": "Keekonomian Penyelesaian Sumur: Perekahan Listrik 6.000 HP Honghua vs Perekahan Diesel 2.500 HP",
+      "headers": ["Parameter Operasional", "Perekahan Listrik 6.000 HP Honghua", "Perekahan Diesel 2.500 HP Konvensional"],
+      "rows": [
+        ["Daya Hidrolik Kontinu / Unit", "5.000 – 6.000 HP", "2.000 – 2.500 HP"],
+        ["Tekanan Operasi Maksimum", "140 MPa (20.000 psi)", "105 – 140 MPa"],
+        ["OPEX Bahan Bakar & Energi", "Hemat 40% hingga 55% (Jaringan / Turbin Gas)", "Konsumsi Solar Tinggi"],
+        ["Luas Pad & Jumlah Unit Peralatan", "50% lebih sedikit truk pompa", "Basis Awal (100%)"],
+        ["Kebisingan & Emisi di Lokasi", "< 78 dB(A), Nol Gas Buang Diesel", "> 95 dB(A), Emisi CO₂/NOx Tinggi"]
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Apakah rig pengeboran Honghua memiliki sertifikasi monogram API lengkap untuk tender NOC Timur Tengah?",
+        "answer": "Ya. Honghua Group memegang sertifikasi aktif API Spec 4F (menara & substruktur), API Spec 7K (peralatan pengeboran), API Spec 8C (peralatan pengangkat), serta ISO 9001/14001/45001 yang diakui NOC utama di Timur Tengah, Asia Tengah, dan Amerika Latin."
+      },
+      {
+        "question": "Apakah Honghua dapat memasok paket pengeboran gurun (+55°C) maupun Arktik (-45°C)?",
+        "answer": "Ya. Honghua memasok rig gurun perpindahan cepat khusus untuk operator MENA serta rig Arktik -45°C bermusim dingin penuh yang beroperasi andal di Rusia dan Kazakhstan."
+      },
+      {
+        "question": "Apakah DEC menyediakan paket pembangkit turbin gas siap pakai untuk lokasi perekahan listrik terpencil?",
+        "answer": "Ya. DEC mengintegrasikan pembangkit daya bergerak turbin gas atau bahan bakar ganda secara langsung dengan armada perekahan listrik Honghua dan VFD tegangan tinggi untuk cekungan serpih di luar jaringan."
+      }
+    ]
+  },
+  "dongshu-dnv-certification": {
+    "title": "Resin Infusi Epoksi & Pultrusi Karbon Bersertifikasi DNV GL untuk Bilah Angin Lepas Pantai >120 m",
+    "summary": "Bagaimana Sichuan Dongshu New Materials (dsxcl.dongfang.com) mengatasi pembasahan bilah ultra-panjang, fatik spar cap karbon, dan korosi laut 25 tahun dengan sistem resin komposit bersertifikasi DNV.",
+    "keyTakeaways": "Resin epoksi infusi vakum bersertifikasi DNV GL dari Sichuan Dongshu memiliki viskositas campuran ultra-rendah (<260 mPa·s pada 25°C) dan Tg >105°C, memungkinkan infusi bebas cacat pada bilah lepas pantai 120 m–150 m sekaligus memangkas waktu siklus cetakan 12%–15%.",
+    "sections": [
+      {
+        "heading": "Mengatasi Infusi Bebas Rongga & Kontrol Eksoterm pada Bilah Lepas Pantai 120 m–150 m",
+        "body": "Saat panjang bilah turbin angin lepas pantai melampaui 120 meter, ketebalan laminasi pangkal bilah melebihi 100 mm. Sistem epoksi standar kerap mengalami puncak eksoterm berlebihan atau pembasahan serat yang tidak sempurna. Sichuan Dongshu New Materials (anak perusahaan DEC) merekayasa resin infusi vakum berviskositas rendah dengan reaktivitas terukur yang dipadukan dengan pasta perekat struktural berketangguhan tinggi, menghasilkan pembasahan cepat sempurna dan kekuatan geser antarlapisan unggul bersertifikasi DNV GL."
+      },
+      {
+        "heading": "Pultrusi Serat Karbon (DQ230E) & Perlindungan Maritim ISO 12944 C5-M / CX",
+        "body": "Di luar resin infusi, sistem epoksi pultrusi DQ230E/DF127/DF128 dan poliester tak jenuh Dongshu mendukung manufaktur berkecepatan tinggi untuk spar cap serat karbon ultra-kaku serta rumah nacelle kelas maritim. Bersama pelapis anti-korosi 25 tahun ISO 12944 C5-M / CX dan resin lilitan tangki hidrogen Tipe IV 70 MPa, produsen OEM memperoleh satu mitra kimia terkualifikasi untuk seluruh perangkat energi bersih."
+      }
+    ],
+    "comparisonTable": {
+      "caption": "Kinerja Material: Sistem Infusi & Pultrusi DNV Dongshu vs Kelas Standar",
+      "headers": ["Sifat Material", "Kelas Lepas Pantai Dongshu (DNV GL)", "Epoksi Industri Konvensional"],
+      "rows": [
+        ["Viskositas Campuran (25°C)", "200 – 260 mPa·s (Pembasahan Cepat)", "320 – 450 mPa·s"],
+        ["Suhu Transisi Kaca (Tg)", "> 105°C (Margin Termal Tinggi)", "75°C – 85°C"],
+        ["Kekuatan Tarik (Terkuring)", "> 75 MPa", "58 – 68 MPa"],
+        ["Kompatibilitas Panjang Bilah", "Bilah Lepas Pantai 100 m – 150 m+", "Darat Hingga 80 m"],
+        ["Kualifikasi Pihak Ketiga", "Tersertifikasi DNV GL + ISO 9001", "Belum Terverifikasi / Lokal Saja"]
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Apakah Sichuan Dongshu dapat menyediakan sampel teknis dan sertifikat DNV untuk pabrik bilah di luar negeri?",
+        "answer": "Ya. Sichuan Dongshu New Materials mengekspor resin infusi, perekat struktural, dan sistem pultrusi bersertifikasi DNV GL ke seluruh dunia serta menyediakan sampel kualifikasi laboratorium, paket TDS/MSDS, dan dukungan rekayasa proses di lokasi."
+      },
+      {
+        "question": "Kelas isolasi apa saja yang dicakup resin VPI Dongshu untuk generator hidro dan angin?",
+        "answer": "Dongshu memproduksi resin epoksi VPI bebas pelarut dan pernis termodifikasi silikon untuk Kelas F (155°C), Kelas H (180°C), dan Kelas C (220°C+) yang telah teruji pada generator hidro Baihetan 1.000 MW serta PMG angin lepas pantai 26 MW DEC."
+      },
+      {
+        "question": "Apakah pelapis maritim C5-M Dongshu mematuhi batas VOC Eropa dan internasional?",
+        "answer": "Ya. Dongshu memasok sistem pelapis anti-korosi berat padat tinggi rendah VOC dan berbasis air kelas C5-M / CX yang memenuhi persyaratan ketahanan ISO 12944 untuk menara angin lepas pantai, jembatan, dan pembangkit pesisir."
+      }
+    ]
+  },
+  "green-hydrogen-2000nm3-alkaline-vs-pem-electrolyzer": {
+    "title": "Elektroliser Alkali 2.000 Nm³/h vs PEM Kelas MW: Memilih Arsitektur Hidrogen Hijau yang Tepat",
+    "summary": "Panduan rekayasa praktis bagi pengembang amonia hijau, baja hijau, dan Power-to-X utilitas dalam membandingkan tumpukan alkali bertekanan 2.000 Nm³/h, larik PEM kelas MW, serta penyeimbang BESS/CAES hibrida DEC.",
+    "keyTakeaways": "Menggabungkan elektroliser alkali 2.000 Nm³/h DEC (<4,3 kWh/Nm³ DC) untuk produksi beban dasar dengan tumpukan PEM kelas MW (beban dinamis 5%–110%, respons tingkat detik) menurunkan biaya hidrogen hijau terlevelisasi (LCOH) sebesar 18%–24% pada proyek angin-surya yang fluktuatif.",
+    "sections": [
+      {
+        "heading": "Penggabungan Hibrida Alkali + PEM untuk Power-to-X Energi Terbarukan Langsung",
+        "body": "Pusat hidrogen hijau dan amonia hijau skala utilitas di Timur Tengah, Afrika Utara, Australia, dan Amerika Latin harus meredam fluktuasi cepat daya surya dan angin tanpa menghentikan proses sintesis hilir. Arsitektur hibrida DEC memasangkan tumpukan alkali bertekanan 2.000 Nm³/h berefisiensi tinggi (menangani 70%–80% beban dasar stabil dengan CAPEX terendah) dengan elektroliser PEM modular 1–10 MW yang menyerap perubahan daya energi terbarukan dalam hitungan detik."
+      },
+      {
+        "heading": "Penyeimbangan Penyimpanan Multi-Durasi: BESS Berpendingin Cairan 5 MWh & CAES 300 MW",
+        "body": "Untuk menjaga pasokan hidrogen kelas sel bahan bakar ISO 14687 berkemurnian 99,999% secara kontinu, DEC mengintegrasikan BESS kontainer berpendingin cairan 5,0 MWh bersertifikasi UL 9540A untuk peredaman milidetik hingga 4 jam bersama penyimpanan energi udara terkompresi (CAES) 300 MW tanpa pembakaran tambahan untuk penyeimbangan malam hari 6–12 jam — membentuk kawasan energi industri nol karbon terpadu."
+      }
+    ],
+    "comparisonTable": {
+      "caption": "Matriks Pemilihan Elektroliser Hidrogen Hijau DEC",
+      "headers": ["Parameter Teknis", "Tumpukan Alkali 2.000 Nm³/h DEC", "Elektroliser PEM Kelas MW DEC"],
+      "rows": [
+        ["Kapasitas Tumpukan Tunggal", "500 – 2.000 Nm³/h (Kelas 10 MW)", "200 – 2.000 Nm³/h (Modular 1–10 MW)"],
+        ["Konsumsi Energi Spesifik DC", "< 4,3 kWh/Nm³ H₂", "4,4 – 4,7 kWh/Nm³ H₂"],
+        ["Rentang Penurunan Beban Dinamis", "25% – 110%", "5% – 110% (Respons Tingkat Detik)"],
+        ["Kemurnian Hidrogen Keluaran", "99,999% (ISO 14687 pascapemurnian)", "99,999% (ISO 14687 Langsung)"],
+        ["Aplikasi Paling Tepat", "Amonia Hijau / Metanol / Kilang Beban Dasar", "Terhubung Langsung Angin/Surya & Layanan Jaringan"]
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Tingkat kemurnian hidrogen apa yang dihasilkan skid elektroliser dan pemurnian DEC?",
+        "answer": "Skid pemurnian deoksigenasi dan pengeringan terintegrasi DEC secara konsisten menghasilkan hidrogen 99,999% (5N) yang memenuhi spesifikasi kendaraan sel bahan bakar ISO 14687 dan kelas semikonduktor."
+      },
+      {
+        "question": "Apakah DEC dapat memasok pabrik hidrogen hijau kontainer siap pakai untuk lokasi gurun atau pesisir terpencil?",
+        "answer": "Ya. DEC menawarkan skid modular prarakit dan teruji pabrik yang mencakup penyearah (rectifier), elektroliser, pemisahan gas-cair, pemurnian, pengisian 35/70 MPa, dan kontrol BESS."
+      },
+      {
+        "question": "Kapan pengembang sebaiknya memilih CAES 300 MW dibandingkan BESS lithium-ion?",
+        "answer": "BESS lithium-ion 5 MWh optimal untuk pemangkasan puncak 1–4 jam dan respons frekuensi cepat, sedangkan penyimpanan udara terkompresi (CAES) 300 MW DEC mencapai biaya penyimpanan terlevelisasi (LCOS) lebih rendah untuk pergeseran beban jangka panjang 6–12+ jam dengan masa pakai aset 30 tahun."
+      }
+    ]
+  },
+  "grid-forming-pcs-autonomous-dcs-power-plant-cybersecurity": {
+    "title": "PCS Pembentuk Jaringan, DCS Utilitas Mandiri & Pertahanan OT IEC 62443 untuk Jaringan Energi Terbarukan Tinggi",
+    "summary": "Bagaimana Dongfang Automation (DEA) dan DEC Zhongneng menstabilkan jaringan transmisi lemah melalui PCS mesin sinkron virtual, DCS mandiri 1.000 MW, dan keamanan siber industri tingkat protokol.",
+    "keyTakeaways": "PCS pembentuk jaringan DEA memberikan inersia sintetis dan kemampuan black-start bagi jaringan lemah dengan penetrasi energi terbarukan di atas 50%, sementara DCS utilitas mandiri dan firewall OT IEC 62443 DEC melindungi pembangkit 1.000 MW dari ancaman siber tingkat protokol.",
+    "sections": [
+      {
+        "heading": "Mengapa Jaringan Energi Terbarukan Lemah Membutuhkan PCS Pembentuk Jaringan & SVG Tegangan Tinggi",
+        "body": "Seiring pensiunnya generator sinkron termal, operator transmisi nasional di Eropa, Amerika Latin, dan Asia Tenggara menghadapi penurunan rasio hubung singkat (SCR) dan ketidakstabilan tegangan. Dongfang Automation (DEA) dan Dongfang Hitachi menggabungkan PCS penyimpanan energi pembentuk jaringan (kontrol mesin sinkron virtual), VFD tegangan tinggi 3 kV–10 kV (efisiensi >98%), dan SVG dinamis cepat untuk menghadirkan dukungan tegangan reaktif tingkat milidetik serta inersia sintetis."
+      },
+      {
+        "heading": "Keamanan Siber Zero-Trust IEC 62443 untuk DCS & SCADA Pembangkit Listrik",
+        "body": "Pembangkit listrik modern menghadapi mandat keamanan siber ketat seperti NERC CIP dan IEC 62443. DEC Zhongneng menanamkan firewall OT berbasis perangkat keras dengan inspeksi paket mendalam untuk IEC 61850, IEC 60870-5-104, DNP3, dan Modbus langsung ke dalam arsitektur DCS mandiri dan SCADA terbarukan DEA — memastikan kendali waktu nyata deterministik tanpa pergerakan lateral tak sah."
+      }
+    ],
+    "comparisonTable": {
+      "caption": "Perbandingan Dukungan & Kontrol Jaringan: PCS Pembentuk Jaringan DEA vs Inverter Pengikut Jaringan Konvensional",
+      "headers": ["Kapabilitas", "PCS Pembentuk Jaringan DEA + DCS Mandiri", "Inverter Pengikut Jaringan Konvensional"],
+      "rows": [
+        ["Inersia Sintetis & Mode Sumber Tegangan", "Mesin Sinkron Virtual (VSM) Terintegrasi", "Tidak Didukung (Butuh Jaringan Kuat)"],
+        ["Rasio Hubung Singkat Jaringan Minimum (SCR)", "Stabil hingga SCR < 1,2 & Operasi Pulau", "Tidak Stabil di bawah SCR 2,0"],
+        ["Kemampuan Black-Start", "Black-Start Pulau Mandiri Penuh", "Tidak Ada"],
+        ["Kepatuhan Keamanan Siber OT", "Inspeksi Protokol Mendalam IEC 62443", "Hanya Firewall TI Dasar"],
+        ["Kepatuhan De-NOx Gas Buang (Termal)", "Efisiensi Katalis SCR >90% (Konversi SO₂ <1%)", "Tidak Berlaku"]
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Apakah DCS mandiri DEA dapat digunakan untuk retrofit pembangkit termal atau hidro pihak ketiga yang sudah ada?",
+        "answer": "Ya. DEA menyediakan paket migrasi DCS/DEH daring bertahap yang kompatibel dengan I/O lapangan dan instrumentasi turbin eksisting, mempersingkat jadwal henti retrofit sekaligus menghilangkan ketergantungan vendor OEM lama."
+      },
+      {
+        "question": "Protokol jaringan industri apa saja yang diinspeksi oleh firewall OT DEC Zhongneng?",
+        "answer": "Perangkat keamanan siber IEC 62443 DEC melakukan inspeksi paket mendalam berkecepatan jalur untuk protokol IEC 61850, IEC 60870-5-104, DNP3, OPC UA, dan Modbus TCP di seluruh gardu induk dan pembangkit listrik."
+      },
+      {
+        "question": "Apakah DEC menyediakan regenerasi katalis SCR De-NOx selain modul sarang lebah/pelat baru?",
+        "answer": "Ya. DEC Kaitairui memasok katalis SCR sarang lebah dan pelat emisi ultra-rendah baru (penyisihan NOx >90%) beserta program regenerasi kimia penuh dan daur ulang sesuai regulasi."
+      }
+    ]
+  },
+  "turnkey-power-epc-delivery-belt-road-utilities": {
+    "title": "Eksekusi EPC Pembangkit Listrik Siap Pakai di 80+ Negara: Integrasi Manufaktur OEM & Logistik 1.000 Ton",
+    "summary": "Bagaimana DEC International menurunkan risiko jadwal EPC sebesar 15%–20% pada pembangkit air, gas, angin, surya, dan termal ultra-superkritis ratusan MW melalui kendali OEM internal dan transportasi berat SPMT.",
+    "keyTakeaways": "Dengan lebih dari 600 GW terpasang di 80+ negara — termasuk PLTA Gibe III 1.870 MW (Ethiopia), Port Qasim 2×660 MW (Pakistan), Duyen Hai (Vietnam), dan Navoi 450 MW CCGT (Uzbekistan) — EPC siap pakai berbasis OEM milik DEC meminimalkan risiko antarmuka dan mempercepat tanggal operasi komersial (COD).",
+    "sections": [
+      {
+        "heading": "Mengapa EPC Siap Pakai Berbasis OEM Mengungguli Pengadaan Multi-Vendor Terfragmentasi",
+        "body": "Proyek pembangkit utilitas tradisional sering mengalami keterlambatan COD selama 6–18 bulan akibat sengketa antarmuka antara kontraktor boiler, turbin, generator, DCS, dan sipil. Sebagai OEM terintegrasi vertikal berskala global, DEC merekayasa dan memproduksi seluruh pulau pembangkit — turbin uap/gas/air, generator, boiler, DCS, dan gardu induk — di bawah satu jaminan kinerja FIDIC tunggal yang didukung koordinasi pembiayaan kredit ekspor."
+      },
+      {
+        "heading": "Logistik Berdimensi Besar SPMT 1.000 Ton ke Lokasi Pedalaman & Pesisir",
+        "body": "Mengangkut stator generator 400 ton, runner hidro 8,8 m, atau bilah angin 100 m dari basis manufaktur Sichuan dan pesisir menuju lokasi pedalaman di Asia Tengah, Afrika, atau Amerika Selatan memerlukan rekayasa multimoda khusus. Divisi logistik berat DEC mengeksekusi penyewaan kapal laut, transfer tongkang Ro-Ro, survei perkuatan jembatan, serta konvoi darat SPMT 1.000 ton secara menyeluruh di bawah satu polis asuransi terpadu."
+      }
+    ],
+    "comparisonTable": {
+      "caption": "Rekam Jejak Terverifikasi Proyek EPC Siap Pakai Internasional DEC",
+      "headers": ["Proyek Unggulan", "Negara / Wilayah", "Teknologi & Kapasitas", "Sorotan Utama Pengiriman"],
+      "rows": [
+        ["PLTA Gibe III", "Ethiopia (Afrika Timur)", "1.870 MW (10 × 187 MW Francis)", "Tulang punggung PLTA terbesar di Afrika Timur"],
+        ["PLTU Port Qasim", "Pakistan (CPEC)", "2 × 660 MW Termal Superkritis", "Selesai lebih cepat dari jadwal di bawah CPEC"],
+        ["Pembangkit Duyen Hai 1 & 3", "Vietnam (ASEAN)", "4 × 622 MW EPC Termal Pesisir", "FGD air laut penuh & emisi ultra-rendah"],
+        ["Siklus Gabungan Navoi", "Uzbekistan (Asia Tengah)", "450 MW Turbin Gas CCGT", "Modernisasi jaringan berefisiensi tinggi"],
+        ["Ladang Angin Aysha", "Ethiopia (Afrika Timur)", "EPC Tenaga Angin Skala Utilitas", "Energi terbarukan bersih untuk Tanduk Afrika"]
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Apakah DEC melaksanakan kontrak EPC siap pakai FIDIC Silver Book penuh termasuk pekerjaan sipil dan O&M?",
+        "answer": "Ya. DEC International menangani lingkup EPC menyeluruh mulai dari desain kelayakan, manufaktur peralatan OEM, konstruksi sipil, ereksi elektromekanis, komisioning, uji kinerja, hingga pelatihan O&M jangka panjang."
+      },
+      {
+        "question": "Apakah DEC dapat membantu utilitas nasional dan IPP dalam struktur pembiayaan proyek?",
+        "answer": "Ya. DEC berkolaborasi dengan lembaga kredit ekspor internasional (ECA), bank pembangunan multilateral, dan pemberi pinjaman komersial untuk menyusun paket pembiayaan EPC+F yang bankable."
+      },
+      {
+        "question": "Bagaimana DEC mengelola transportasi peralatan berdimensi besar ke wilayah terkurung daratan?",
+        "answer": "Tim logistik peralatan berat DEC melakukan survei rute dan beban jembatan bertahun-tahun sebelum pengapalan, mengerahkan kapal angkat berat sewaan, gerbong kereta schnabel, serta trailer modular SPMT 1.000 ton langsung hingga kait derek ruang turbin."
+      }
+    ]
+  }
+}

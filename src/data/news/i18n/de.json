@@ -1,0 +1,456 @@
+{
+  "dec-baihetan-1000mw-hydro": {
+    "title": "1.000-MW-Francis-Wasserkraftgeneratoren: Engineering-Erkenntnisse aus Baihetan für globale Grundlastnetze",
+    "summary": "Wie China Dongfang Electric Corporation (DFEM) beim weltweit ersten 1.000-MW-Einzelblock-Wasserkraftgenerator über 96,7 % hydraulischen Wirkungsgrad, vibrationsfreien Volllastbetrieb und 100 % luftgekühlte Statorzuverlässigkeit realisierte.",
+    "keyTakeaways": "Der 1.000-MW-Francis-Wasserturbinengenerator von Dongfang Electric in Baihetan erzielt 96,7 % hydraulischen Spitzenwirkungsgrad und volle Volllaststabilität über einen Fallhöhenbereich von 160–243 m durch ein 8,87-m-Laufrad mit Lang-Kurz-Beschaufelung und vollständig luftgekühltem Stator – und senkt die Stromgestehungskosten (LCOE) um bis zu 14 % gegenüber konventionellen 700-MW-Blöcken.",
+    "sections": [
+      {
+        "heading": "Durchbruch der hydraulischen und strukturellen 1.000-MW-Einzelblockgrenze",
+        "body": "Große Flusssysteme in Südamerika, Afrika und Zentralasien erfordern zunehmend sehr hohe Einzelblockleistungen, um den Kavernenausbruch im Tiefbau und die Investitionskosten der Nebenanlagen zu minimieren. In Baihetan entwickelte Dongfang Electric Machinery (DFEM) ein 8,87 Meter großes Francis-Laufrad aus martensitischem Edelstahl mit einer innovativen Beschaufelung aus 15 langen und 15 kurzen Schaufeln. Durch numerische Strömungssimulation (CFD) wurden Saugrohr-Druckpulsationen über den gesamten Teillastbereich (40 %–100 %) eliminiert, was eine kontinuierliche, flexibel regelbare Einspeisung für Netze mit hohem Wind- und Solaranteil ermöglicht."
+      },
+      {
+        "heading": "Vollständige Luftkühlung & Isolationszuverlässigkeit der Wärmeklasse F/H",
+        "body": "Im Gegensatz zu älteren wassergekühlten Gigawatt-Konstruktionen, die Risiken durch Deionat-Leckagen und längere Instandhaltungsstillstände mit sich bringen, nutzt der 1.000-MW-Generator von DEC ein fortschrittliches rein luftgekühltes Verdunstungs-/Radialbelüftungssystem in Verbindung mit VPI-Glimmer-Epoxid-Statorisolierung der Klassen F/H von Sichuan Dongshu. Die Betriebstemperaturen bleiben bei 24 kV Klemmenspannung deutlich unter den IEC-60034-Grenzwerten der Wärmeklasse B und verlängern die Lebensdauer der Statorwicklung auf über 40 Jahre."
+      }
+    ],
+    "comparisonTable": {
+      "caption": "Technischer Benchmark: DEC 1.000-MW-Francis-Block vs. konventioneller 700-MW-Wasserkraftblock",
+      "headers": [
+        "Technischer Parameter",
+        "DEC 1.000-MW-Klasse (Baihetan)",
+        "Konventionelle 700-MW-Klasse"
+      ],
+      "rows": [
+        [
+          "Nennleistung je Einzelblock",
+          "1.000 MW (1.111 MVA)",
+          "700 MW (778 MVA)"
+        ],
+        [
+          "Hydraulischer Spitzenwirkungsgrad",
+          "> 96,7 % (nach IEC 60041 verifiziert)",
+          "94,8 % – 95,5 %"
+        ],
+        [
+          "Laufradarchitektur",
+          "8,87 m Francis-Laufrad mit Lang-Kurz-Schaufeln",
+          "Standard-Francis-Laufrad mit 13–15 Schaufeln"
+        ],
+        [
+          "Generatorkühlsystem",
+          "100 % Voll-Luftkühlung (kein Wasserleckagerisiko)",
+          "Wassergekühlter Stator + luftgekühlter Rotor"
+        ],
+        [
+          "Kavernen-Bauvolumen je GW",
+          "-18 % bis -22 % Ausbrucheinsparung",
+          "Referenz (100 %)"
+        ]
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Kann DEC seine Baihetan-Francis-Laufradtechnologie auf internationale Wasserkraft-Ausschreibungen von 100 MW bis 500 MW skalieren?",
+        "answer": "Ja. DFEM setzt dieselbe CFD-gestützte Lang-Kurz-Schaufel-Hydraulik und VPI-Isolierungstechnik weltweit für Francis-, Pelton- und Kaplan-Anlagen von 50 MW bis 1.000 MW sowie für 10–450-MW-Pumpspeicherkraftwerke ein – darunter das 1.870-MW-Kraftwerk Gibe III in Äthiopien."
+      },
+      {
+        "question": "Warum senkt eine reine Luftkühlung die Betriebs- und Wartungskosten (O&M) für Wasserkraftbetreiber?",
+        "answer": "Der Verzicht auf Hohlleiter-Statorwasserkühlung macht Deionat-Aufbereitungsanlagen überflüssig, eliminiert Dichtungsleckagen sowie ungeplante Wicklungstrocknungen und reduziert jährliche Wartungsstillstände um bis zu 25 %."
+      },
+      {
+        "question": "Welche internationalen Prüfnormen gelten für die Auslieferung von DEC-Wasserkraftanlagen?",
+        "answer": "Alle Wasserturbinen und Generatoren von DEC erfüllen IEC 60041 (hydraulische Abnahmemessungen), IEC 60034 (drehende elektrische Maschinen), ASME-/EN-Druckgerätenormen sowie unabhängige Werksabnahmen durch SGS, TÜV oder den Owner's Engineer des Auftraggebers."
+      }
+    ]
+  },
+  "dec-18mw-offshore-wind": {
+    "title": "Direktgetriebene 18-MW–26-MW-Offshore-Windplattformen: Taifunfestigkeit & LCOE-Optimierung",
+    "summary": "Eine technische Detailanalyse der direktgetriebenen 18-MW–26-MW-PMG-Offshore-Windturbinen von DEC mit 260 m–310 m Carbonfaser-Rotoren, Überlebensregelung für Taifune der Kategorie 17 und maritimen Dongshu-C5-M-Beschichtungen.",
+    "keyTakeaways": "Die direktgetriebenen Permanentmagnet-Offshore-Windkraftanlagen von DEC (18 MW–26 MW) erzeugen 72–100 GWh pro Einheit und Jahr, widerstehen Supertaifun-Böen bis 77 m/s gemäß IEC Klasse S und reduzieren die Anzahl der Offshore-Fundamente gegenüber 12-MW-Plattformen um über 30 %.",
+    "sections": [
+      {
+        "heading": "Warum Ultrahochleistungs-PMG-Direktantriebe die Wirtschaftlichkeit von Tiefwasser-Offshore-Parks prägen",
+        "body": "Offshore-Fundamentstahl, Monopile-Errichterschiffe und parkinterne Seekabel machen über 45 % der Investitionskosten (CAPEX) eines Offshore-Windparks aus. Der Übergang von 10–12-MW-Anlagen auf die direktgetriebene 18-MW–26-MW-Permanentmagnetgenerator-Plattform (PMG) von DEC verringert die Gesamtzahl der Turbinenstandorte für einen 1-GW-Windpark um mehr als 30 %. Der Wegfall des schnelllaufenden Getriebes beseitigt die häufigste mechanische Ausfallquelle auf See, während Vollumrichter eine überlegene netzbildende Fehlerdurchfahrt (FRT) bieten."
+      },
+      {
+        "heading": "Integrierte Rotorblatt-Verbundstoffe & maritimer Korrosionsschutz nach C5-M",
+        "body": "Die vertikal integrierte Lieferkette von DEC kombiniert 126 m–150 m lange aerodynamische Rotorblätter – gefertigt mit DNV-GL-zertifizierten Epoxidharzen und pultrudierten Carbonfaser-Holmgurten (DQ230E) von Sichuan Dongshu – mit mehrschichtigen Turm-Korrosionsschutzsystemen nach ISO 12944 C5-M / CX. Aktive doppelt redundante Taifun-Windnachführung und Einzelblatt-Pitchdämpfung halten die Strukturbelastungen über eine 25-jährige Offshore-Lebensdauer sicher innerhalb der Ermüdungsgrenzen von DNV-ST-0437."
+      }
+    ],
+    "comparisonTable": {
+      "caption": "1-GW-Offshore-Windpark im Vergleich: DEC 18–26 MW vs. konventionelle 12-MW-Turbinen",
+      "headers": [
+        "Kennzahl",
+        "DEC 18 MW – 26 MW Direktantrieb",
+        "Konventionelle 12-MW-Getriebeturbine"
+      ],
+      "rows": [
+        [
+          "Erforderliche Anlagen für 1 GW",
+          "39 – 56 Anlagen",
+          "84 Anlagen"
+        ],
+        [
+          "Rotordurchmesser",
+          "260 m – 310 m",
+          "220 m"
+        ],
+        [
+          "Jahresenergieertrag / Anlage",
+          "72 – 100 GWh (bei 10 m/s)",
+          "45 – 50 GWh (bei 10 m/s)"
+        ],
+        [
+          "Extremböen-Beständigkeit (IEC)",
+          "77 m/s (Supertaifun Klasse S)",
+          "57 – 70 m/s"
+        ],
+        [
+          "Offshore-BOP- & Fundament-CAPEX",
+          "Einsparung von -22 % bis -28 %",
+          "Referenz (100 %)"
+        ]
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Wie schützt DEC seine 18-MW–26-MW-Offshore-Turbinen gegen Extremtaifune?",
+        "answer": "DEC kombiniert aktive Taifun-Nachführungsregelung, redundante batteriegepufferte Einzelblatt-Pitchsysteme sowie verstärkte aeroelastische Carbonfaser-Rotorblätter, die nach IEC 61400 Klasse S für Extremböen von 77 m/s zertifiziert sind."
+      },
+      {
+        "question": "Sind die Offshore-Windplattformen von DEC auch für internationale Projekte außerhalb Chinas verfügbar?",
+        "answer": "Ja. DEC liefert IEC- und DNV-konforme Onshore- und Offshore-Windkraftanlagen weltweit, gestützt auf EPC-Referenzen wie den Windpark Aysha in Äthiopien sowie Multi-GW-Ausschreibungen in Südostasien, Europa und Lateinamerika."
+      },
+      {
+        "question": "Welchen Wartungsvorteil bietet der PMG-Direktantrieb im Offshore-Einsatz?",
+        "answer": "Durch den Verzicht auf ein mehrstufiges Getriebe entfallen Getriebeölwechsel, Verschleiß an schnelllaufenden Lagern sowie kostspielige Schwerlast-Kranschiffeinsätze – die Offshore-Verfügbarkeit steigt nachhaltig über 98 %."
+      }
+    ]
+  },
+  "honghua-middle-east-contract": {
+    "title": "9.000-m-API-Wüsten-VFD-Bohranlagen & elektrische 6.000-HP-Fracking-Flotten: Bohrkosten in rauen Lagerstätten senken",
+    "summary": "Wie die Honghua Group (eine DEC-Tochtergesellschaft, 00196.HK) wüstentaugliche digitale +55-°C-VFD-Landbohranlagen und elektrische 6.000-HP-Fracking-Flotten kombiniert, um Kraftstoffkosten um 40 % zu senken und Standortwechsel zu beschleunigen.",
+    "keyTakeaways": "Die nach API Spec 4F/7K/8C zertifizierten digitalen 9.000-m-VFD-Landbohranlagen von Honghua arbeiten im Dauerbetrieb bei +55 °C Wüstentemperatur mit 4-Tage-Schnellversatzsystemen, während die elektrischen 6.000-HP-Fracking-Flotten Kraftstoff- und Wartungskosten gegenüber Dieselflotten um über 40 % senken.",
+    "sections": [
+      {
+        "heading": "Ausgelegt für +55-°C-Wüstensandstürme und übertiefe Lagerstätten von 9.000 m bis 12.000 m",
+        "body": "Nationale Ölgesellschaften in Saudi-Arabien, den VAE, Kuwait, dem Irak und Oman stehen vor zunehmenden Bohrtiefen und strengen HSE-Emissionsvorgaben. Die volldigitalen AC-VFD-Landbohranlagen der DBS-Serie von Honghua Group (3.000 m bis 12.000 m) vereinen überdruckgeschützte sanddichte VFD-Container, Wärmetauscher-Kühlung für +55 °C Umgebungstemperatur, automatisierte Iron Roughnecks sowie hydraulische Walking-Systeme zum Versatz auf Mehrloch-Clusterplätzen ohne Abbau."
+      },
+      {
+        "heading": "Elektrisches 6.000-HP-Fracking: Der Abschied von wartungsintensiven Dieselflotten",
+        "body": "Konventionelle 2.500-HP-Diesel-Fracking-Flotten verursachen hohen Kraftstoffverbrauch, benötigen Stellflächen für über 18 Lkw und erzeugen erhebliche Lärmemissionen. Die elektrische 6.000-HP-Fracking-Pumpe von Honghua liefert 140 MPa (20.000 psi) Dauerdruck aus dem Stromnetz oder über Gasturbinengeneratoren, halbiert den Platzbedarf auf der Bohrplattform und reduziert die gesamten Energiekosten der Bohrlochkomplettierung um 40 %–55 %."
+      }
+    ],
+    "comparisonTable": {
+      "caption": "Wirtschaftlichkeit der Bohrlochkomplettierung: Honghua 6.000-HP-Elektro-Frac vs. 2.500-HP-Diesel-Frac",
+      "headers": [
+        "Betriebsparameter",
+        "Honghua 6.000-HP-Elektro-Frac",
+        "Konventionelles 2.500-HP-Diesel-Frac"
+      ],
+      "rows": [
+        [
+          "Hydraulische Dauerleistung / Einheit",
+          "5.000 – 6.000 HP",
+          "2.000 – 2.500 HP"
+        ],
+        [
+          "Maximaler Behandlungsdruck",
+          "140 MPa (20.000 psi)",
+          "105 – 140 MPa"
+        ],
+        [
+          "Kraftstoff- & Energie-OPEX",
+          "-40 % bis -55 % (Netz / Gasturbine)",
+          "Hoher Dieselverbrauch"
+        ],
+        [
+          "Platzbedarf & Anlagenanzahl",
+          "50 % weniger Pumpenfahrzeuge",
+          "Referenz (100 %)"
+        ],
+        [
+          "Schallpegel & Emissionen vor Ort",
+          "< 78 dB(A), keine Dieselabgase",
+          "> 95 dB(A), hohe CO₂-/NOx-Emissionen"
+        ]
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Verfügen Honghua-Bohranlagen über vollständige API-Monogramm-Zertifizierungen für Ausschreibungen im Nahen Osten?",
+        "answer": "Ja. Die Honghua Group verfügt über aktive Zertifizierungen nach API Spec 4F (Bohrtürme & Unterbauten), API Spec 7K (Bohrausrüstung), API Spec 8C (Hebezeuge) sowie ISO 9001/14001/45001, die von führenden nationalen Ölgesellschaften im Nahen Osten, in Zentralasien und Lateinamerika anerkannt sind."
+      },
+      {
+        "question": "Kann Honghua sowohl Wüsten- (+55 °C) als auch Arktis-Bohranlagen (-45 °C) liefern?",
+        "answer": "Ja. Honghua liefert spezialisierte Schnellversatz-Wüstenbohranlagen für MENA-Betreiber ebenso wie vollständig winterfeste -45-°C-Arktisanlagen im zuverlässigen Einsatz in Russland und Kasachstan."
+      },
+      {
+        "question": "Bietet DEC schlüsselfertige Gasturbinen-Stromversorgungspakete für netzferne elektrische Fracking-Standorte an?",
+        "answer": "Ja. DEC integriert kompakte mobile Gasturbinen- oder Dual-Fuel-Kraftwerksmodule direkt mit elektrischen Fracking-Flotten von Honghua und Hochspannungs-VFD für netzferne Schiefergasbecken."
+      }
+    ]
+  },
+  "dongshu-dnv-certification": {
+    "title": "DNV-GL-zertifizierte Epoxid-Infusions- und Carbon-Pultrusionsharze für Offshore-Windrotorblätter ab 120 m",
+    "summary": "Wie Sichuan Dongshu New Materials (dsxcl.dongfang.com) die Durchtränkung extrem langer Rotorblätter, die Ermüdungsfestigkeit von Carbon-Holmgurten und den 25-jährigen Offshore-Korrosionsschutz mit DNV-zertifizierten Verbundharzsystemen löst.",
+    "keyTakeaways": "Die DNV-GL-zertifizierten Vakuuminfusions-Epoxidharze von Sichuan Dongshu bieten eine extrem niedrige Mischviskosität (<260 mPa·s bei 25 °C) und eine Glasübergangstemperatur Tg >105 °C – für fehlerfreie Infusion von 120 m–150 m langen Offshore-Windblättern bei 12 %–15 % kürzeren Formzykluszeiten.",
+    "sections": [
+      {
+        "heading": "Porenfreie Infusion & Exothermiekontrolle bei 120 m–150 m langen Offshore-Rotorblättern",
+        "body": "Mit Offshore-Rotorblattlängen jenseits von 120 Metern überschreiten die Laminatdicken an der Blattwurzel 100 mm. Standard-Epoxidsysteme neigen dabei zu übermäßigen Exothermiespitzen oder unvollständiger Faserbenetzung. Sichuan Dongshu New Materials (eine DEC-Tochtergesellschaft) entwickelte ein niedrigviskoses Vakuuminfusionsharz mit präzise abgestimmter Reaktivität in Kombination mit hochzähen Strukturklebepasten, das eine rasche vollständige Benetzung und eine DNV-GL-zertifizierte hohe interlaminare Scherfestigkeit liefert."
+      },
+      {
+        "heading": "Carbonfaser-Pultrusion (DQ230E) & maritimer Korrosionsschutz nach ISO 12944 C5-M / CX",
+        "body": "Über Infusionsharze hinaus ermöglichen die Pultrusions-Epoxid- und ungesättigten Polyestersysteme DQ230E/DF127/DF128 von Dongshu die Hochgeschwindigkeitsfertigung extrem steifer Carbonfaser-Holmgurte und seewasserbeständiger Gondelgehäuse. Zusammen mit den 25-Jahre-Korrosionsschutzbeschichtungen nach ISO 12944 C5-M / CX und 70-MPa-Wickelharzen für Typ-IV-Wasserstofftanks erhalten OEMs einen einzigen qualifizierten Chemiepartner für das gesamte Portfolio sauberer Energietechnik."
+      }
+    ],
+    "comparisonTable": {
+      "caption": "Werkstoffvergleich: Dongshu DNV-Infusions- & Pultrusionssysteme vs. Standardqualität",
+      "headers": [
+        "Eigenschaft",
+        "Dongshu Offshore-Qualität (DNV GL)",
+        "Konventionelles Industrie-Epoxid"
+      ],
+      "rows": [
+        [
+          "Mischviskosität (25 °C)",
+          "200 – 260 mPa·s (Schnelle Benetzung)",
+          "320 – 450 mPa·s"
+        ],
+        [
+          "Glasübergangstemperatur (Tg)",
+          "> 105 °C (Hohe thermische Reserve)",
+          "75 °C – 85 °C"
+        ],
+        [
+          "Zugfestigkeit (ausgehärtet)",
+          "> 75 MPa",
+          "58 – 68 MPa"
+        ],
+        [
+          "Rotorblatt-Längenkompatibilität",
+          "100 m – 150 m+ Offshore-Blätter",
+          "Bis 80 m Onshore"
+        ],
+        [
+          "Unabhängige Qualifizierung",
+          "DNV GL zertifiziert + ISO 9001",
+          "Nicht verifiziert / nur lokal"
+        ]
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Kann Sichuan Dongshu Werkstoffmuster und DNV-Zertifikate für Rotorblattwerke im Ausland bereitstellen?",
+        "answer": "Ja. Sichuan Dongshu New Materials exportiert DNV-GL-zertifizierte Infusionsharze, Strukturklebstoffe und Pultrusionssysteme weltweit und stellt Labor-Qualifizierungsmuster, TDS/MSDS-Dokumentationen sowie verfahrenstechnischen Vor-Ort-Support bereit."
+      },
+      {
+        "question": "Welche Isolationsklassen decken die VPI-Harze von Dongshu für Wasser- und Windkraftgeneratoren ab?",
+        "answer": "Dongshu fertigt lösemittelfreie VPI-Epoxid- und silikonmodifizierte Tränklacke der Wärmeklassen F (155 °C), H (180 °C) und C (220 °C+), bewährt in den 1.000-MW-Baihetan-Wasserkraftgeneratoren und 26-MW-Offshore-Wind-PMGs von DEC."
+      },
+      {
+        "question": "Erfüllen die maritimen C5-M-Beschichtungen von Dongshu europäische und internationale VOC-Grenzwerte?",
+        "answer": "Ja. Dongshu liefert VOC-arme High-Solid- und wasserbasierte Schwerlast-Korrosionsschutzsysteme der Klassen C5-M / CX, die die Dauerhaftigkeitsanforderungen der ISO 12944 für Offshore-Windtürme, Brücken und Küstenkraftwerke erfüllen."
+      }
+    ]
+  },
+  "green-hydrogen-2000nm3-alkaline-vs-pem-electrolyzer": {
+    "title": "Alkalische 2.000-Nm³/h- vs. MW-Klasse-PEM-Elektrolyseure: Die richtige Architektur für grünen Wasserstoff wählen",
+    "summary": "Ein praxisorientierter Engineering-Leitfaden für Entwickler von grünem Ammoniak, grünem Stahl und Power-to-X-Großprojekten zum Vergleich der druckbeaufschlagten alkalischen 2.000-Nm³/h-Stacks, MW-PEM-Arrays und hybrider BESS/CAES-Verstetigung von DEC.",
+    "keyTakeaways": "Die Kombination aus alkalischen 2.000-Nm³/h-Elektrolyseuren von DEC (<4,3 kWh/Nm³ DC) für die Grundlastproduktion und MW-Klasse-PEM-Stacks (5 %–110 % dynamischer Lastbereich, sekundenschnelle Rampe) senkt die Gestehungskosten für grünen Wasserstoff (LCOH) bei fluktuierenden Wind-Solar-Projekten um 18 %–24 %.",
+    "sections": [
+      {
+        "heading": "Hybride Alkali- + PEM-Kopplung für direktes erneuerbares Power-to-X",
+        "body": "Großskalige Hubs für grünen Wasserstoff und grünes Ammoniak im Nahen Osten, in Nordafrika, Australien und Lateinamerika müssen rasche Leistungsänderungen von Wind und Sonne abfangen, ohne nachgeschaltete Synthesekreisläufe abzuschalten. Die Hybridarchitektur von DEC kombiniert hocheffiziente druckbeaufschlagte alkalische 2.000-Nm³/h-Stacks (für 70 %–80 % stabile Grundlast bei geringstem CAPEX) mit modularen 1–10-MW-PEM-Elektrolyseuren, die schnelle erneuerbare Lastsprünge innerhalb von Sekunden aufnehmen."
+      },
+      {
+        "heading": "Mehrstufige Speicherverstetigung: Flüssigkeitsgekühltes 5-MWh-BESS & 300-MW-CAES",
+        "body": "Um kontinuierlich Wasserstoff in Brennstoffzellenqualität mit 99,999 % Reinheit nach ISO 14687 bereitzustellen, integriert DEC flüssigkeitsgekühlte 5,0-MWh-Container-BESS (UL 9540A) zur Glättung im Millisekunden- bis 4-Stunden-Bereich gemeinsam mit einem nicht nachgefeuerten 300-MW-Druckluftspeicherkraftwerk (CAES) für die 6–12-stündige Nachtüberbrückung – für einen vollständig CO₂-freien industriellen Energiepark."
+      }
+    ],
+    "comparisonTable": {
+      "caption": "Auswahlmatrix für DEC-Elektrolyseure zur Produktion von grünem Wasserstoff",
+      "headers": [
+        "Technischer Parameter",
+        "DEC 2.000-Nm³/h-Alkalistack",
+        "DEC MW-Klasse-PEM-Elektrolyseur"
+      ],
+      "rows": [
+        [
+          "Leistung je Einzelstack",
+          "500 – 2.000 Nm³/h (10-MW-Klasse)",
+          "200 – 2.000 Nm³/h (1–10 MW modular)"
+        ],
+        [
+          "Spezifischer Gleichstromverbrauch",
+          "< 4,3 kWh/Nm³ H₂",
+          "4,4 – 4,7 kWh/Nm³ H₂"
+        ],
+        [
+          "Dynamischer Teillastbereich",
+          "25 % – 110 %",
+          "5 % – 110 % (Sekundenschnelle Reaktion)"
+        ],
+        [
+          "Wasserstoff-Ausgangsreinheit",
+          "99,999 % (ISO 14687 nach Reinigung)",
+          "99,999 % (ISO 14687 direkt)"
+        ],
+        [
+          "Idealer Anwendungsfall",
+          "Grundlast Grünes Ammoniak / Methanol / Raffinerie",
+          "Direktkopplung Wind/Solar & Systemdienstleistungen"
+        ]
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Welche Wasserstoffreinheit erreichen die Elektrolyse- und Gasreinigungsskids von DEC?",
+        "answer": "Die integrierten Desoxidations- und Trocknungsskids von DEC liefern zuverlässig 99,999 % (5N) Wasserstoff gemäß ISO 14687 für Brennstoffzellenfahrzeuge und Halbleiteranwendungen."
+      },
+      {
+        "question": "Kann DEC schlüsselfertige containerisierte Grünwasserstoffanlagen für abgelegene Wüsten- oder Küstenstandorte liefern?",
+        "answer": "Ja. DEC bietet vormontierte, werksgeprüfte modulare Skids mit Gleichrichtern, Elektrolyseuren, Gas-Flüssig-Trennung, Gasreinigung, 35/70-MPa-Betankung und BESS-Steuerung."
+      },
+      {
+        "question": "Wann sollte ein Projektentwickler ein 300-MW-CAES einem Lithium-Ionen-BESS vorziehen?",
+        "answer": "Lithium-Ionen-5-MWh-BESS sind optimal für 1–4-stündige Spitzenlastkappung und schnelle Frequenzregelung, während der 300-MW-Druckluftspeicher (CAES) von DEC bei 6–12+ Stunden Langzeitverschiebung und 30 Jahren Anlagenlebensdauer niedrigere Speicherkosten (LCOS) erzielt."
+      }
+    ]
+  },
+  "grid-forming-pcs-autonomous-dcs-power-plant-cybersecurity": {
+    "title": "Netzbildende PCS, autonomes Kraftwerks-DCS & IEC-62443-OT-Abwehr für Netze mit hohem Erneuerbaren-Anteil",
+    "summary": "Wie Dongfang Automation (DEA) und DEC Zhongneng schwache Übertragungsnetze mit virtuellen Synchronmaschinen-PCS, autonomen 1.000-MW-DCS und industrieller Cybersicherheit auf Protokollebene stabilisieren.",
+    "keyTakeaways": "Das netzbildende PCS von DEA liefert synthetische Schwungmasse und Schwarzstartfähigkeit für schwache Netze mit über 50 % Erneuerbaren-Anteil, während das autonome Kraftwerks-DCS von DEC und IEC-62443-OT-Firewalls 1.000-MW-Kraftwerke vor Cyberangriffen auf Protokollebene schützen.",
+    "sections": [
+      {
+        "heading": "Warum schwache Erneuerbaren-Netze netzbildende PCS & Hochspannungs-SVG benötigen",
+        "body": "Mit dem Rückbau thermischer Synchrongeneratoren verzeichnen Übertragungsnetzbetreiber in Europa, Lateinamerika und Südostasien sinkende Kurzschlussleistungsverhältnisse (SCR) und Spannungsinstabilitäten. Dongfang Automation (DEA) und Dongfang Hitachi kombinieren netzbildende Energiespeicher-PCS (Regelung als virtuelle Synchronmaschine), 3-kV–10-kV-Hochspannungs-VFD (>98 % Wirkungsgrad) sowie schnelle dynamische SVG für Blindleistungsstützung im Millisekundenbereich und synthetische Trägheit."
+      },
+      {
+        "heading": "Zero-Trust-Cybersicherheit nach IEC 62443 für Kraftwerks-DCS & SCADA",
+        "body": "Moderne Kraftwerke unterliegen strengen Cybersicherheitsvorgaben gemäß NERC CIP und IEC 62443. DEC Zhongneng integriert hardwaregestützte OT-Firewalls mit Deep Packet Inspection für IEC 61850, IEC 60870-5-104, DNP3 und Modbus direkt in die autonomen DCS- und Erneuerbaren-SCADA-Architekturen von DEA – für deterministische Echtzeitsteuerung ohne unbefugte laterale Ausbreitung."
+      }
+    ],
+    "comparisonTable": {
+      "caption": "Netzstützung & Leittechnik im Vergleich: Netzbildendes PCS vs. konventioneller netzfolgender Wechselrichter",
+      "headers": [
+        "Fähigkeit",
+        "DEA Netzbildendes PCS + Autonomes DCS",
+        "Konventioneller netzfolgender Wechselrichter"
+      ],
+      "rows": [
+        [
+          "Synthetische Trägheit & Spannungsquellenmodus",
+          "Integrierte Virtuelle Synchronmaschine (VSM)",
+          "Nicht unterstützt (erfordert starkes Netz)"
+        ],
+        [
+          "Minimales Kurzschlussverhältnis (SCR)",
+          "Stabiler Betrieb bis SCR < 1,2 & im Inselbetrieb",
+          "Instabil unterhalb SCR 2,0"
+        ],
+        [
+          "Schwarzstartfähigkeit",
+          "Vollständig autonomer Insel-Schwarzstart",
+          "Keine"
+        ],
+        [
+          "OT-Cybersicherheitskonformität",
+          "Tiefe Protokollinspektion nach IEC 62443",
+          "Nur einfache IT-Firewall"
+        ],
+        [
+          "Rauchgas-De-NOx-Konformität (Thermisch)",
+          ">90 % SCR-Katalysatorwirkung (<1 % SO₂-Konv.)",
+          "N/A"
+        ]
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Kann das autonome DCS von DEA bestehende Wärme- oder Wasserkraftwerke anderer Hersteller modernisieren?",
+        "answer": "Ja. DEA bietet stufenweise Online-DCS-/DEH-Migrationspakete an, die mit vorhandener Feld-I/O- und Turbineninstrumentierung kompatibel sind – das verkürzt Revisionsfenster und beseitigt Abhängigkeiten von Altherstellern."
+      },
+      {
+        "question": "Welche industriellen Netzprotokolle werden von den OT-Firewalls von DEC Zhongneng geprüft?",
+        "answer": "Die IEC-62443-Cybersicherheitsappliances von DEC führen eine Deep Packet Inspection in Leitungsgeschwindigkeit für IEC 61850, IEC 60870-5-104, DNP3, OPC UA und Modbus TCP in Umspannwerken und Kraftwerken durch."
+      },
+      {
+        "question": "Bietet DEC neben neuen Waben- und Plattenmodulen auch die Regenerierung von SCR-De-NOx-Katalysatoren an?",
+        "answer": "Ja. DEC Kaitairui liefert neue Ultra-Low-Emission-Waben- und Platten-SCR-Katalysatoren (>90 % NOx-Abscheidung) sowie umfassende chemische Regenerierungs- und vorschriftsmäßige Recyclingprogramme."
+      }
+    ]
+  },
+  "turnkey-power-epc-delivery-belt-road-utilities": {
+    "title": "Schlüsselfertiger Kraftwerks-EPC in 80+ Ländern: Integration von OEM-Fertigung & 1.000-Tonnen-Logistik",
+    "summary": "Wie DEC International Terminrisiken bei EPC-Großprojekten für Wasserkraft-, Gas-, Wind-, Solar- und ultra-überkritische Wärmekraftwerke durch eigene OEM-Fertigung und SPMT-Schwergutlogistik um 15 %–20 % senkt.",
+    "keyTakeaways": "Mit über 600 GW weltweit gelieferter Leistung in mehr als 80 Ländern – darunter Äthiopiens 1.870-MW-Wasserkraftwerk Gibe III, Pakistans 2×660-MW-Kraftwerk Port Qasim, Vietnams Duyen Hai und Usbekistans 450-MW-GuD-Kraftwerk Navoi – reduziert der OEM-geführte schlüsselfertige EPC von DEC Schnittstellenrisiken und beschleunigt die kommerzielle Inbetriebnahme (COD).",
+    "sections": [
+      {
+        "heading": "Warum OEM-geführter schlüsselfertiger EPC der fragmentierten Einzelvergabe überlegen ist",
+        "body": "Konventionelle Kraftwerksprojekte erleiden häufig 6–18 Monate Verzögerung bis zur kommerziellen Inbetriebnahme (COD) aufgrund von Schnittstellenkonflikten zwischen Kessel-, Turbinen-, Generator-, DCS- und Tiefbauauftragnehmern. Als vertikal integrierter Großkonzern und OEM entwickelt und fertigt DEC die gesamte Kraftwerksinsel – Dampf-, Gas- und Wasserturbinen, Generatoren, Kessel, DCS und Schaltanlagen – unter einer einzigen FIDIC-Leistungsgarantie, flankiert von Exportkredit-Finanzierungskoordination."
+      },
+      {
+        "heading": "1.000-Tonnen-SPMT-Schwergutlogistik zu Binnen- und Küstenstandorten",
+        "body": "Der Transport von 400 Tonnen schweren Generatorstatoren, 8,8 m großen Wasserkraftlaufrädern oder 100 m langen Windrotorblättern aus Sichuan und Küstenwerken zu Binnenstandorten in Zentralasien, Afrika oder Südamerika verlangt spezialisiertes multimodales Engineering. Die Schwergutlogistiksparte von DEC realisiert durchgängige Seeschiff-Charter, Ro-Ro-Binnenschiff-Umschläge, Brückenverstärkungsgutachten und 1.000-Tonnen-SPMT-Landtransporte unter einer einheitlichen Gesamtversicherung."
+      }
+    ],
+    "comparisonTable": {
+      "caption": "Verifizierte internationale schlüsselfertige EPC-Referenzen von DEC International",
+      "headers": [
+        "Leitprojekt",
+        "Land / Region",
+        "Technologie & Leistung",
+        "Wesentlicher Projekterfolg"
+      ],
+      "rows": [
+        [
+          "Wasserkraftwerk Gibe III",
+          "Äthiopien (Ostafrika)",
+          "1.870 MW (10 × 187 MW Francis)",
+          "Größtes Wasserkraft-Rückgrat in Ostafrika"
+        ],
+        [
+          "Kraftwerk Port Qasim",
+          "Pakistan (CPEC)",
+          "2 × 660 MW Überkritisch Thermisch",
+          "Vor dem Zeitplan im Rahmen des CPEC fertiggestellt"
+        ],
+        [
+          "Kraftwerke Duyen Hai 1 & 3",
+          "Vietnam (ASEAN)",
+          "4 × 622 MW Küsten-Wärmekraftwerk EPC",
+          "Vollständige Meerwasser-REA & Ultra-Low-Emissions"
+        ],
+        [
+          "GuD-Kraftwerk Navoi",
+          "Usbekistan (Zentralasien)",
+          "450 MW Gas- und Dampfturbinen-GuD",
+          "Hocheffiziente Netzmodernisierung"
+        ],
+        [
+          "Windpark Aysha",
+          "Äthiopien (Ostafrika)",
+          "Großskaliger Windkraft-EPC",
+          "Saubere erneuerbare Energie für das Horn von Afrika"
+        ]
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Führt DEC vollständige schlüsselfertige EPC-Verträge nach FIDIC Silver Book einschließlich Tiefbau und O&M aus?",
+        "answer": "Ja. DEC International übernimmt den gesamten EPC-Leistungsumfang von der Machbarkeitsplanung über OEM-Anlagenfertigung, Tiefbau, elektromechanische Montage, Inbetriebnahme und Abnahmemessungen bis zur langfristigen O&M-Schulung."
+      },
+      {
+        "question": "Kann DEC staatliche Energieversorger und IPPs bei Projektfinanzierungsstrukturen unterstützen?",
+        "answer": "Ja. DEC arbeitet mit internationalen Exportkreditagenturen (ECAs), multilateralen Entwicklungsbanken und Geschäftsbanken zusammen, um bankfähige EPC+F-Finanzierungspakete zu strukturieren."
+      },
+      {
+        "question": "Wie organisiert DEC den Transport übergroßer Kraftwerkskomponenten in Binnenländer?",
+        "answer": "Das Schwergutlogistik-Team von DEC führt bereits Jahre vor der Verschiffung Strecken- und Brückenlastprüfungen durch und setzt gecharterte Schwergutschiffe, Eisenbahn-Schnabelwagen und modulare 1.000-Tonnen-SPMT-Transporter bis direkt unter den Maschinenhauskran ein."
+      }
+    ]
+  }
+}

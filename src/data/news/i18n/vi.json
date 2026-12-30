@@ -1,0 +1,282 @@
+{
+  "dec-baihetan-1000mw-hydro": {
+    "title": "Tổ máy Thủy điện Francis 1.000 MW: Bài học Kỹ thuật từ Bạch Hạc Than cho Lưới điện Phụ tải nền Toàn cầu",
+    "summary": "Cách Tập đoàn Điện khí Đông Phương Trung Quốc (DFEM) đạt hiệu suất thủy lực >96,7%, độ rung bằng không ở chế độ toàn tải và độ tin cậy stato làm mát bằng không khí 100% trên tổ máy phát điện thủy điện đơn công suất 1.000 MW đầu tiên trên thế giới.",
+    "keyTakeaways": "Tổ máy phát điện tua-bin thủy điện Francis 1.000 MW của Điện khí Đông Phương tại Bạch Hạc Than đạt hiệu suất thủy lực đỉnh 96,7% và độ ổn định toàn tải trong dải cột áp 160–243 m nhờ bánh công tác cánh dài-ngắn đường kính 8,87 m cùng stato làm mát hoàn toàn bằng không khí, giúp cắt giảm chi phí sản xuất điện quy dẫn (LCOE) lên tới 14% so với tổ máy 700 MW thông thường.",
+    "sections": [
+      {
+        "heading": "Phá vỡ Giới hạn Thủy lực & Kết cấu của Tổ máy Đơn 1.000 MW",
+        "body": "Các lưu vực sông lớn tại Nam Mỹ, châu Phi và Trung Á ngày càng đòi hỏi công suất đơn tổ máy siêu lớn nhằm giảm thiểu khối lượng đào hầm ngầm và chi phí đầu tư phần phụ trợ (BOP). Tại Bạch Hạc Than, Công ty Cơ điện Đông Phương (DFEM) đã thiết kế bánh công tác Francis bằng thép không gỉ martensitic đường kính 8,87 mét với cấu trúc đột phá gồm 15 cánh dài kết hợp 15 cánh ngắn. Quá trình tối ưu hóa bằng Động lực học Chất lỏng Tính toán (CFD) đã triệt tiêu hoàn toàn xung động áp suất trong ống hút trên toàn dải tải bộ phận (40%–100%), đảm bảo tính linh hoạt điều độ liên tục cho các lưới điện tích hợp tỷ trọng cao điện gió và điện mặt trời biến động."
+      },
+      {
+        "heading": "Làm mát Hoàn toàn bằng Không khí & Độ tin cậy Cách điện Cấp F/H",
+        "body": "Khác với các thiết kế tổ máy cấp gigawatt làm mát bằng nước trước đây vốn tiềm ẩn nguy cơ rò rỉ nước khử khoáng và tăng thời gian dừng máy bảo trì (O&M), máy phát 1.000 MW của DEC sử dụng mạch thông gió hướng kính/bay hơi hoàn toàn bằng không khí tiên tiến kết hợp hệ thống cách điện stato mica-epoxy tẩm chân không áp suất (VPI) Cấp F/H do Dongshu Tứ Xuyên chế tạo. Nhiệt độ vận hành duy trì thấp hơn rõ rệt so với giới hạn độ tăng nhiệt Cấp B theo tiêu chuẩn IEC 60034 ở điện áp đầu cực 24 kV, kéo dài tuổi thọ cuộn dây stato vượt trên 40 năm."
+      }
+    ],
+    "comparisonTable": {
+      "caption": "Chuẩn mực Kỹ thuật: Tổ máy Francis 1.000 MW của DEC so với Tổ máy Thủy điện 700 MW Thông thường",
+      "headers": ["Thông số Kỹ thuật", "Cấp 1.000 MW của DEC (Bạch Hạc Than)", "Cấp 700 MW Thông thường"],
+      "rows": [
+        ["Công suất Định mức Tổ máy Đơn", "1.000 MW (1.111 MVA)", "700 MW (778 MVA)"],
+        ["Hiệu suất Thủy lực Đỉnh", "> 96,7% (Kiểm chứng theo IEC 60041)", "94,8% – 95,5%"],
+        ["Cấu trúc Bánh công tác", "Francis 8,87 m Cánh Dài – Ngắn", "Francis Tiêu chuẩn 13–15 Cánh"],
+        ["Hệ thống Làm mát Máy phát", "100% Làm mát Không khí (Không Rủi ro Rò rỉ Nước)", "Stato Làm mát Nước + Rô-to Không khí"],
+        ["Khối lượng Đào hầm Xây dựng trên mỗi GW", "Tiết kiệm 18% đến 22% khối lượng đào", "Mức cơ sở (100%)"]
+      ]
+    },
+    "faqs": [
+      {
+        "question": "DEC có thể áp dụng công nghệ bánh công tác Francis Bạch Hạc Than cho các gói thầu thủy điện quốc tế công suất 100 MW–500 MW không?",
+        "answer": "Có. DFEM ứng dụng cùng nền tảng thiết kế thủy lực cánh dài-ngắn tối ưu bằng CFD và hệ thống cách điện VPI cho các dự án thủy điện Francis, Pelton, Kaplan từ 50 MW đến 1.000 MW cũng như thủy điện tích năng 10–450 MW trên toàn cầu, bao gồm Nhà máy Thủy điện Gibe III 1.870 MW tại Ethiopia."
+      },
+      {
+        "question": "Tại sao công nghệ làm mát hoàn toàn bằng không khí giúp giảm chi phí O&M cho chủ đầu tư thủy điện?",
+        "answer": "Việc loại bỏ hệ thống làm mát bằng nước qua thanh dẫn rỗng stato giúp xóa bỏ hoàn toàn trạm xử lý nước khử khoáng, nguy cơ rò rỉ phớt làm kín và sự cố sấy khô cuộn dây ngoài kế hoạch, qua đó cắt giảm tới 25% thời gian dừng máy bảo trì hàng năm."
+      },
+      {
+        "question": "Thiết bị thủy điện của DEC tuân thủ những tiêu chuẩn thử nghiệm quốc tế nào khi bàn giao?",
+        "answer": "Toàn bộ tua-bin và máy phát thủy điện DEC tuân thủ nghiêm ngặt IEC 60041 (nghiệm thu hiệu suất thủy lực), IEC 60034 (máy điện quay), các tiêu chuẩn áp lực ASME/EN và thử nghiệm chứng kiến của bên thứ ba như SGS, TUV hoặc tư vấn kỹ thuật của chủ đầu tư."
+      }
+    ]
+  },
+  "dec-18mw-offshore-wind": {
+    "title": "Nền tảng Điện gió Ngoài khơi Truyền động Trực tiếp 18 MW–26 MW: Kháng Bão & Tối ưu LCOE",
+    "summary": "Phân tích kỹ thuật về dòng tua-bin gió ngoài khơi nam châm vĩnh cửu truyền động trực tiếp (PMG) 18 MW–26 MW của DEC, kết hợp rô-to sợi carbon đường kính 260 m–310 m, điều khiển kháng siêu bão cấp 17 và hệ sơn phủ hàng hải C5-M Dongshu.",
+    "keyTakeaways": "Tua-bin gió ngoài khơi nam châm vĩnh cửu truyền động trực tiếp 18 MW–26 MW của DEC sản xuất 72–100 GWh điện mỗi tổ máy hằng năm, chịu được gió giật siêu bão 77 m/s theo chuẩn IEC Class S và giảm trên 30% số lượng móng trụ ngoài khơi so với nền tảng 12 MW.",
+    "sections": [
+      {
+        "heading": "Vì sao Nền tảng PMG Truyền động Trực tiếp Siêu lớn Chiếm ưu thế về Kinh tế Điện gió Nước sâu",
+        "body": "Kết cấu thép móng trụ ngoài khơi, tàu chuyên dụng đóng cọc đơn (monopile) và cáp ngầm liên kết nội bộ chiếm trên 45% tổng chi phí đầu tư (CAPEX) của dự án điện gió ngoài khơi. Việc nâng cấp từ tua-bin 10–12 MW lên nền tảng máy phát nam châm vĩnh cửu truyền động trực tiếp (PMG) 18 MW–26 MW của DEC giúp cắt giảm hơn 30% tổng số vị trí trụ tua-bin cho một trang trại gió 1 GW. Loại bỏ hộp số tốc độ cao đồng thời triệt tiêu điểm hư hỏng cơ khí hàng đầu ngoài khơi, trong khi bộ biến đổi công suất toàn phần mang lại khả năng tạo lưới và vượt qua sự cố điện áp (FRT) vượt trội."
+      },
+      {
+        "heading": "Tích hợp Vật liệu Composite Cánh quạt & Bảo vệ Chống Ăn mòn Biển C5-M",
+        "body": "Chuỗi cung ứng tích hợp dọc của DEC kết hợp cánh quạt khí động học dài 126 m–150 m chế tạo bằng nhựa epoxy chứng nhận DNV GL và thanh chịu lực (spar cap) sợi carbon kéo đùn (DQ230E) của Dongshu Tứ Xuyên với hệ thống sơn chống ăn mòn đa lớp chuẩn ISO 12944 C5-M / CX cho tháp trụ. Hệ thống xoay hướng kháng bão dự phòng kép chủ động cùng cơ chế điều chỉnh góc nghiêng từng cánh độc lập giúp giữ tải trọng kết cấu nằm gọn trong giới hạn mỏi DNV-ST-0437 suốt vòng đời thiết kế 25 năm ngoài khơi."
+      }
+    ],
+    "comparisonTable": {
+      "caption": "So sánh Trang trại Điện gió Ngoài khơi 1 GW: Tua-bin DEC 18–26 MW so với Tua-bin 12 MW Truyền thống",
+      "headers": ["Chỉ tiêu", "DEC 18 MW – 26 MW Truyền động Trực tiếp", "Tua-bin Hộp số 12 MW Truyền thống"],
+      "rows": [
+        ["Số lượng Tua-bin cho 1 GW", "39 – 56 Tổ máy", "84 Tổ máy"],
+        ["Đường kính Rô-to", "260 m – 310 m", "220 m"],
+        ["Sản lượng Điện Hàng năm / Tổ máy", "72 – 100 GWh (ở tốc độ gió 10 m/s)", "45 – 50 GWh (ở tốc độ gió 10 m/s)"],
+        ["Khả năng Chịu Gió giật Cực hạn (IEC)", "77 m/s (Siêu bão Class S)", "57 – 70 m/s"],
+        ["Chi phí CAPEX Móng trụ & Phần phụ trợ (BOP)", "Giảm 22% đến 28%", "Mức cơ sở (100%)"]
+      ]
+    },
+    "faqs": [
+      {
+        "question": "DEC bảo vệ tua-bin gió ngoài khơi 18 MW–26 MW trước các cơn siêu bão như thế nào?",
+        "answer": "DEC tích hợp hệ thống điều khiển xoay hướng bám bão chủ động, hệ thống chỉnh góc cánh độc lập có nguồn pin dự phòng kép và cánh quạt sợi carbon khí đàn hồi gia cường đạt chứng nhận chịu gió giật cực hạn 77 m/s theo chuẩn IEC 61400 Class S."
+      },
+      {
+        "question": "Nền tảng điện gió ngoài khơi của DEC có sẵn sàng cho các dự án quốc tế ngoài Trung Quốc không?",
+        "answer": "Có. DEC cung cấp các dòng tua-bin gió trên bờ và ngoài khơi tuân thủ chuẩn IEC và DNV trên toàn cầu, được hậu thuẫn bởi năng lực tổng thầu EPC đã kiểm chứng như Trang trại Điện gió Aysha tại Ethiopia cùng các gói thầu điện gió quy mô đa gigawatt tại Đông Nam Á, châu Âu và Mỹ Latinh."
+      },
+      {
+        "question": "Công nghệ PMG truyền động trực tiếp mang lại lợi thế bảo trì gì ngoài khơi?",
+        "answer": "Loại bỏ hộp số nhiều cấp giúp chấm dứt nhu cầu thay dầu hộp số, mài mòn ổ trục tốc độ cao và chi phí thuê tàu cẩu hạng nặng để thay thế thiết bị, nâng độ sẵn sàng vận hành ngoài khơi lên trên 98%."
+      }
+    ]
+  },
+  "honghua-middle-east-contract": {
+    "title": "Giàn khoan Sa mạc VFD 9.000 m Chuẩn API & Bơm Nứt vỉa Điện 6.000 HP: Tối ưu Chi phí Khoan tại các Bồn trũng Khắc nghiệt",
+    "summary": "Cách Tập đoàn Honghua (công ty thành viên DEC, 00196.HK) kết hợp giàn khoan trên bờ kỹ thuật số VFD chịu nhiệt sa mạc +55°C với cụm bơm nứt vỉa điện 6.000 HP nhằm giảm 40% chi phí nhiên liệu và rút ngắn thời gian di chuyển giàn giữa các bãi khoan.",
+    "keyTakeaways": "Giàn khoan trên bờ kỹ thuật số VFD 9.000 m đạt chuẩn API Spec 4F/7K/8C của Honghua vận hành liên tục ở nhiệt độ sa mạc +55°C với hệ thống di chuyển nhanh trong 4 ngày, trong khi cụm nứt vỉa chạy điện 6.000 HP cắt giảm trên 40% chi phí nhiên liệu và bảo trì so với đội xe diesel.",
+    "sections": [
+      {
+        "heading": "Thiết kế Chuyên biệt cho Bão cát Sa mạc +55°C & Tầng chứa Siêu sâu 9.000 m–12.000 m",
+        "body": "Các tập đoàn dầu khí quốc gia (NOC) tại Ả Rập Xê Út, UAE, Kuwait, Iraq và Oman đang đối mặt với yêu cầu khoan ngày càng sâu cùng tiêu chuẩn an toàn – môi trường (HSE) nghiêm ngặt về phát thải. Dòng giàn khoan trên bờ biến tần xoay chiều kỹ thuật số toàn phần DBS của Tập đoàn Honghua (độ sâu 3.000 m đến 12.000 m) tích hợp phòng điều khiển VFD tăng áp chống cát, bộ trao đổi nhiệt làm mát cho môi trường +55°C, thiết bị kẹp vặn cần tự động (iron roughneck) và hệ thống di chuyển thủy lực cho phép trượt qua nhiều giếng khoan cụm mà không cần tháo hạ tháp khoan."
+      },
+      {
+        "heading": "Bơm Nứt vỉa Điện 6.000 HP: Bước Chuyển dịch Thay thế Đội xe Diesel Chi phí Cao",
+        "body": "Các đội bơm nứt vỉa chạy dầu diesel 2.500 HP truyền thống tiêu thụ nhiên liệu lớn, chiếm mặt bằng cho hơn 18 xe tải chuyên dụng và gây ô nhiễm tiếng ồn nghiêm trọng. Bơm nứt vỉa chạy điện 6.000 HP của Honghua cung cấp áp suất liên tục 140 MPa (20.000 psi) sử dụng nguồn điện lưới hoặc tổ máy phát tua-bin khí tự nhiên, giúp giảm một nửa diện tích mặt bằng bãi khoan và cắt giảm 40%–55% tổng chi phí năng lượng hoàn thiện giếng."
+      }
+    ],
+    "comparisonTable": {
+      "caption": "Hiệu quả Kinh tế Hoàn thiện Giếng: Bơm Nứt vỉa Điện 6.000 HP Honghua so với Bơm Diesel 2.500 HP",
+      "headers": ["Thông số Vận hành", "Bơm Nứt vỉa Điện 6.000 HP Honghua", "Bơm Nứt vỉa Diesel 2.500 HP Truyền thống"],
+      "rows": [
+        ["Công suất Thủy lực Liên tục / Tổ máy", "5.000 – 6.000 HP", "2.000 – 2.500 HP"],
+        ["Áp suất Xử lý Tối đa", "140 MPa (20.000 psi)", "105 – 140 MPa"],
+        ["Chi phí Vận hành Nhiên liệu & Năng lượng (OPEX)", "Giảm 40% đến 55% (Lưới điện / Tua-bin khí)", "Tiêu thụ Dầu Diesel Cao"],
+        ["Diện tích Bãi khoan & Số lượng Thiết bị", "Giảm 50% số lượng xe bơm", "Mức cơ sở (100%)"],
+        ["Tiếng ồn & Phát thải tại Công trường", "< 78 dB(A), Không Khí thải Diesel", "> 95 dB(A), Phát thải CO₂/NOx Cao"]
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Giàn khoan của Honghua có đầy đủ chứng nhận dấu API cho các gói thầu của NOC Trung Đông không?",
+        "answer": "Có. Tập đoàn Honghua sở hữu đầy đủ các chứng nhận còn hiệu lực gồm API Spec 4F (tháp khoan & chân đế), API Spec 7K (thiết bị khoan), API Spec 8C (thiết bị nâng hạ) cùng hệ thống ISO 9001/14001/45001 được các tập đoàn dầu khí quốc gia hàng đầu Trung Đông, Trung Á và Mỹ Latinh chấp thuận."
+      },
+      {
+        "question": "Honghua có thể cung cấp cả gói giàn khoan sa mạc (+55°C) và giàn khoan Bắc Cực (-45°C) không?",
+        "answer": "Có. Honghua cung cấp các dòng giàn khoan sa mạc di chuyển nhanh chuyên biệt cho khu vực Trung Đông – Bắc Phi (MENA) cũng như các giàn khoan mùa đông hóa hoàn toàn chịu lạnh -45°C đang vận hành ổn định tại Nga và Kazakhstan."
+      },
+      {
+        "question": "DEC có cung cấp gói nguồn phát tua-bin khí chìa khóa trao tay cho các bãi nứt vỉa chạy điện vùng xa không?",
+        "answer": "Có. DEC tích hợp trực tiếp các tổ máy phát điện di động tua-bin khí hoặc nhiên liệu kép nhỏ gọn cùng cụm nứt vỉa chạy điện Honghua và biến tần cao áp VFD cho các mỏ khí đá phiến chưa có điện lưới."
+      }
+    ]
+  },
+  "dongshu-dnv-certification": {
+    "title": "Nhựa Epoxy Truyền dẫn & Nhựa Kéo đùn Carbon Chứng nhận DNV GL cho Cánh quạt Điện gió Ngoài khơi >120 m",
+    "summary": "Cách Vật liệu Mới Dongshu Tứ Xuyên (dsxcl.dongfang.com) giải quyết bài toán thấm ướt cánh quạt siêu dài, độ bền mỏi thanh giằng carbon và chống ăn mòn biển 25 năm bằng hệ thống nhựa composite chứng nhận DNV.",
+    "keyTakeaways": "Nhựa epoxy truyền dẫn chân không đạt chứng nhận DNV GL của Dongshu Tứ Xuyên sở hữu độ nhớt hỗn hợp siêu thấp (<260 mPa·s ở 25°C) và nhiệt độ chuyển thủy tinh Tg >105°C, cho phép đúc không khuyết tật các cánh quạt ngoài khơi dài 120 m–150 m đồng thời rút ngắn 12%–15% chu kỳ khuôn.",
+    "sections": [
+      {
+        "heading": "Giải quyết Bài toán Truyền dẫn Không Bọt khí & Kiểm soát Tỏa nhiệt cho Cánh quạt 120 m–150 m",
+        "body": "Khi chiều dài cánh quạt điện gió ngoài khơi vượt ngưỡng 120 mét, độ dày lớp laminate vùng gốc cánh vượt trên 100 mm. Các hệ nhựa epoxy thông thường dễ gặp hiện tượng đỉnh tỏa nhiệt quá mức hoặc thấm ướt sợi không hoàn toàn. Công ty TNHH Vật liệu Mới Dongshu Tứ Xuyên (công ty thành viên DEC) đã phát triển dòng nhựa epoxy truyền dẫn chân không độ nhớt thấp với tốc độ phản ứng tối ưu, kết hợp keo dán kết cấu độ dai cao, mang lại tốc độ thấm ướt nhanh, đồng đều và độ bền cắt giữa các lớp vượt trội đạt chứng nhận DNV GL."
+      },
+      {
+        "heading": "Nhựa Kéo đùn Sợi Carbon (DQ230E) & Hệ Bảo vệ Hàng hải ISO 12944 C5-M / CX",
+        "body": "Bên cạnh nhựa truyền dẫn chân không, hệ nhựa epoxy kéo đùn DQ230E/DF127/DF128 và polyester không no của Dongshu hỗ trợ sản xuất tốc độ cao các thanh giằng sợi carbon siêu cứng và vỏ nacelle chuẩn hàng hải. Kết hợp cùng hệ sơn chống ăn mòn ISO 12944 C5-M / CX tuổi thọ 25 năm và nhựa nền quấn sợi cho bình chứa hydro Loại IV áp suất 70 MPa, các nhà sản xuất OEM có thể hợp tác với một đối tác vật liệu hóa chất đạt chuẩn duy nhất cho toàn bộ thiết bị năng lượng sạch."
+      }
+    ],
+    "comparisonTable": {
+      "caption": "Hiệu năng Vật liệu: Hệ Nhựa Truyền dẫn & Kéo đùn Chuẩn DNV Dongshu so với Cấp Công nghiệp Thông thường",
+      "headers": ["Đặc tính", "Cấp Ngoài khơi Dongshu (DNV GL)", "Epoxy Công nghiệp Thông thường"],
+      "rows": [
+        ["Độ nhớt Hỗn hợp (25°C)", "200 – 260 mPa·s (Thấm ướt Nhanh)", "320 – 450 mPa·s"],
+        ["Nhiệt độ Chuyển thủy tinh (Tg)", "> 105°C (Biên độ Nhiệt Cao)", "75°C – 85°C"],
+        ["Độ bền Kéo (Sau đóng rắn)", "> 75 MPa", "58 – 68 MPa"],
+        ["Tương thích Chiều dài Cánh quạt", "Cánh quạt Ngoài khơi 100 m – 150 m+", "Trên bờ Tối đa 80 m"],
+        ["Chứng nhận Bên thứ ba", "Chứng nhận DNV GL + ISO 9001", "Chưa kiểm chứng / Chỉ nội địa"]
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Dongshu Tứ Xuyên có thể cung cấp mẫu thử kỹ thuật và chứng chỉ DNV cho các nhà máy cánh quạt nước ngoài không?",
+        "answer": "Có. Công ty TNHH Vật liệu Mới Dongshu Tứ Xuyên xuất khẩu nhựa truyền dẫn, keo dán kết cấu và hệ nhựa kéo đùn đạt chứng nhận DNV GL trên toàn cầu, đồng thời cung cấp mẫu thử nghiệm phòng lab, bộ hồ sơ TDS/MSDS và hỗ trợ kỹ thuật công nghệ trực tiếp tại nhà máy."
+      },
+      {
+        "question": "Nhựa VPI của Dongshu đáp ứng những cấp chịu nhiệt cách điện nào cho máy phát thủy điện và điện gió?",
+        "answer": "Dongshu chế tạo các dòng nhựa epoxy VPI không dung môi và vecni biến tính silicone bao phủ đầy đủ Cấp F (155°C), Cấp H (180°C) và Cấp C (220°C+), đã được kiểm chứng thực tế trên máy phát thủy điện 1.000 MW Bạch Hạc Than và tua-bin gió ngoài khơi PMG 26 MW của DEC."
+      },
+      {
+        "question": "Sơn phủ hàng hải C5-M của Dongshu có đáp ứng giới hạn phát thải VOC của châu Âu và quốc tế không?",
+        "answer": "Có. Dongshu cung cấp các hệ sơn chống ăn mòn hạng nặng hàm lượng rắn cao VOC thấp và sơn gốc nước đạt cấp C5-M / CX, đáp ứng đầy đủ yêu cầu độ bền ISO 12944 cho tháp điện gió ngoài khơi, cầu thép và nhà máy điện ven biển."
+      }
+    ]
+  },
+  "green-hydrogen-2000nm3-alkaline-vs-pem-electrolyzer": {
+    "title": "Thiết bị Điện phân Kiềm 2.000 Nm³/h so với PEM Cấp MW: Lựa chọn Kiến trúc Hydro Xanh Tối ưu",
+    "summary": "Cẩm nang kỹ thuật thực tiễn cho các chủ đầu tư amoniac xanh, thép xanh và dự án Power-to-X khi so sánh cụm điện phân kiềm có áp 2.000 Nm³/h, hệ mô-đun PEM cấp MW cùng giải pháp lưu trữ ổn định BESS/CAES của DEC.",
+    "keyTakeaways": "Kết hợp thiết bị điện phân kiềm 2.000 Nm³/h của DEC (<4,3 kWh/Nm³ DC) cho sản xuất nền với cụm điện phân PEM cấp MW (dải tải động 5%–110%, đáp ứng tính bằng giây) giúp cắt giảm 18%–24% chi phí sản xuất hydro xanh quy dẫn (LCOH) trên các dự án điện gió – mặt trời biến động.",
+    "sections": [
+      {
+        "heading": "Kiến trúc Lai ghép Kiềm + PEM cho Dự án Power-to-X Kết nối Trực tiếp Năng lượng Tái tạo",
+        "body": "Các trung tâm hydro xanh và amoniac xanh quy mô tiện ích tại Trung Đông, Bắc Phi, Úc và Mỹ Latinh phải xử lý biên độ dao động công suất gió và mặt trời nhanh mà không làm gián đoạn vòng tổng hợp hóa chất phía sau. Kiến trúc lai ghép của DEC kết hợp cụm điện phân kiềm có áp hiệu suất cao 2.000 Nm³/h (đảm nhận 70%–80% phụ tải nền ổn định với CAPEX thấp nhất) cùng các mô-đun điện phân PEM 1–10 MW có khả năng hấp thụ biến động công suất tái tạo chỉ trong vài giây."
+      },
+      {
+        "heading": "Ổn định Công suất bằng Lưu trữ Đa thời lượng: BESS Làm mát Chất lỏng 5 MWh & CAES 300 MW",
+        "body": "Để duy trì liên tục sản lượng hydro tinh khiết 99,999% đạt chuẩn pin nhiên liệu ISO 14687, DEC tích hợp hệ thống BESS container làm mát bằng chất lỏng 5,0 MWh đạt chuẩn UL 9540A phục vụ san phẳng dao động từ mili-giây đến 4 giờ, kết hợp hệ thống lưu trữ năng lượng khí nén (CAES) không đốt bổ sung công suất 300 MW cho lưu trữ qua đêm 6–12 giờ — kiến tạo khu công nghiệp năng lượng không phát thải tích hợp."
+      }
+    ],
+    "comparisonTable": {
+      "caption": "Ma trận Lựa chọn Thiết bị Điện phân Hydro Xanh DEC",
+      "headers": ["Thông số Kỹ thuật", "Cụm Điện phân Kiềm 2.000 Nm³/h DEC", "Thiết bị Điện phân PEM Cấp MW DEC"],
+      "rows": [
+        ["Công suất Đơn cụm", "500 – 2.000 Nm³/h (Cấp 10 MW)", "200 – 2.000 Nm³/h (Mô-đun 1–10 MW)"],
+        ["Suất Tiêu hao Điện năng Một chiều (DC)", "< 4,3 kWh/Nm³ H₂", "4,4 – 4,7 kWh/Nm³ H₂"],
+        ["Dải Điều chỉnh Phụ tải Động", "25% – 110%", "5% – 110% (Đáp ứng Cấp Giây)"],
+        ["Độ Tinh khiết Hydro Đầu ra", "99,999% (ISO 14687 sau tinh chế)", "99,999% (ISO 14687 Trực tiếp)"],
+        ["Ứng dụng Phù hợp Nhất", "Amoniac Xanh / Metanol / Lọc dầu Phụ tải nền", "Kết nối Trực tiếp Gió/Mặt trời & Dịch vụ Phụ trợ Lưới"]
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Cụm điện phân và hệ thống tinh chế của DEC đạt độ tinh khiết hydro ở mức nào?",
+        "answer": "Các khối tinh chế khử oxy và sấy khô tích hợp của DEC đảm bảo ổn định độ tinh khiết hydro đạt 99,999% (5N), đáp ứng tiêu chuẩn ISO 14687 cho phương tiện pin nhiên liệu và ngành bán dẫn."
+      },
+      {
+        "question": "DEC có thể bàn giao nhà máy hydro xanh dạng container chìa khóa trao tay cho vùng sa mạc hoặc ven biển xa xôi không?",
+        "answer": "Có. DEC cung cấp các khối mô-đun lắp ráp sẵn và thử nghiệm tại nhà máy bao gồm bộ chỉnh lưu, cụm điện phân, tách khí – lỏng, tinh chế, trạm nạp 35/70 MPa và hệ thống điều khiển BESS."
+      },
+      {
+        "question": "Khi nào chủ đầu tư nên lựa chọn CAES 300 MW thay vì BESS pin lithium-ion?",
+        "answer": "Hệ thống BESS lithium-ion 5 MWh tối ưu cho cắt đỉnh 1–4 giờ và điều tần siêu nhanh, trong khi Lưu trữ Năng lượng Khí nén (CAES) 300 MW của DEC đạt chi phí lưu trữ quy dẫn (LCOS) thấp hơn cho nhu cầu dịch chuyển phụ tải dài hạn 6–12+ giờ với tuổi thọ tài sản 30 năm."
+      }
+    ]
+  },
+  "grid-forming-pcs-autonomous-dcs-power-plant-cybersecurity": {
+    "title": "PCS Tạo lưới, Hệ thống DCS Tự chủ & Phòng thủ An ninh Mạng OT Chuẩn IEC 62443 cho Lưới điện Tỷ trọng Tái tạo Cao",
+    "summary": "Cách Tự động hóa Đông Phương (DEA) và DEC Zhongneng ổn định lưới điện truyền tải yếu bằng PCS máy phát đồng bộ ảo, hệ thống DCS tự chủ 1.000 MW và tường lửa an ninh mạng công nghiệp cấp giao thức.",
+    "keyTakeaways": "Bộ biến đổi PCS tạo lưới của DEA cung cấp quán tính tổng hợp và khả năng khởi động đen cho các lưới điện yếu có tỷ trọng năng lượng tái tạo trên 50%, trong khi hệ thống DCS tự chủ và tường lửa OT chuẩn IEC 62443 của DEC bảo vệ các nhà máy điện 1.000 MW trước các mối đe dọa mạng cấp giao thức.",
+    "sections": [
+      {
+        "heading": "Vì sao Lưới điện Tái tạo Yếu cần PCS Tạo lưới & Thiết bị Bù SVG Cao áp",
+        "body": "Khi các tổ máy phát đồng bộ nhiệt điện truyền thống dần ngừng vận hành, các đơn vị vận hành lưới truyền tải quốc gia tại châu Âu, Mỹ Latinh và Đông Nam Á phải đối mặt với sự suy giảm tỷ số ngắn mạch (SCR) và mất ổn định điện áp. Tự động hóa Đông Phương (DEA) và Dongfang Hitachi kết hợp bộ biến đổi lưu trữ năng lượng PCS tạo lưới (điều khiển máy phát đồng bộ ảo), biến tần cao áp VFD 3 kV–10 kV (hiệu suất >98%) và thiết bị bù tĩnh SVG tốc độ cao để cung cấp hỗ trợ điện áp phản kháng ở mức mili-giây cùng quán tính tổng hợp."
+      },
+      {
+        "heading": "An ninh Mạng Zero-Trust Chuẩn IEC 62443 cho Hệ thống DCS & SCADA Nhà máy Điện",
+        "body": "Các nhà máy điện hiện đại phải tuân thủ nghiêm ngặt quy định an ninh mạng NERC CIP và IEC 62443. DEC Zhongneng tích hợp tường lửa OT thực thi bằng phần cứng với khả năng kiểm tra gói tin sâu (DPI) cho các giao thức IEC 61850, IEC 60870-5-104, DNP3 và Modbus trực tiếp vào kiến trúc DCS tự chủ và SCADA năng lượng tái tạo của DEA — đảm bảo điều khiển thời gian thực xác định và ngăn chặn hoàn toàn xâm nhập ngang trái phép."
+      }
+    ],
+    "comparisonTable": {
+      "caption": "So sánh Hỗ trợ Lưới & Điều khiển: PCS Tạo lưới DEA so với Biến tần Bám lưới Thông thường",
+      "headers": ["Năng lực", "PCS Tạo lưới DEA + DCS Tự chủ", "Biến tần Bám lưới Thông thường"],
+      "rows": [
+        ["Quán tính Tổng hợp & Chế độ Nguồn áp", "Tích hợp Máy phát Đồng bộ Ảo (VSM)", "Không Hỗ trợ (Yêu cầu Lưới Mạnh)"],
+        ["Tỷ số Ngắn mạch Lưới Tối thiểu (SCR)", "Vận hành Ổn định xuống tới SCR < 1,2 & Độc lập", "Mất Ổn định dưới SCR 2,0"],
+        ["Khả năng Khởi động Đen (Black-Start)", "Khởi động Đen Độc lập Toàn phần", "Không có"],
+        ["Tuân thủ An ninh Mạng OT", "Kiểm tra Sâu Giao thức Chuẩn IEC 62443", "Chỉ có Tường lửa CNTT Cơ bản"],
+        ["Tuân thủ Khử NOx Khí thải (Nhiệt điện)", "Hiệu suất Xúc tác SCR >90% (Chuyển hóa SO₂ <1%)", "Không áp dụng"]
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Hệ thống DCS tự chủ của DEA có thể cải tạo cho các nhà máy nhiệt điện hoặc thủy điện của bên thứ ba hiện hữu không?",
+        "answer": "Có. DEA cung cấp các gói chuyển đổi DCS/DEH trực tuyến theo từng giai đoạn tương thích với tín hiệu I/O hiện trường và thiết bị đo lường tua-bin sẵn có, rút ngắn thời gian dừng máy cải tạo và xóa bỏ sự phụ thuộc vào nhà cung cấp OEM cũ."
+      },
+      {
+        "question": "Tường lửa OT của DEC Zhongneng kiểm tra những giao thức lưới điện công nghiệp nào?",
+        "answer": "Các thiết bị an ninh mạng chuẩn IEC 62443 của DEC thực hiện kiểm tra gói tin sâu theo tốc độ đường truyền cho các giao thức IEC 61850, IEC 60870-5-104, DNP3, OPC UA và Modbus TCP trên toàn bộ trạm biến áp và nhà máy điện."
+      },
+      {
+        "question": "DEC có cung cấp dịch vụ tái sinh xúc tác khử NOx SCR bên cạnh các mô-đun tổ ong/tấm mới không?",
+        "answer": "Có. DEC Kaitairui cung cấp các mô-đun xúc tác SCR dạng tổ ong và dạng tấm phát thải cực thấp thế hệ mới (hiệu suất khử NOx >90%) cùng chương trình tái sinh hóa học toàn diện và tái chế tuân thủ quy chuẩn môi trường."
+      }
+    ]
+  },
+  "turnkey-power-epc-delivery-belt-road-utilities": {
+    "title": "Triển khai Tổng thầu EPC Nhà máy Điện Chìa khóa Trao tay tại 80+ Quốc gia: Tích hợp Chế tạo OEM & Logistics 1.000 Tấn",
+    "summary": "Cách DEC International giảm 15%–20% rủi ro tiến độ EPC cho các nhà máy thủy điện, điện khí, điện gió, điện mặt trời và nhiệt điện siêu tới hạn quy mô hàng trăm MW thông qua năng lực tự chủ OEM và vận tải hạng nặng SPMT.",
+    "keyTakeaways": "Với hơn 600 GW công suất bàn giao tại 80+ quốc gia — bao gồm Thủy điện Gibe III 1.870 MW (Ethiopia), Port Qasim 2×660 MW (Pakistan), Duyên Hải (Việt Nam) và Navoi 450 MW CCGT (Uzbekistan) — mô hình tổng thầu EPC do OEM dẫn dắt của DEC giúp triệt tiêu rủi ro giao diện và đẩy nhanh ngày vận hành thương mại (COD).",
+    "sections": [
+      {
+        "heading": "Vì sao Tổng thầu EPC do OEM Dẫn dắt Vượt trội hơn Mua sắm Phân mảnh Đa Nhà cung cấp",
+        "body": "Các dự án điện lực truyền thống thường chịu chậm trễ tiến độ COD từ 6 đến 18 tháng do tranh chấp giao diện kỹ thuật giữa nhà thầu lò hơi, tua-bin, máy phát, DCS và xây dựng. Với vị thế nhà sản xuất OEM tích hợp dọc quy mô toàn cầu, DEC trực tiếp thiết kế và chế tạo trọn bộ đảo điện — từ tua-bin hơi/khí/nước, máy phát, lò hơi, hệ thống DCS đến trạm phân phối — dưới một cam kết bảo hành hiệu năng FIDIC duy nhất, kèm hỗ trợ điều phối tín dụng xuất khẩu."
+      },
+      {
+        "heading": "Logistics Siêu trường Siêu trọng 1.000 Tấn SPMT tới Các Công trường Nội địa & Ven biển",
+        "body": "Vận chuyển stato máy phát nặng 400 tấn, bánh công tác thủy điện 8,8 m hay cánh quạt gió dài 100 m từ các cơ sở chế tạo tại Tứ Xuyên và ven biển đến các công trường sâu trong nội địa Trung Á, châu Phi hay Nam Mỹ đòi hỏi năng lực kỹ thuật đa phương thức chuyên sâu. Đơn vị logistics hạng nặng của DEC thực hiện trọn gói thuê tàu biển, trung chuyển sà lan Ro-Ro, khảo sát gia cố cầu đường và đoàn xe mô-đun thủy lực tự hành SPMT 1.000 tấn dưới một hợp đồng bảo hiểm đầu mối duy nhất."
+      }
+    ],
+    "comparisonTable": {
+      "caption": "Hồ sơ Năng lực Dự án Tổng thầu EPC Quốc tế đã Kiểm chứng của DEC",
+      "headers": ["Dự án Tiêu biểu", "Quốc gia / Khu vực", "Công nghệ & Công suất", "Điểm nổi bật Bàn giao"],
+      "rows": [
+        ["Nhà máy Thủy điện Gibe III", "Ethiopia (Đông Phi)", "1.870 MW (10 × 187 MW Francis)", "Trục nguồn thủy điện lớn nhất khu vực Đông Phi"],
+        ["Nhà máy Điện Port Qasim", "Pakistan (CPEC)", "2 × 660 MW Nhiệt điện Siêu tới hạn", "Hoàn thành vượt tiến độ thuộc hành lang CPEC"],
+        ["Trung tâm Điện lực Duyên Hải 1 & 3", "Việt Nam (ASEAN)", "4 × 622 MW EPC Nhiệt điện Ven biển", "Khử lưu huỳnh FGD bằng nước biển & phát thải cực thấp"],
+        ["Nhà máy Chu trình Hỗn hợp Navoi", "Uzbekistan (Trung Á)", "450 MW Tua-bin Khí CCGT", "Hiện đại hóa lưới điện hiệu suất cao"],
+        ["Trang trại Điện gió Aysha", "Ethiopia (Đông Phi)", "Tổng thầu EPC Điện gió Quy mô Lớn", "Nguồn năng lượng tái tạo sạch cho vùng Sừng châu Phi"]
+      ]
+    },
+    "faqs": [
+      {
+        "question": "DEC có thực hiện trọn gói hợp đồng EPC chìa khóa trao tay theo Sách Bạc FIDIC bao gồm cả xây dựng và O&M không?",
+        "answer": "Có. DEC International triển khai trọn gói phạm vi EPC từ thiết kế khả thi, chế tạo thiết bị OEM, thi công xây dựng, lắp đặt cơ điện, chạy thử, thử nghiệm hiệu năng đến đào tạo vận hành và bảo trì (O&M) dài hạn."
+      },
+      {
+        "question": "DEC có hỗ trợ các tập đoàn điện lực quốc gia và chủ đầu tư IPP thu xếp cấu trúc tài chính dự án không?",
+        "answer": "Có. DEC hợp tác chặt chẽ với các cơ quan tín dụng xuất khẩu quốc tế (ECA), ngân hàng phát triển đa phương và các tổ chức tín dụng thương mại để xây dựng gói tài chính EPC+F khả thi."
+      },
+      {
+        "question": "DEC quản lý vận tải thiết bị siêu trường siêu trọng tới các quốc gia không giáp biển như thế nào?",
+        "answer": "Đội ngũ logistics thiết bị hạng nặng của DEC thực hiện khảo sát tuyến đường và tải trọng cầu từ nhiều năm trước khi giao hàng, huy động tàu vận tải hạng nặng thuê chuyến, toa tàu hỏa chuyên dụng (schnabel car) và đoàn xe rơ-moóc mô-đun SPMT 1.000 tấn đưa thiết bị vào tận móc cẩu gian máy."
+      }
+    ]
+  }
+}

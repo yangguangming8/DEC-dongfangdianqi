@@ -1,0 +1,456 @@
+{
+  "dec-baihetan-1000mw-hydro": {
+    "title": "1.000 MW Francis Hidroelektrik Jeneratörleri: Küresel Baz Yük Şebekeleri İçin Baihetan Mühendislik Dersleri",
+    "summary": "Çin Dongfang Electric Şirketi (DFEM), dünyanın ilk 1.000 MW tek üniteli hidroelektrik jeneratöründe %96,7’nin üzerinde hidrolik verimliliğe, tam yükte sıfır titreşime ve %100 hava soğutmalı stator güvenilirliğine nasıl ulaştı?",
+    "keyTakeaways": "Dongfang Electric’in Baihetan’daki 1.000 MW Francis hidro türbin jeneratörü, 8,87 m uzun-kısa kanatlı çark ve tamamen hava soğutmalı stator kullanarak 160–243 m düşü aralığında %96,7 pik hidrolik verimlilik ve tam yük kararlılığı sağlar; geleneksel 700 MW ünitelere kıyasla LCOE’yi %14’e kadar düşürür.",
+    "sections": [
+      {
+        "heading": "1.000 MW Tek Ünite Hidrolik ve Yapısal Sınırını Aşmak",
+        "body": "Güney Amerika, Afrika ve Orta Asya’daki büyük nehir havzaları, yer altı kaverna kazı hacmini ve yardımcı tesis (BOP) yatırım maliyetlerini en aza indirmek için giderek daha yüksek tek ünite kapasitelerine ihtiyaç duymaktadır. Baihetan’da Dongfang Electric Machinery (DFEM), yenilikçi 15 uzun + 15 kısa kanat mimarisine sahip 8,87 metrelik martensitik paslanmaz çelik bir Francis çarkı tasarladı. Hesaplamalı Akışkanlar Dinamiği (CFD) optimizasyonu, kısmi yük çalışma aralıklarında (%40–%100) emme borusu basınç salınımlarını ortadan kaldırarak yüksek oranda kesintili rüzgar ve güneş enerjisi entegre eden şebekeler için sürekli sevk edilebilir esneklik sağladı."
+      },
+      {
+        "heading": "Tamamen Hava Soğutma ve F/H Sınıfı Yalıtım Güvenilirliği",
+        "body": "Deiyonize su sızıntısı riski ve yüksek bakım duruşları yaratan eski su soğutmalı gigavat tasarımlarının aksine, DEC’in 1.000 MW jeneratörü, Sichuan Dongshu F/H sınıfı VPI mika-epoksi stator yalıtımı ile eşleştirilmiş gelişmiş tam hava buharlaştırmalı/radyal havalandırma devresine dayanır. Çalışma sıcaklıkları 24 kV terminal gerilimi altında IEC 60034 B Sınıfı sıcaklık artışı sınırlarının oldukça altında kalarak stator sargı ömrünü 40 yılın üzerine çıkarır."
+      }
+    ],
+    "comparisonTable": {
+      "caption": "Teknik Kıyaslama: DEC 1.000 MW Francis Ünitesi ve Geleneksel 700 MW Hidro Ünite",
+      "headers": [
+        "Mühendislik Parametresi",
+        "DEC 1.000 MW Sınıfı (Baihetan)",
+        "Geleneksel 700 MW Sınıfı"
+      ],
+      "rows": [
+        [
+          "Tek Ünite Anma Gücü",
+          "1.000 MW (1.111 MVA)",
+          "700 MW (778 MVA)"
+        ],
+        [
+          "Pik Hidrolik Verimlilik",
+          "> %96,7 (IEC 60041 doğrulamalı)",
+          "%94,8 – %95,5"
+        ],
+        [
+          "Çark Mimarisi",
+          "8,87 m Uzun-Kısa Kanatlı Francis",
+          "Standart 13–15 Kanatlı Francis"
+        ],
+        [
+          "Jeneratör Soğutma Sistemi",
+          "%100 Tam Hava Soğutmalı (Sıfır Su Sızıntı Riski)",
+          "Su Soğutmalı Stator + Hava Soğutmalı Rotor"
+        ],
+        [
+          "GW Başına Kaverna İnşaat Hacmi",
+          "%18 – %22 kazı tasarrufu",
+          "Referans (%100)"
+        ]
+      ]
+    },
+    "faqs": [
+      {
+        "question": "DEC, Baihetan Francis çark teknolojisini 100 MW–500 MW uluslararası hidroelektrik ihalelerine ölçekleyebilir mi?",
+        "answer": "Evet. DFEM, aynı CFD uzun-kısa kanatlı hidrolik tasarımını ve VPI yalıtım sistemlerini Etiyopya’daki 1.870 MW Gibe III santrali dahil dünya genelinde 50 MW’tan 1.000 MW’a kadar Francis, Pelton, Kaplan ve 10–450 MW pompaj depolamalı hidroelektrik projelerinde uygulamaktadır."
+      },
+      {
+        "question": "Tam hava soğutması hidroelektrik santral operatörleri için O&M maliyetlerini neden düşürür?",
+        "answer": "Stator içi boş iletken su soğutmasının kaldırılması; deiyonize su arıtma tesislerini, salmastra halkası sızıntı tehlikelerini ve plansız sargı kurutma işlemlerini ortadan kaldırarak yıllık bakım duruşlarını %25’e kadar azaltır."
+      },
+      {
+        "question": "DEC hidroelektrik ekipman teslimatları hangi uluslararası test standartlarına tabidir?",
+        "answer": "Tüm DEC hidro türbinleri ve jeneratörleri IEC 60041 (hidrolik performans kabul testleri), IEC 60034 (dönen elektrik makineleri), ASME/EN basınç standartlarına uygundur ve SGS, TUV veya müşteri mühendislerinin gözetiminde test edilir."
+      }
+    ]
+  },
+  "dec-18mw-offshore-wind": {
+    "title": "18 MW–26 MW Doğrudan Tahrikli Açık Deniz Rüzgar Platformları: Tayfun Dayanıklılığı ve LCOE Optimizasyonu",
+    "summary": "260 m–310 m karbon fiber rotorları, Kategori 17 tayfun hayatta kalma kontrolünü ve Dongshu C5-M denizcilik kaplamalarını birleştiren DEC’in 18 MW–26 MW doğrudan tahrikli PMG açık deniz rüzgar türbinlerinin mühendislik analizi.",
+    "keyTakeaways": "DEC’in 18 MW–26 MW doğrudan tahrikli sabit mıknatıslı açık deniz rüzgar türbinleri ünite başına yılda 72–100 GWh üretir, IEC Class S kapsamında 77 m/s süper tayfun rüzgarlarına dayanır ve 12 MW platformlara göre açık deniz temel sayısını %30’dan fazla azaltır.",
+    "sections": [
+      {
+        "heading": "Ultra Büyük Doğrudan Tahrikli PMG Platformları Derin Su Açık Deniz Ekonomisine Neden Hakim?",
+        "body": "Açık deniz temel çeliği, monopile kurulum gemileri ve deniz altı iç bağlantı kabloları, açık deniz rüzgar yatırım maliyetinin (CAPEX) %45’inden fazlasını oluşturur. 10–12 MW türbinlerden DEC’in 18 MW–26 MW doğrudan tahrikli sabit mıknatıslı jeneratör (PMG) platformuna geçmek, 1 GW’lık bir rüzgar çiftliğinde toplam türbin pozisyonlarını %30’dan fazla azaltır. Yüksek hızlı dişli kutusunun ortadan kaldırılması denizdeki bir numaralı mekanik arıza noktasını yok ederken, tam güçlü dönüştürücüler üstün şebeke kurucu arıza geçiş (FRT) performansı sunar."
+      },
+      {
+        "heading": "Entegre Kanat Kompozitleri ve C5-M Deniz Korozyon Koruması",
+        "body": "DEC’in dikey entegre tedarik zinciri; Sichuan Dongshu DNV GL sertifikalı epoksi reçineleri ve karbon fiber pultrüzyon kiriş başlıkları (DQ230E) ile üretilen 126 m–150 m aerodinamik kanatları, ISO 12944 C5-M / CX çok katlı korozyon önleyici kule sistemleriyle birleştirir. Aktif çift yedekli tayfun sapma (yaw) kontrolü ve bağımsız kanat hatve sönümlemesi, 25 yıllık açık deniz tasarım ömrü boyunca yapısal yükleri DNV-ST-0437 yorulma marjları içinde tutar."
+      }
+    ],
+    "comparisonTable": {
+      "caption": "1 GW Açık Deniz Rüzgar Çiftliği Karşılaştırması: DEC 18–26 MW ve Eski Nesil 12 MW Türbinler",
+      "headers": [
+        "Ölçüt",
+        "DEC 18 MW – 26 MW Doğrudan Tahrik",
+        "Eski Nesil 12 MW Dişlili Türbin"
+      ],
+      "rows": [
+        [
+          "1 GW İçin Gereken Türbin Sayısı",
+          "39 – 56 Ünite",
+          "84 Ünite"
+        ],
+        [
+          "Rotor Çapı",
+          "260 m – 310 m",
+          "220 m"
+        ],
+        [
+          "Yıllık Enerji Üretimi / Ünite",
+          "72 – 100 GWh (10 m/s’de)",
+          "45 – 50 GWh (10 m/s’de)"
+        ],
+        [
+          "Ekstrem Rüzgar Hamlesi Dayanımı (IEC)",
+          "77 m/s (Süper Tayfun Class S)",
+          "57 – 70 m/s"
+        ],
+        [
+          "Açık Deniz BOP ve Temel CAPEX’i",
+          "%22 – %28 azalma",
+          "Referans (%100)"
+        ]
+      ]
+    },
+    "faqs": [
+      {
+        "question": "DEC, 18 MW–26 MW açık deniz türbinlerini ekstrem tayfunlara karşı nasıl korur?",
+        "answer": "DEC; aktif tayfun izlemeli sapma kontrolü, batarya yedekli bağımsız kanat hatve sistemleri ve IEC 61400 Class S kapsamında 77 m/s ekstrem rüzgar hamleleri için sertifikalandırılmış güçlendirilmiş aeroelastik karbon fiber kanatları entegre eder."
+      },
+      {
+        "question": "DEC açık deniz rüzgar platformları Çin dışındaki uluslararası projeler için mevcut mu?",
+        "answer": "Evet. DEC, Etiyopya’daki Aysha Rüzgar Çiftliği EPC referansı ve Güneydoğu Asya, Avrupa ile Latin Amerika’daki çok gigavatlı ihalelerin desteğiyle küresel olarak IEC ve DNV GL uyumlu kara ve açık deniz rüzgar türbinleri tedarik etmektedir."
+      },
+      {
+        "question": "Doğrudan tahrikli PMG teknolojisi açık denizde hangi bakım avantajını sunar?",
+        "answer": "Çok kademeli dişli kutusunun kaldırılması; şanzıman yağı değişimlerini, yüksek hızlı rulman aşınmasını ve ağır vinç gemisiyle parça değişimlerini ortadan kaldırarak açık deniz emre amadeliğini %98’in üzerine çıkarır."
+      }
+    ]
+  },
+  "honghua-middle-east-contract": {
+    "title": "API 9.000 m Çöl Tipi VFD Sondaj Kuleleri ve 6.000 HP Elektrikli Çatlatma: Zorlu Havzalarda Sondaj Maliyetlerini Düşürmek",
+    "summary": "Honghua Group (DEC iştiraki, 00196.HK), yakıt harcamalarını %40 azaltmak ve saha içi kule taşımalarını hızlandırmak için +55°C çöl sınıfı dijital VFD kara sondaj kulelerini ve 6.000 HP elektrikli çatlatma filolarını nasıl birleştiriyor?",
+    "keyTakeaways": "Honghua’nın API Spec 4F/7K/8C sertifikalı 9.000 m dijital VFD kara sondaj kuleleri, 4 günlük hızlı yürüyüş sistemleriyle +55°C çöl sıcaklıklarında kesintisiz çalışırken, 6.000 HP elektrikli çatlatma filoları dizel sistemlere kıyasla yakıt ve bakım maliyetlerini %40’tan fazla düşürür.",
+    "sections": [
+      {
+        "heading": "+55°C Çöl Kum Fırtınaları ve 9.000 m–12.000 m Ultra Derin Rezervuarlar İçin Mühendislik",
+        "body": "Suudi Arabistan, BAE, Kuveyt, Irak ve Umman’daki ulusal petrol şirketleri (NOC), artan sondaj derinlikleri ve sıkı HSE emisyon hedefleriyle karşı karşıyadır. Honghua Group’un DBS tam dijital AC VFD kara sondaj kuleleri (3.000 m’den 12.000 m’ye kadar); basınçlı kum geçirmez VFD odaları, +55°C yüksek ortam sıcaklığına uygun ısı eşanjörlü soğutma, otomatik boru sıkma (iron roughneck) ve kuleyi sökmeden çoklu kuyu sahalarında hareket edebilen hidrolik yürüyüş sistemlerini entegre eder."
+      },
+      {
+        "heading": "6.000 HP Elektrikli Çatlatma: Yüksek Bakım Maliyetli Dizel Filolardan Dönüşüm",
+        "body": "Geleneksel 2.500 HP dizel çatlatma filoları yüksek yakıt tüketimi, 18’den fazla kamyonluk saha alanı ve gürültü kirliliği yaratır. Honghua’nın 6.000 HP elektrikli çatlatma pompası, şebeke gücü veya doğal gaz türbini jeneratörleriyle 140 MPa (20.000 psi) sürekli basınç sunarak saha alanını yarıya indirir ve kuyu tamamlama enerji maliyetini %40–%55 oranında düşürür."
+      }
+    ],
+    "comparisonTable": {
+      "caption": "Kuyu Tamamlama Ekonomisi: Honghua 6.000 HP Elektrikli Çatlatma ve 2.500 HP Dizel Çatlatma",
+      "headers": [
+        "Operasyonel Parametre",
+        "Honghua 6.000 HP Elektrikli Çatlatma",
+        "Geleneksel 2.500 HP Dizel Çatlatma"
+      ],
+      "rows": [
+        [
+          "Sürekli Hidrolik Güç / Ünite",
+          "5.000 – 6.000 HP",
+          "2.000 – 2.500 HP"
+        ],
+        [
+          "Maks. Uygulama Basıncı",
+          "140 MPa (20.000 psi)",
+          "105 – 140 MPa"
+        ],
+        [
+          "Yakıt ve Enerji İşletme Gideri (OPEX)",
+          "%40 – %55 azalma (Şebeke / Gaz Türbini)",
+          "Yüksek Dizel Tüketimi"
+        ],
+        [
+          "Saha Alanı ve Ekipman Sayısı",
+          "%50 daha az pompa kamyonu",
+          "Referans (%100)"
+        ],
+        [
+          "Saha Gürültüsü ve Emisyonlar",
+          "< 78 dB(A), Sıfır Dizel Egzozu",
+          "> 95 dB(A), Yüksek CO₂/NOx"
+        ]
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Honghua sondaj kuleleri Orta Doğu NOC ihaleleri için tam API monogram sertifikalarına sahip mi?",
+        "answer": "Evet. Honghua Group; büyük Orta Doğu, Orta Asya ve Latin Amerika ulusal petrol şirketleri tarafından kabul edilen aktif API Spec 4F (kuleler ve altyapılar), API Spec 7K (sondaj ekipmanları), API Spec 8C (kaldırma ekipmanları) ve ISO 9001/14001/45001 sertifikalarına sahiptir."
+      },
+      {
+        "question": "Honghua hem çöl (+55°C) hem de Arktik (-45°C) sondaj paketleri tedarik edebilir mi?",
+        "answer": "Evet. Honghua, MENA bölgesi operatörleri için özel hızlı hareketli çöl kulelerinin yanı sıra Rusya ve Kazakistan’da güvenle çalışan tam kış şartlarına uyarlanmış -45°C Arktik sondaj kuleleri de sunmaktadır."
+      },
+      {
+        "question": "DEC, uzak elektrikli çatlatma sahaları için anahtar teslim gaz türbini güç paketleri sağlıyor mu?",
+        "answer": "Evet. DEC, şebeke dışı kaya gazı havzaları için kompakt gaz türbini veya çift yakıtlı mobil güç üretim sistemlerini doğrudan Honghua elektrikli çatlatma filoları ve yüksek gerilim VFD’lerle entegre etmektedir."
+      }
+    ]
+  },
+  "dongshu-dnv-certification": {
+    "title": "120 m+ Açık Deniz Rüzgar Kanatları İçin DNV GL Sertifikalı Epoksi İnfüzyon ve Karbon Pultrüzyon Reçineleri",
+    "summary": "Sichuan Dongshu New Materials (dsxcl.dongfang.com), DNV GL sertifikalı kompozit reçine sistemleriyle ultra uzun kanat ıslatma, karbon kiriş başlığı yorulması ve 25 yıllık açık deniz korozyonu sorunlarını nasıl çözüyor?",
+    "keyTakeaways": "Sichuan Dongshu’nun DNV GL sertifikalı vakum infüzyon epoksi reçineleri, ultra düşük karışım viskozitesi (25°C’de <260 mPa·s) ve >105°C Tg değeriyle 120 m–150 m açık deniz rüzgar kanatlarının hatasız infüzyonunu sağlarken kalıp çevrim süresini %12–%15 kısaltır.",
+    "sections": [
+      {
+        "heading": "120 m–150 m Açık Deniz Kanatlarında Boşluksuz İnfüzyon ve Ekzoterm Kontrolü",
+        "body": "Açık deniz rüzgar kanatlarının uzunluğu 120 metreyi aştıkça, kök laminat kalınlığı 100 mm’yi geçmektedir. Standart epoksi sistemleri aşırı ekzoterm tepe noktalarına veya eksik elyaf ıslatmasına yol açar. Sichuan Dongshu New Materials (DEC iştiraki), yüksek tokluklu yapısal yapıştırıcı macunlarla eşleştirilmiş düşük viskoziteli, ayarlanmış reaktiviteli vakum infüzyon reçinesi geliştirerek hızlı ve tam ıslatma ile DNV GL sertifikalı üstün tabakalar arası kayma dayanımı sağlamaktadır."
+      },
+      {
+        "heading": "Karbon Fiber Pultrüzyon (DQ230E) ve ISO 12944 C5-M / CX Deniz Koruması",
+        "body": "İnfüzyon reçinelerinin ötesinde Dongshu’nun DQ230E/DF127/DF128 pultrüzyon epoksi ve doymamış polyester sistemleri, ultra rijit karbon fiber kiriş başlıklarının (spar cap) ve denizcilik sınıfı nasel gövdelerinin yüksek hızlı üretimini destekler. Dongshu’nun 25 yıllık ISO 12944 C5-M / CX korozyon önleyici kaplamaları ve 70 MPa Tip IV hidrojen tankı sarım reçineleriyle OEM’ler tüm temiz enerji donanımları için tek bir yetkin kimyasal iş ortağına kavuşur."
+      }
+    ],
+    "comparisonTable": {
+      "caption": "Malzeme Performansı: Dongshu DNV GL İnfüzyon ve Pultrüzyon Sistemleri vs Standart Sınıf",
+      "headers": [
+        "Özellik",
+        "Dongshu Açık Deniz Sınıfı (DNV GL)",
+        "Geleneksel Endüstriyel Epoksi"
+      ],
+      "rows": [
+        [
+          "Karışım Viskozitesi (25°C)",
+          "200 – 260 mPa·s (Hızlı Islatma)",
+          "320 – 450 mPa·s"
+        ],
+        [
+          "Camsı Geçiş Sıcaklığı (Tg)",
+          "> 105°C (Yüksek Termal Marj)",
+          "75°C – 85°C"
+        ],
+        [
+          "Çekme Dayanımı (Kürlenmiş)",
+          "> 75 MPa",
+          "58 – 68 MPa"
+        ],
+        [
+          "Kanat Uzunluğu Uyumluluğu",
+          "100 m – 150 m+ Açık Deniz Kanatları",
+          "80 m’ye Kadar Kara Kanatları"
+        ],
+        [
+          "Üçüncü Taraf Kalifikasyonu",
+          "DNV GL Sertifikalı + ISO 9001",
+          "Doğrulanmamış / Yalnızca Yerel"
+        ]
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Sichuan Dongshu, yurt dışı kanat fabrikaları için teknik numune ve DNV GL sertifikaları sağlayabilir mi?",
+        "answer": "Evet. Sichuan Dongshu New Materials, DNV GL sertifikalı infüzyon reçineleri, yapısal yapıştırıcılar ve pultrüzyon sistemlerini dünya çapında ihraç etmekte; laboratuvar kalifikasyon numuneleri, TDS/MSDS paketleri ve sahada proses mühendisliği desteği sunmaktadır."
+      },
+      {
+        "question": "Dongshu VPI reçineleri hidro ve rüzgar jeneratörleri için hangi yalıtım sınıflarını kapsar?",
+        "answer": "Dongshu; DEC’in 1.000 MW Baihetan hidro jeneratörlerinde ve 26 MW açık deniz rüzgar PMG’lerinde kanıtlanmış F Sınıfı (155°C), H Sınıfı (180°C) ve C Sınıfı (220°C+) solventsiz VPI epoksi ve silikon modifiyeli vernikler üretmektedir."
+      },
+      {
+        "question": "Dongshu C5-M denizcilik kaplamaları Avrupa ve uluslararası VOC sınırlarına uygun mu?",
+        "answer": "Evet. Dongshu, açık deniz rüzgar kuleleri, köprüler ve kıyı enerji santralleri için ISO 12944 dayanıklılık gereksinimlerini karşılayan düşük VOC’li yüksek katı oranlı ve su bazlı C5-M / CX ağır hizmet korozyon önleyici kaplama sistemleri tedarik etmektedir."
+      }
+    ]
+  },
+  "green-hydrogen-2000nm3-alkaline-vs-pem-electrolyzer": {
+    "title": "2.000 Nm³/h Alkali ve MW Sınıfı PEM Elektrolizörler: Doğru Yeşil Hidrojen Mimarisini Seçmek",
+    "summary": "Yeşil amonyak, yeşil çelik ve şebeke ölçekli Power-to-X geliştiricileri için DEC’in 2.000 Nm³/h basınçlı alkali yığınlarını, MW sınıfı PEM dizilerini ve hibrit BESS/CAES dengelemesini karşılaştıran pratik bir mühendislik rehberi.",
+    "keyTakeaways": "Baz yük üretimi için DEC’in 2.000 Nm³/h alkali elektrolizörlerini (<4,3 kWh/Nm³ DC) MW sınıfı PEM yığınlarıyla (%5–%110 dinamik yük, saniye düzeyinde rampa) birleştirmek, dalgalı rüzgar-güneş projelerinde seviyelendirilmiş yeşil hidrojen maliyetini (LCOH) %18–%24 azaltır.",
+    "sections": [
+      {
+        "heading": "Doğrudan Yenilenebilir Power-to-X İçin Hibrit Alkali + PEM Entegrasyonu",
+        "body": "Orta Doğu, Kuzey Afrika, Avustralya ve Latin Amerika’daki şebeke ölçekli yeşil hidrojen ve yeşil amonyak merkezleri, aşağı akış sentez döngülerini durdurmadan hızlı güneş ve rüzgar üretim dalgalanmalarını yönetmek zorundadır. DEC’in hibrit mimarisi, en düşük CAPEX ile istikrarlı %70–%80 baz yükü karşılayan yüksek verimli 2.000 Nm³/h basınçlı alkali yığınları, hızlı yenilenebilir rampaları saniyeler içinde karşılayan modüler 1–10 MW PEM elektrolizörlerle eşleştirir."
+      },
+      {
+        "heading": "Çok Süreli Depolama Dengelemesi: 5 MWh Sıvı Soğutmalı BESS ve 300 MW CAES",
+        "body": "Kesintisiz olarak %99,999 ISO 14687 yakıt hücresi sınıfı hidrojen çıktısını korumak için DEC, milisaniyeden 4 saate kadar dengeleme sağlayan 5,0 MWh UL 9540A sıvı soğutmalı konteyner tipi BESS’i, 6–12 saatlik gece dengelemesi sunan 300 MW yakıtsız basınçlı hava enerji depolama (CAES) ile entegre ederek bütüncül bir sıfır karbonlu sanayi enerji parkı oluşturur."
+      }
+    ],
+    "comparisonTable": {
+      "caption": "DEC Yeşil Hidrojen Elektrolizör Seçim Matrisi",
+      "headers": [
+        "Teknik Parametre",
+        "DEC 2.000 Nm³/h Alkali Yığın",
+        "DEC MW Sınıfı PEM Elektrolizör"
+      ],
+      "rows": [
+        [
+          "Tek Yığın Çıktısı",
+          "500 – 2.000 Nm³/h (10 MW sınıfı)",
+          "200 – 2.000 Nm³/h (1–10 MW modüler)"
+        ],
+        [
+          "DC Özgül Enerji Tüketimi",
+          "< 4,3 kWh/Nm³ H₂",
+          "4,4 – 4,7 kWh/Nm³ H₂"
+        ],
+        [
+          "Dinamik Yük Aralığı",
+          "%25 – %110",
+          "%5 – %110 (Saniye Düzeyinde Tepki)"
+        ],
+        [
+          "Çıkış Hidrojen Saflığı",
+          "%99,999 (Arıtma sonrası ISO 14687)",
+          "%99,999 (Doğrudan ISO 14687)"
+        ],
+        [
+          "En Uygun Uygulama",
+          "Baz Yük Yeşil Amonyak / Metanol / Rafineri",
+          "Doğrudan Rüzgar/Güneş ve Şebeke Yan Hizmetleri"
+        ]
+      ]
+    },
+    "faqs": [
+      {
+        "question": "DEC elektrolizör ve saflaştırma kızakları hangi hidrojen saflığını sağlar?",
+        "answer": "DEC’in entegre oksijen giderme ve kurutma saflaştırma kızakları, yakıt hücreli araç ve yarı iletken sınıfı ISO 14687 şartnamelerini karşılayan %99,999 (5N) hidrojeni istikrarlı biçimde sunar."
+      },
+      {
+        "question": "DEC, uzak çöl veya kıyı sahaları için konteyner tipi anahtar teslim yeşil hidrojen tesisleri teslim edebilir mi?",
+        "answer": "Evet. DEC; doğrultucular, elektrolizörler, gaz-sıvı ayırma, saflaştırma, 35/70 MPa dolum ve BESS kontrollerini kapsayan fabrikada test edilmiş ön montajlı modüler kızaklar sunmaktadır."
+      },
+      {
+        "question": "Bir geliştirici lityum-iyon BESS yerine ne zaman 300 MW CAES tercih etmelidir?",
+        "answer": "Lityum-iyon 5 MWh BESS, 1–4 saatlik pik yük tıraşlama ve hızlı frekans tepkisi için idealdir; buna karşın DEC’in 300 MW basınçlı hava enerji depolama (CAES) sistemi, 30 yıllık varlık ömrüyle 6–12+ saatlik uzun süreli depolamada daha düşük seviyelendirilmiş depolama maliyeti (LCOS) sağlar."
+      }
+    ]
+  },
+  "grid-forming-pcs-autonomous-dcs-power-plant-cybersecurity": {
+    "title": "Yüksek Yenilenebilir Şebekeler İçin Şebeke Kurucu PCS, Otonom Santral DCS ve IEC 62443 OT Savunması",
+    "summary": "Dongfang Automation (DEA) ve DEC Zhongneng; sanal senkron makine PCS, 1.000 MW otonom DCS ve protokol düzeyinde endüstriyel siber güvenlik ile zayıf iletim şebekelerini nasıl kararlı hale getiriyor?",
+    "keyTakeaways": "DEA’nın şebeke kurucu PCS’i %50’yi aşan yenilenebilir penetrasyonuna sahip zayıf şebekeler için sentetik atalet ve karartmadan başlatma (black-start) sağlarken, DEC’in otonom santral DCS’i ve IEC 62443 OT güvenlik duvarları 1.000 MW santralleri protokol düzeyindeki siber tehditlere karşı korur.",
+    "sections": [
+      {
+        "heading": "Zayıf Yenilenebilir Şebekeler Neden Şebeke Kurucu PCS ve Yüksek Gerilim SVG Gerektirir?",
+        "body": "Termik senkron jeneratörler devreden çıktıkça Avrupa, Latin Amerika ve Güneydoğu Asya’daki ulusal iletim operatörleri düşen kısa devre oranları (SCR) ve gerilim kararsızlığıyla karşılaşmaktadır. Dongfang Automation (DEA) ve Dongfang Hitachi; şebeke kurucu enerji depolama PCS (sanal senkron makine kontrolü), 3 kV–10 kV yüksek gerilim VFD’ler (>%98 verimlilik) ve hızlı dinamik SVG’leri birleştirerek milisaniye düzeyinde reaktif gerilim desteği ve sentetik atalet sunar."
+      },
+      {
+        "heading": "Enerji Santrali DCS ve SCADA İçin Sıfır Güven IEC 62443 Siber Güvenliği",
+        "body": "Modern enerji santralleri sıkı NERC CIP ve IEC 62443 siber güvenlik zorunluluklarına tabidir. DEC Zhongneng; IEC 61850, IEC 60870-5-104, DNP3 ve Modbus için derin paket incelemesi yapan donanım tabanlı OT güvenlik duvarlarını doğrudan DEA’nın otonom DCS ve yenilenebilir SCADA mimarilerine gömerek, yetkisiz yanal hareket olmaksızın deterministik gerçek zamanlı kontrol sağlar."
+      }
+    ],
+    "comparisonTable": {
+      "caption": "Şebeke Desteği ve Kontrol Karşılaştırması: Şebeke Kurucu PCS ve Geleneksel Şebeke İzleyici İnvertör",
+      "headers": [
+        "Yetenek",
+        "DEA Şebeke Kurucu PCS + Otonom DCS",
+        "Geleneksel Şebeke İzleyici İnvertör"
+      ],
+      "rows": [
+        [
+          "Sentetik Atalet ve Gerilim Kaynağı Modu",
+          "Yerleşik Sanal Senkron Makine (VSM)",
+          "Desteklenmez (Güçlü Şebeke Gerektirir)"
+        ],
+        [
+          "Minimum Şebeke Kısa Devre Oranı (SCR)",
+          "SCR < 1,2 ve Ada Modunda Kararlı Çalışma",
+          "SCR 2,0 Altında Kararsız"
+        ],
+        [
+          "Karartmadan Başlatma (Black-Start)",
+          "Tam Otonom Ada Modu Karartmadan Başlatma",
+          "Yok"
+        ],
+        [
+          "OT Siber Güvenlik Uyumluluğu",
+          "IEC 62443 Derin Protokol İncelemesi",
+          "Yalnızca Temel BT Güvenlik Duvarı"
+        ],
+        [
+          "Baca Gazı De-NOx Uyumluluğu (Termik)",
+          ">%90 SCR Katalizör Verimi (<%1 SO₂ dönüşümü)",
+          "Uygulanamaz"
+        ]
+      ]
+    },
+    "faqs": [
+      {
+        "question": "DEA’nın otonom DCS’i mevcut üçüncü taraf termik veya hidroelektrik santrallerine modernize edilebilir mi?",
+        "answer": "Evet. DEA, mevcut saha G/Ç ve türbin enstrümantasyonuyla uyumlu aşamalı çevrim içi DCS/DEH geçiş paketleri sunarak modernizasyon duruş sürelerini kısaltır ve eski OEM üretici bağımlılığını ortadan kaldırır."
+      },
+      {
+        "question": "DEC Zhongneng OT güvenlik duvarları hangi endüstriyel şebeke protokollerini inceler?",
+        "answer": "DEC’in IEC 62443 siber güvenlik cihazları, trafo merkezleri ve enerji santrallerinde IEC 61850, IEC 60870-5-104, DNP3, OPC UA ve Modbus TCP için hat hızında derin paket incelemesi gerçekleştirir."
+      },
+      {
+        "question": "DEC, yeni petek/plaka modüllerin yanı sıra SCR De-NOx katalizör rejenerasyonu da sağlıyor mu?",
+        "answer": "Evet. DEC Kaitairui, yeni ultra düşük emisyonlu petek ve plaka SCR katalizörlerinin (>%90 NOx giderimi) yanında tam kimyasal rejenerasyon ve mevzuata uygun geri dönüşüm programları sunmaktadır."
+      }
+    ]
+  },
+  "turnkey-power-epc-delivery-belt-road-utilities": {
+    "title": "80+ Ülkede Anahtar Teslim Enerji Santrali EPC Teslimatı: OEM Üretimi ve 1.000 Tonluk Lojistiğin Entegrasyonu",
+    "summary": "DEC International, yüzlerce MW’lık hidro, gaz, rüzgar, güneş ve ultra süperkritik termik santrallerde kurum içi OEM kontrolü ve SPMT ağır taşımacılık sayesinde EPC takvim riskini nasıl %15–%20 azaltıyor?",
+    "keyTakeaways": "Etiyopya’nın 1.870 MW Gibe III HES, Pakistan’ın 2×660 MW Port Qasim, Vietnam’ın Duyen Hai ve Özbekistan’ın 450 MW Navoi CCGT santralleri dahil 80+ ülkede teslim edilen 600+ GW ile DEC’in OEM liderliğindeki anahtar teslim EPC modeli arayüz riskini azaltır ve ticari işletmeye geçiş tarihlerini (COD) hızlandırır.",
+    "sections": [
+      {
+        "heading": "OEM Liderliğindeki Anahtar Teslim EPC, Parçalı Çok Tedarikçili Satın Almadan Neden Üstündür?",
+        "body": "Geleneksel elektrik santrali projeleri; kazan, türbin, jeneratör, DCS ve inşaat yüklenicileri arasındaki arayüz uyuşmazlıkları nedeniyle sıklıkla 6–18 aylık COD gecikmeleri yaşar. Dikey entegre Fortune ölçekli bir OEM olarak DEC; buhar/gaz/hidro türbinleri, jeneratörler, kazanlar, DCS ve şalt sahaları dahil tüm güç adasını ihracat kredi finansmanı koordinasyonuyla desteklenen tek bir FIDIC performans garantisi altında tasarlar ve üretir."
+      },
+      {
+        "heading": "Kara ve Kıyı Sahalarına 1.000 Tonluk SPMT Gabari Dışı Lojistik",
+        "body": "400 tonluk jeneratör statorlarını, 8,8 m hidro çarklarını veya 100 m rüzgar kanatlarını Sichuan ve kıyı üretim üslerinden Orta Asya, Afrika veya Güney Amerika’daki iç sahalara taşımak uzman multimodal mühendislik gerektirir. DEC’in ağır lojistik kolu; uçtan uca gemi kiralama, Ro-Ro mavna aktarmaları, köprü güçlendirme etütleri ve 1.000 tonluk SPMT kara konvoylarını tek nokta sigortası altında yürütür."
+      }
+    ],
+    "comparisonTable": {
+      "caption": "Doğrulanmış DEC International Anahtar Teslim EPC Proje Sicili",
+      "headers": [
+        "Öncü Proje",
+        "Ülke / Bölge",
+        "Teknoloji ve Kapasite",
+        "Öne Çıkan Teslimat Başarısı"
+      ],
+      "rows": [
+        [
+          "Gibe III Hidroelektrik Santrali",
+          "Etiyopya (Doğu Afrika)",
+          "1.870 MW (10 × 187 MW Francis)",
+          "Doğu Afrika’nın en büyük hidroelektrik omurgası"
+        ],
+        [
+          "Port Qasim Enerji Santrali",
+          "Pakistan (CPEC)",
+          "2 × 660 MW Süperkritik Termik",
+          "CPEC kapsamında takvimden önce tamamlandı"
+        ],
+        [
+          "Duyen Hai 1 ve 3 Santralleri",
+          "Vietnam (ASEAN)",
+          "4 × 622 MW Kıyı Termik EPC",
+          "Tam deniz suyu FGD ve ultra düşük emisyon"
+        ],
+        [
+          "Navoi Kombine Çevrim",
+          "Özbekistan (Orta Asya)",
+          "450 MW Gaz Türbini CCGT",
+          "Yüksek verimli şebeke modernizasyonu"
+        ],
+        [
+          "Aysha Rüzgar Çiftliği",
+          "Etiyopya (Doğu Afrika)",
+          "Şebeke Ölçekli Rüzgar EPC",
+          "Afrika Boynuzu için temiz yenilenebilir enerji"
+        ]
+      ]
+    },
+    "faqs": [
+      {
+        "question": "DEC, inşaat işleri ve O&M dahil tam FIDIC Silver Book anahtar teslim EPC sözleşmeleri yürütüyor mu?",
+        "answer": "Evet. DEC International; fizibilite tasarımı, OEM ekipman üretimi, inşaat işleri, elektromekanik montaj, devreye alma, performans testleri ve uzun vadeli O&M eğitimini kapsayan tam kapsamlı EPC hizmeti sunar."
+      },
+      {
+        "question": "DEC, kamu elektrik kurumlarına ve bağımsız enerji üreticilerine (IPP) proje finansmanı yapılandırmasında yardımcı olabilir mi?",
+        "answer": "Evet. DEC, banka finansmanına uygun EPC+F paketleri yapılandırmak için uluslararası ihracat kredi kuruluşları (ECA), çok taraflı kalkınma bankaları ve ticari kredi kuruluşlarıyla iş birliği yapar."
+      },
+      {
+        "question": "DEC, denize kıyısı olmayan bölgelere gabari dışı ekipman taşımacılığını nasıl yönetir?",
+        "answer": "DEC’in ağır ekipman lojistik ekibi, sevkiyattan yıllar önce güzergah ve köprü yük etütleri gerçekleştirerek kiralık ağır yük gemileri, özel demiryolu vagonları ve 1.000 tonluk modüler SPMT treylerlerle doğrudan türbin binası vincine teslimat yapar."
+      }
+    ]
+  }
+}

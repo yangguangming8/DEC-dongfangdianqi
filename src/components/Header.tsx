@@ -3,6 +3,7 @@ import { Menu, X, Globe, ChevronDown, Mail, ArrowUpRight } from 'lucide-react';
 import { useState, useRef, useEffect } from 'react';
 import { cn } from '../utils/cn';
 import { productMenu } from '../data/productMenu';
+import { NEWS_SECTOR_IDS } from '../data/news';
 import { getDecProductData } from '../data/decProductsData';
 import { LANGUAGES } from '../locales';
 import { useDecLocale } from '../locales/dec';
@@ -32,6 +33,7 @@ export default function Header() {
     { name: loc.header.nav.about, path: `/${currentLang}/about` },
     { name: loc.header.nav.products, path: `/${currentLang}/products` },
     { name: loc.header.nav.cases, path: `/${currentLang}/cases` },
+    { name: loc.header.nav.news, path: `/${currentLang}/news` },
     { name: loc.header.nav.gallery, path: `/${currentLang}/gallery` },
     { name: loc.header.nav.contact, path: `/${currentLang}/contact` },
   ];
@@ -224,6 +226,40 @@ export default function Header() {
             >
               {loc.header.nav.cases}
             </Link>
+
+            {/* 6-Sector Industry News Dropdown */}
+            <div className="group relative">
+              <Link
+                to={`/${currentLang}/news`}
+                className={cn(
+                  'flex items-center gap-1 py-7 border-b-2 border-transparent hover:text-[#004EA2] transition-colors',
+                  location.pathname.startsWith(`/${currentLang}/news`) && 'text-[#004EA2] border-[#004EA2]'
+                )}
+              >
+                <span>{loc.header.nav.news}</span>
+                <ChevronDown className="w-3.5 h-3.5 text-slate-400 transition-transform group-hover:rotate-180 group-hover:text-[#004EA2]" />
+              </Link>
+
+              <div className="absolute top-full ltr:left-0 rtl:right-0 w-72 pt-0 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+                <div className="bg-white border border-slate-200 shadow-2xl py-2">
+                  <Link
+                    to={`/${currentLang}/news`}
+                    className="block px-4 py-2.5 text-xs font-bold text-[#004EA2] border-b border-slate-100 hover:bg-[#F4F7FA]"
+                  >
+                    {loc.newsPage.title}
+                  </Link>
+                  {NEWS_SECTOR_IDS.map((secId) => (
+                    <Link
+                      key={secId}
+                      to={`/${currentLang}/news/${secId}`}
+                      className="block px-4 py-2.5 text-xs text-slate-700 hover:text-[#004EA2] hover:bg-[#F4F7FA] transition-colors"
+                    >
+                      {loc.categories[secId] || secId}
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            </div>
 
             <Link
               to={`/${currentLang}/gallery`}

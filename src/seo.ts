@@ -1,7 +1,14 @@
 // Central SEO & GEO resolver — single source of truth for <head> tags & JSON-LD structured data on every page across all 11 languages.
-import newsArticles from './data/industry-news.json';
 import { getDecProductData } from './data/decProductsData';
 import { productMenu } from './data/productMenu';
+import {
+  getAllNewsArticles,
+  getNewsBySector,
+  getNewsArticle,
+  findNewsBySlug,
+  isValidNewsSector,
+  SECTOR_HERO_IMAGES,
+} from './data/news';
 import { getProductImage } from './utils/productImages';
 import { getDecLocale } from './locales/dec';
 
@@ -268,39 +275,115 @@ export function resolveSeo(pathname: string): ResolvedSeo {
         })),
       }
     );
-  } else if (/^news\/industry\/.+$/.test(route)) {
-    const id = route.match(/^news\/industry\/(.+)$/)![1];
-    const baseArticle = (newsArticles as any[]).find((n: any) => n.id === id);
-    const locArticle = loc.newsPage.articles.find((a) => a.id === id);
+  } else if (route === 'news' || route === 'news/industry') {
+    title = trimMeta(loc.seo.newsTitle, 64);
+    description = trimMeta(loc.seo.newsDesc, 158);
+    const allArticles = getAllNewsArticles(lang);
+    jsonLd.push(
+      buildBreadcrumb(lang, [
+        { name: loc.header.nav.home, path: '' },
+        { name: loc.header.nav.news, path: '/news' },
+      ]),
+      {
+        '@context': 'https://schema.org',
+        '@type': 'CollectionPage',
+        name: title,
+        url: `${SITE_URL}/${lang}/news`,
+        inLanguage: lang,
+        mainEntity: {
+          '@type': 'ItemList',
+          numberOfItems: allArticles.length,
+          itemListElement: allArticles.map((art, idx) => ({
+            '@type': 'ListItem',
+            position: idx + 1,
+            name: art.title,
+            url: `${SITE_URL}/${lang}/news/${art.sector}/${art.slug}`,
+          })),
+        },
+      }
+    );
+  } else if (/^news\/([^/]+)$/.test(route) && isValidNewsSector(route.split('/')[1])) {
+    const sector = route.split('/')[1] as Parameters<typeof getNewsBySector>[0];
+    const sectorName = loc.categories[sector] || sector;
+    const sectorArticles = getNewsBySector(sector, lang);
+    ogImage = `${SITE_URL}${SECTOR_HERO_IMAGES[sector]}`;
+    title = formatTitle(`${sectorName} — ${loc.header.nav.news}`, 'DEC');
+    description = trimMeta(
+      `${sectorName}: ${loc.seo.newsDesc}`,
+      158
+    );
+    jsonLd.push(
+      buildBreadcrumb(lang, [
+        { name: loc.header.nav.home, path: '' },
+        { name: loc.header.nav.news, path: '/news' },
+        { name: sectorName, path: `/news/${sector}` },
+      ]),
+      {
+        '@context': 'https://schema.org',
+        '@type': 'CollectionPage',
+        name: title,
+        url: `${SITE_URL}/${lang}/news/${sector}`,
+        inLanguage: lang,
+        mainEntity: {
+          '@type': 'ItemList',
+          numberOfItems: sectorArticles.length,
+          itemListElement: sectorArticles.map((art, idx) => ({
+            '@type': 'ListItem',
+            position: idx + 1,
+            name: art.title,
+            url: `${SITE_URL}/${lang}/news/${sector}/${art.slug}`,
+          })),
+        },
+      }
+    );
+  } else if (/^news\/([^/]+)\/([^/]+)$/.test(route)) {
+    const [, rawSector, slug] = route.match(/^news\/([^/]+)\/([^/]+)$/)!;
+    const article = isValidNewsSector(rawSector)
+      ? getNewsArticle(rawSector, slug, lang)
+      : findNewsBySlug(slug, lang);
     ogType = 'article';
-    if (baseArticle) {
-      const headline = locArticle?.title || baseArticle.title;
-      const summary = locArticle?.summary || baseArticle.summary;
-      title = formatTitle(headline, 'DEC');
-      description = trimMeta(summary || loc.seo.newsDesc, 158);
-      if (baseArticle.image) {
-        ogImage = baseArticle.image.startsWith('http') ? baseArticle.image : `${SITE_URL}${baseArticle.image}`;
+    if (article) {
+      const sectorName = loc.categories[article.sector] || article.sector;
+      title = formatTitle(article.title, 'DEC');
+      description = trimMeta(article.keyTakeaways || article.summary || loc.seo.newsDesc, 158);
+      if (article.image) {
+        ogImage = article.image.startsWith('http') ? article.image : `${SITE_URL}${article.image}`;
       }
       jsonLd.push(
         buildBreadcrumb(lang, [
           { name: loc.header.nav.home, path: '' },
-          { name: loc.header.nav.news, path: '/news/industry' },
-          { name: headline, path: `/news/industry/${id}` },
+          { name: loc.header.nav.news, path: '/news' },
+          { name: sectorName, path: `/news/${article.sector}` },
+          { name: article.title, path: `/news/${article.sector}/${article.slug}` },
         ]),
         {
           '@context': 'https://schema.org',
-          '@type': 'NewsArticle',
-          headline,
-          description: summary,
+          '@type': 'TechArticle',
+          headline: article.title,
+          description: article.summary,
+          abstract: article.keyTakeaways,
           image: ogImage,
-          datePublished: baseArticle.date,
-          dateModified: baseArticle.date,
+          datePublished: article.date,
+          dateModified: article.updatedDate || article.date,
           inLanguage: lang,
-          author: { '@id': `${SITE_URL}/#organization` },
+          articleSection: sectorName,
+          keywords: (article.standards || []).join(', '),
+          author: { '@type': 'Organization', name: article.author, '@id': `${SITE_URL}/#organization` },
           publisher: { '@id': `${SITE_URL}/#organization` },
-          mainEntityOfPage: `${SITE_URL}/${lang}/news/industry/${id}`,
+          mainEntityOfPage: `${SITE_URL}/${lang}/news/${article.sector}/${article.slug}`,
         }
       );
+      if (article.faqs?.length) {
+        jsonLd.push({
+          '@context': 'https://schema.org',
+          '@type': 'FAQPage',
+          mainEntity: article.faqs.map((f) => ({
+            '@type': 'Question',
+            name: f.question,
+            acceptedAnswer: { '@type': 'Answer', text: f.answer },
+          })),
+        });
+      }
     } else {
       title = formatTitle(loc.newsPage.notFound, 'DEC');
     }
@@ -398,15 +481,6 @@ export function resolveSeo(pathname: string): ResolvedSeo {
       buildBreadcrumb(lang, [
         { name: loc.header.nav.home, path: '' },
         { name: loc.header.nav.gallery, path: '/gallery' },
-      ])
-    );
-  } else if (route === 'news/industry') {
-    title = trimMeta(loc.seo.newsTitle, 64);
-    description = trimMeta(loc.seo.newsDesc, 158);
-    jsonLd.push(
-      buildBreadcrumb(lang, [
-        { name: loc.header.nav.home, path: '' },
-        { name: loc.header.nav.news, path: '/news/industry' },
       ])
     );
   }

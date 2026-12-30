@@ -1,0 +1,51 @@
+[
+  {
+    "slug": "grid-forming-pcs-autonomous-dcs-power-plant-cybersecurity",
+    "sector": "env-automation",
+    "date": "2026-12-26",
+    "updatedDate": "2026-12-29",
+    "author": "Dongfang Automation (DEA) Control Systems Lab",
+    "readTime": "5 min read",
+    "image": "/images/dec/dec-hv-vfd.jpg",
+    "relatedProducts": ["power-plant-dcs-automation", "high-voltage-vfd", "industrial-cybersecurity", "scr-catalysts"],
+    "standards": ["IEC 62443", "IEC 61850", "IEC 60870-5-104", "IEEE 2800"],
+    "title": "Grid-Forming PCS, Autonomous Utility DCS & IEC 62443 OT Defense for High-Renewable Grids",
+    "summary": "How Dongfang Automation (DEA) and DEC Zhongneng stabilize weak transmission grids with virtual synchronous machine PCS, 1,000 MW autonomous DCS, and protocol-level industrial cybersecurity.",
+    "keyTakeaways": "DEA's grid-forming PCS provides synthetic inertia and black-start capability for weak grids exceeding 50% renewable penetration, while DEC's autonomous utility DCS and IEC 62443 OT firewalls protect 1,000 MW power stations against protocol-level cyber threats.",
+    "sections": [
+      {
+        "heading": "Why Weak Renewable Grids Require Grid-Forming PCS & High-Voltage SVGs",
+        "body": "As thermal synchronous generators retire, national transmission operators in Europe, Latin America, and Southeast Asia face declining short-circuit ratios (SCR) and voltage instability. Dongfang Automation (DEA) and Dongfang Hitachi combine grid-forming energy storage PCS (virtual synchronous machine control), 3 kV–10 kV high-voltage VFDs (>98% efficiency), and fast dynamic SVGs to deliver millisecond reactive voltage support and synthetic inertia."
+      },
+      {
+        "heading": "Zero-Trust IEC 62443 Cybersecurity for Power Plant DCS & SCADA",
+        "body": "Modern power plants face stringent NERC CIP and IEC 62443 cybersecurity mandates. DEC Zhongneng embeds hardware-enforced OT firewalls with deep packet inspection for IEC 61850, IEC 60870-5-104, DNP3, and Modbus directly into DEA's autonomous DCS and renewable SCADA architectures—ensuring deterministic real-time control with zero unauthorized lateral movement."
+      }
+    ],
+    "comparisonTable": {
+      "caption": "Grid Support & Control Comparison: Grid-Forming PCS vs Conventional Grid-Following",
+      "headers": ["Capability", "DEA Grid-Forming PCS + Autonomous DCS", "Conventional Grid-Following Inverter"],
+      "rows": [
+        ["Synthetic Inertia & Voltage Source Mode", "Built-in Virtual Synchronous Machine (VSM)", "Not Supported (Requires Strong Grid)"],
+        ["Minimum Grid Short-Circuit Ratio (SCR)", "Operates stably down to SCR < 1.2 & Islanded", "Unstable below SCR 2.0"],
+        ["Black-Start Capability", "Full Autonomous Island Black-Start", "None"],
+        ["OT Cybersecurity Compliance", "IEC 62443 Deep Protocol Inspection", "Basic IT Firewall Only"],
+        ["Flue-Gas De-NOx Compliance (Thermal)", ">90% SCR Catalyst Efficiency (<1% SO₂ conv.)", "N/A"]
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Can DEA's autonomous DCS retrofit existing third-party thermal or hydro power plants?",
+        "answer": "Yes. DEA provides phased online DCS/DEH migration packages compatible with existing field I/O and turbine instrumentation, cutting retrofit outage windows while eliminating legacy OEM vendor lock-in."
+      },
+      {
+        "question": "Which industrial grid protocols are inspected by DEC Zhongneng OT firewalls?",
+        "answer": "DEC's IEC 62443 cybersecurity appliances perform wire-speed deep packet inspection for IEC 61850, IEC 60870-5-104, DNP3, OPC UA, and Modbus TCP across substations and power stations."
+      },
+      {
+        "question": "Does DEC supply SCR De-NOx catalyst regeneration as well as new honeycomb/plate modules?",
+        "answer": "Yes. DEC Kaitairui supplies new ultra-low-emission honeycomb and plate SCR catalysts (>90% NOx removal) alongside full chemical regeneration and compliant recycling programs."
+      }
+    ]
+  }
+]

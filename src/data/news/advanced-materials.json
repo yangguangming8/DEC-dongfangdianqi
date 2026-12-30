@@ -1,0 +1,51 @@
+[
+  {
+    "slug": "dongshu-dnv-certification",
+    "sector": "advanced-materials",
+    "date": "2026-12-20",
+    "updatedDate": "2026-12-28",
+    "author": "Sichuan Dongshu New Materials R&D Center",
+    "readTime": "5 min read",
+    "image": "/images/dec/dec-dongshu-materials.jpg",
+    "relatedProducts": ["wind-blade-resins", "wind-pultrusion-nacelles", "anti-corrosion-coatings"],
+    "standards": ["DNV GL", "ISO 12944 C5-M / CX", "IEC 60085 Class H/C"],
+    "title": "DNV GL Certified Epoxy Infusion & Carbon Pultrusion Resins for 120 m+ Offshore Wind Blades",
+    "summary": "How Sichuan Dongshu New Materials (dsxcl.dongfang.com) solves ultra-long blade wet-out, carbon spar-cap fatigue, and 25-year offshore corrosion with DNV-certified composite resin systems.",
+    "keyTakeaways": "Sichuan Dongshu's DNV GL certified vacuum infusion epoxy resins feature ultra-low mixed viscosity (<260 mPa·s at 25°C) and >105°C Tg, enabling defect-free infusion of 120 m–150 m offshore wind blades while reducing mold cycle time by 12%–15%.",
+    "sections": [
+      {
+        "heading": "Solving Void-Free Infusion & Exotherm Control in 120 m–150 m Offshore Blades",
+        "body": "As offshore wind blades surpass 120 meters in length, root laminates exceed 100 mm in thickness. Standard epoxy systems suffer from excessive exotherm peaks or incomplete fiber wet-out. Sichuan Dongshu New Materials (a DEC subsidiary) engineered a low-viscosity, tuned-reactivity vacuum infusion resin paired with high-toughness structural bonding pastes, delivering rapid complete wet-out and superior interlaminar shear strength certified by DNV GL."
+      },
+      {
+        "heading": "Carbon-Fiber Pultrusion (DQ230E) & ISO 12944 C5-M / CX Marine Protection",
+        "body": "Beyond infusion resins, Dongshu's DQ230E/DF127/DF128 pultrusion epoxy and unsaturated polyester systems support high-speed manufacturing of ultra-stiff carbon-fiber spar caps and marine-grade nacelle housings. Together with Dongshu's 25-year ISO 12944 C5-M / CX anti-corrosion coatings and 70 MPa Type IV hydrogen tank winding resins, OEMs gain a single qualified chemical partner across clean energy hardware."
+      }
+    ],
+    "comparisonTable": {
+      "caption": "Material Performance: Dongshu DNV Infusion & Pultrusion Systems vs Standard Grade",
+      "headers": ["Property", "Dongshu Offshore Grade (DNV GL)", "Conventional Industrial Epoxy"],
+      "rows": [
+        ["Mixed Viscosity (25°C)", "200 – 260 mPa·s (Fast Wet-Out)", "320 – 450 mPa·s"],
+        ["Glass Transition Temp (Tg)", "> 105°C (High Thermal Margin)", "75°C – 85°C"],
+        ["Tensile Strength (Cured)", "> 75 MPa", "58 – 68 MPa"],
+        ["Blade Length Compatibility", "100 m – 150 m+ Offshore Blades", "Up to 80 m Onshore"],
+        ["Third-Party Qualification", "DNV GL Certified + ISO 9001", "Unverified / Local Only"]
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Can Sichuan Dongshu supply technical samples and DNV certificates for overseas blade factories?",
+        "answer": "Yes. Sichuan Dongshu New Materials exports DNV GL certified infusion resins, structural adhesives, and pultrusion systems globally and provides lab qualification samples, TDS/MSDS packages, and on-site process engineering support."
+      },
+      {
+        "question": "What insulation classes do Dongshu VPI resins cover for hydro and wind generators?",
+        "answer": "Dongshu manufactures solvent-free VPI epoxy and silicone-modified varnishes spanning Class F (155°C), Class H (180°C), and Class C (220°C+) proven inside DEC's 1,000 MW Baihetan hydro generators and 26 MW offshore wind PMGs."
+      },
+      {
+        "question": "Are Dongshu C5-M marine coatings compliant with European and international VOC limits?",
+        "answer": "Yes. Dongshu supplies low-VOC high-solids and waterborne C5-M / CX heavy-duty anti-corrosion coating systems meeting ISO 12944 durability requirements for offshore wind towers, bridges, and coastal power stations."
+      }
+    ]
+  }
+]
