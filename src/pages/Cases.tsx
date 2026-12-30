@@ -43,6 +43,10 @@ export default function Cases() {
         <img
           src="/images/dec/dec-clean-coal.jpg"
           alt={loc.casesPage.title}
+          width={1344}
+          height={756}
+          decoding="async"
+          fetchPriority="high"
           className="absolute inset-0 w-full h-full object-cover object-center"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-[#00204A]/52 via-[#00204A]/20 to-transparent rtl:bg-gradient-to-l" />
@@ -88,6 +92,10 @@ export default function Cases() {
                   <img
                     src={item.image}
                     alt={item.title}
+                    width={1344}
+                    height={756}
+                    loading="lazy"
+                    decoding="async"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                   />
                   <div className="absolute bottom-3 ltr:left-3 rtl:right-3 flex gap-2 flex-wrap">

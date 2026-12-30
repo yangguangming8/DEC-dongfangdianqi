@@ -29,6 +29,10 @@ export default function Gallery() {
         <img
           src="/images/dec/dec-gas-turbine.jpg"
           alt={loc.galleryPage.title}
+          width={1344}
+          height={756}
+          decoding="async"
+          fetchPriority="high"
           className="absolute inset-0 w-full h-full object-cover object-center"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-[#00204A]/52 via-[#00204A]/20 to-transparent rtl:bg-gradient-to-l" />
@@ -61,6 +65,10 @@ export default function Gallery() {
                   <img
                     src={item.image}
                     alt={item.title}
+                    width={1344}
+                    height={756}
+                    loading="lazy"
+                    decoding="async"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                   />
                   <div className="absolute inset-0 bg-[#002F6C]/35 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
@@ -102,6 +110,9 @@ export default function Gallery() {
             <img
               src={selectedImg.image}
               alt={selectedImg.title}
+              width={1344}
+              height={756}
+              decoding="async"
               className="w-full max-h-[70vh] object-cover"
             />
             <div className="p-6 border-t border-slate-200">

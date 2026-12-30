@@ -48,6 +48,10 @@ export default function IndustryNewsDetail() {
             <img
               src={article.image}
               alt={article.title}
+              width={1344}
+              height={756}
+              decoding="async"
+              fetchPriority="high"
               className="w-full h-72 sm:h-96 object-cover"
             />
           )}

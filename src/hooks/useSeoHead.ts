@@ -1,6 +1,7 @@
 import { useEffect } from 'react';
 import { useLocation, useParams } from 'react-router-dom';
-import { resolveSeo, OG_LOCALE, type ResolvedSeo } from '../seo';
+import { resolveSeo, OG_LOCALE, LANG_CODES, type ResolvedSeo } from '../seo';
+import { getDecLocale } from '../locales/dec';
 
 function syncHead(seo: ResolvedSeo) {
   if (typeof document === 'undefined') return;
@@ -27,16 +28,25 @@ function syncHead(seo: ResolvedSeo) {
   meta('keywords', seo.keywords);
   meta('robots', 'index, follow, max-image-preview:large, max-snippet:-1');
   meta('og:type', seo.ogType, true);
-  meta('og:site_name', 'China Dongfang Electric Corporation (DEC)', true);
+  meta('og:site_name', getDecLocale(seo.lang).companyName, true);
   meta('og:title', seo.title, true);
   meta('og:description', seo.description, true);
   meta('og:url', seo.canonical, true);
   meta('og:image', seo.ogImage, true);
+  meta('og:image:width', '1344', true);
+  meta('og:image:height', '756', true);
+  meta('og:image:alt', seo.title, true);
   meta('og:locale', OG_LOCALE[seo.lang] || 'en_US', true);
+  for (const altLang of LANG_CODES) {
+    if (altLang !== seo.lang) {
+      meta('og:locale:alternate', OG_LOCALE[altLang], true);
+    }
+  }
   meta('twitter:card', 'summary_large_image');
   meta('twitter:title', seo.title);
   meta('twitter:description', seo.description);
   meta('twitter:image', seo.ogImage);
+  meta('twitter:image:alt', seo.title);
 
   const canon = document.createElement('link');
   canon.rel = 'canonical';

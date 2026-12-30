@@ -60,6 +60,10 @@ export default function Contact() {
         <img
           src="/images/dec/dec-clean-coal.jpg"
           alt={loc.contactPage.title}
+          width={1344}
+          height={756}
+          decoding="async"
+          fetchPriority="high"
           className="absolute inset-0 w-full h-full object-cover object-center"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-[#00204A]/52 via-[#00204A]/20 to-transparent rtl:bg-gradient-to-l" />
@@ -300,6 +304,10 @@ export default function Contact() {
                   <img
                     src={BASE_IMAGES[idx] || IMG_HERO}
                     alt={base.title}
+                    width={1344}
+                    height={756}
+                    loading="lazy"
+                    decoding="async"
                     className="h-44 w-full object-cover"
                   />
                   <div className="p-5">

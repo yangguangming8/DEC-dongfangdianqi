@@ -108,6 +108,30 @@ async function startServer() {
 
   app.use(express.json());
 
+  // Security & SEO baseline HTTP headers
+  app.use((req, res, next) => {
+    res.setHeader('X-Content-Type-Options', 'nosniff');
+    res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
+    res.setHeader('X-Frame-Options', 'SAMEORIGIN');
+    next();
+  });
+
+  // Canonical URL normalization:
+  // 1) Root "/" -> 301 permanent redirect to "/en" (prevents duplicate root vs /en indexing)
+  // 2) Strip trailing slashes on non-root HTML routes -> 301 permanent redirect
+  app.use((req, res, next) => {
+    if (req.method !== 'GET' && req.method !== 'HEAD') return next();
+    if (req.path.startsWith('/api')) return next();
+    const qs = req.url.includes('?') ? req.url.slice(req.url.indexOf('?')) : '';
+    if (req.path === '/') {
+      return res.redirect(301, `/en${qs}`);
+    }
+    if (req.path.length > 1 && req.path.endsWith('/') && !req.path.includes('.')) {
+      return res.redirect(301, `${req.path.replace(/\/+$/, '')}${qs}`);
+    }
+    next();
+  });
+
   app.post("/api/quote", upload.single('attachment'), async (req, res) => {
     try {
       const { name, company, url, phone, email, message, productName } = req.body;
@@ -247,14 +271,21 @@ async function startServer() {
 
   // Inject managed <head> nodes (title/meta/og/canonical/hreflang) computed by
   // resolveSeo(). Runs whether SSR succeeds or fails — head is always correct.
-  function injectHead(tpl: string, seo: ReturnType<typeof resolveSeo>): string {
+  function injectHead(tpl: string, seo: ReturnType<typeof resolveSeo>, isNotFound = false): string {
     let out = tpl;
-    out = out.replace(/<html[^>]*>/, `<html lang="${seo.lang}"${seo.lang === 'ar' ? ' dir="rtl"' : ''}>`);
+    out = out.replace(/<html[^>]*>/, `<html lang="${seo.lang}"${seo.dir === 'rtl' ? ' dir="rtl"' : ''}>`);
     out = out.replace(
-      /<title>[\s\S]*?<\/title>|<meta name="description"[^>]*>|<meta name="keywords"[^>]*>|<link rel="canonical"[^>]*>|<meta property="og:(title|description|url)"[^>]*>|<link rel="alternate" hreflang="[^"]*"[^>]*>/g,
+      /<title>[\s\S]*?<\/title>|<meta name="(description|keywords|robots)"[^>]*>|<link rel="canonical"[^>]*>|<meta property="og:[^"]*"[^>]*>|<meta name="twitter:[^"]*"[^>]*>|<link rel="alternate" hreflang="[^"]*"[^>]*>|<script type="application\/ld\+json"[^>]*>[\s\S]*?<\/script>/g,
       ''
     );
-    out = out.replace('</head>', `    ${headBlock(seo)}\n  </head>`);
+    let block = headBlock(seo);
+    if (isNotFound) {
+      block = block.replace(
+        /<meta name="robots"[^>]*>/,
+        '<meta name="robots" content="noindex, nofollow" />'
+      );
+    }
+    out = out.replace('</head>', `    ${block}\n  </head>`);
     return out;
   }
 
@@ -323,7 +354,21 @@ async function startServer() {
         : path.join(distPath, 'index.html');
 
       if (fs.existsSync(staticHtmlFile)) {
+        res.set('Cache-Control', 'public, max-age=300, s-maxage=3600');
         return res.sendFile(staticHtmlFile);
+      }
+
+      // If no pre-rendered static page exists for this path, return true HTTP 404 (prevents Soft 404)
+      const isKnownRoute = /^\/(en|es|ru|ar|fr|pt|tr|vi|id|ur|de)(\/(about|products|cases|gallery|contact|news\/industry(\/[^/]+)?|product\/[^/]+))?$/.test(req.path);
+      if (!isKnownRoute) {
+        res.status(404).set('Cache-Control', 'no-cache');
+        const seo404 = resolveSeo('/en');
+        let out404 = injectHead(template, seo404, true);
+        out404 = out404.replace(
+          '<div id="root"></div>',
+          '<div id="root"><main style="font-family:sans-serif;max-width:640px;margin:100px auto;padding:24px;text-align:center"><h1 style="font-size:32px;color:#004EA2;margin-bottom:12px">404 — Page Not Found</h1><p style="color:#475569;margin-bottom:24px">The requested China Dongfang Electric Corporation (DEC) page could not be found.</p><a href="/en" style="display:inline-block;background:#004EA2;color:#fff;padding:12px 24px;text-decoration:none;font-weight:600">Return to DEC Global Portal</a></main></div>'
+        );
+        return res.send(out404);
       }
 
       // Dynamic SSR Fallback

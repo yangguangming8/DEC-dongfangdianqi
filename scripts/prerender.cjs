@@ -99,14 +99,21 @@ languages.forEach(lang => {
 
 console.log(`🚀 Starting SSG Prerendering for ${routes.length} DEC static routes...`);
 
-function injectHead(tpl, seo) {
+function injectHead(tpl, seo, isRootFallback = false) {
   let out = tpl;
-  out = out.replace(/<html[^>]*>/, `<html lang="${seo.lang}"${(seo.lang === 'ar' || seo.lang === 'ur') ? ' dir="rtl"' : ''}>`);
+  out = out.replace(/<html[^>]*>/, `<html lang="${seo.lang}"${seo.dir === 'rtl' ? ' dir="rtl"' : ''}>`);
   out = out.replace(
-    /<title>[\s\S]*?<\/title>|<meta name="description"[^>]*>|<meta name="keywords"[^>]*>|<link rel="canonical"[^>]*>|<meta property="og:(title|description|url)"[^>]*>|<link rel="alternate" hreflang="[^"]*"[^>]*>/g,
+    /<title>[\s\S]*?<\/title>|<meta name="(description|keywords|robots)"[^>]*>|<link rel="canonical"[^>]*>|<meta property="og:[^"]*"[^>]*>|<meta name="twitter:[^"]*"[^>]*>|<link rel="alternate" hreflang="[^"]*"[^>]*>|<script type="application\/ld\+json"[^>]*>[\s\S]*?<\/script>/g,
     ''
   );
-  out = out.replace('</head>', `    ${headBlock(seo)}\n  </head>`);
+  let block = headBlock(seo);
+  if (isRootFallback) {
+    block = block.replace(
+      /<meta name="robots"[^>]*>/,
+      '<meta name="robots" content="noindex, follow" />'
+    );
+  }
+  out = out.replace('</head>', `    ${block}\n  </head>`);
   return out;
 }
 
@@ -114,14 +121,15 @@ let generatedCount = 0;
 
 routes.forEach(routeUrl => {
   try {
-    const seo = resolveSeo(routeUrl);
-    const { html } = render(routeUrl);
+    const isRoot = routeUrl === '/';
+    const seo = resolveSeo(isRoot ? '/en' : routeUrl);
+    const { html } = render(isRoot ? '/en' : routeUrl);
     
-    let fullHtml = injectHead(template, seo);
+    let fullHtml = injectHead(template, seo, isRoot);
     fullHtml = fullHtml.replace('<div id="root"></div>', `<div id="root">${html}</div>`);
 
     let targetFilePath;
-    if (routeUrl === '/') {
+    if (isRoot) {
       targetFilePath = templatePath;
     } else {
       const relPath = routeUrl.startsWith('/') ? routeUrl.slice(1) : routeUrl;
@@ -139,16 +147,18 @@ routes.forEach(routeUrl => {
 
 console.log(`🎉 SSG Prerendering COMPLETE! Successfully generated ${generatedCount} static DEC HTML pages with full <body> content!`);
 
-// Generate fresh sitemap.xml for dongfang.com
+// Generate international multilingual sitemap.xml with xhtml:link hreflang annotations
 const today = new Date().toISOString().slice(0, 10);
-let sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n`;
+const canonicalRoutes = routes.filter(r => r !== '/');
+let sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n        xmlns:xhtml="http://www.w3.org/1999/xhtml">\n`;
 
-routes.forEach(routeUrl => {
-  const fullUrl = `https://dongfang.com${routeUrl === '/' ? '' : routeUrl}`;
+canonicalRoutes.forEach(routeUrl => {
+  const fullUrl = `https://dongfang.com${routeUrl}`;
+  const suffix = routeUrl.replace(/^\/[a-z]{2}/, '');
   let priority = '0.8';
   let changefreq = 'weekly';
   
-  if (routeUrl === '/' || languages.map(l => `/${l}`).includes(routeUrl)) {
+  if (languages.map(l => `/${l}`).includes(routeUrl)) {
     priority = '1.0';
     changefreq = 'daily';
   } else if (routeUrl.includes('/product/')) {
@@ -159,7 +169,12 @@ routes.forEach(routeUrl => {
     changefreq = 'monthly';
   }
 
-  sitemapXml += `  <url>\n    <loc>${fullUrl}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>${changefreq}</changefreq>\n    <priority>${priority}</priority>\n  </url>\n`;
+  sitemapXml += `  <url>\n    <loc>${fullUrl}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>${changefreq}</changefreq>\n    <priority>${priority}</priority>\n`;
+  languages.forEach(altLang => {
+    sitemapXml += `    <xhtml:link rel="alternate" hreflang="${altLang}" href="https://dongfang.com/${altLang}${suffix}" />\n`;
+  });
+  sitemapXml += `    <xhtml:link rel="alternate" hreflang="x-default" href="https://dongfang.com/en${suffix}" />\n`;
+  sitemapXml += `  </url>\n`;
 });
 
 sitemapXml += `</urlset>\n`;
@@ -169,4 +184,4 @@ const distSitemapPath = path.join(distDir, 'sitemap.xml');
 
 fs.writeFileSync(publicSitemapPath, sitemapXml, 'utf8');
 fs.writeFileSync(distSitemapPath, sitemapXml, 'utf8');
-console.log(`🗺️ sitemap.xml generated with ${routes.length} URLs for https://dongfang.com`);
+console.log(`🗺️ Multilingual hreflang sitemap.xml generated with ${canonicalRoutes.length} canonical URLs for https://dongfang.com`);

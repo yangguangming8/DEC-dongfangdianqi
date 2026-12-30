@@ -26,6 +26,10 @@ export default function IndustryNews() {
         <img
           src="/images/dec/dec-hero-official-wind.jpg"
           alt={loc.newsPage.title}
+          width={1920}
+          height={1080}
+          decoding="async"
+          fetchPriority="high"
           className="absolute inset-0 w-full h-full object-cover object-center"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-[#00204A]/52 via-[#00204A]/20 to-transparent rtl:bg-gradient-to-l" />
@@ -56,7 +60,10 @@ export default function IndustryNews() {
                 <img
                   src={news.image}
                   alt={news.title}
+                  width={1344}
+                  height={756}
                   loading="lazy"
+                  decoding="async"
                   className="w-full h-56 md:h-full object-cover group-hover:scale-105 transition-transform duration-700"
                 />
               </div>

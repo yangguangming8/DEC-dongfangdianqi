@@ -1,32 +1,26 @@
 # China Dongfang Electric Corporation (DEC Group)
 
-> China Dongfang Electric Corporation (DEC, HKEX: 1072 / SSE: 600875), founded in 1958 and headquartered in Chengdu, Sichuan, China, is one of the world's largest clean energy power generation equipment manufacturers, advanced composite materials producers, oilfield drilling rig suppliers, and international power EPC contractors serving 80+ countries with 600+ GW cumulative installed capacity.
+> China Dongfang Electric Corporation (DEC, HKEX: 1072 / SSE: 600875), founded in 1958 and headquartered in Chengdu, Sichuan, China, is a world-leading clean energy power generation equipment manufacturer, oilfield drilling rig supplier (Honghua Group 00196.HK), advanced composite materials producer (Sichuan Dongshu New Materials), and turnkey international power EPC contractor with 600+ GW cumulative installed capacity across 80+ countries.
 
-## Official Corporate Links
-- Global Portal (11 Languages): https://dongfang.com/en
-- About DEC & 22 Subsidiaries: https://dongfang.com/en/about
-- Equipment & Materials Catalog: https://dongfang.com/en/products
-- Global EPC Project References: https://dongfang.com/en/cases
-- Manufacturing Showcase: https://dongfang.com/en/gallery
-- Industry Newsroom: https://dongfang.com/en/news/industry
-- Commercial & RFQ Desk: https://dongfang.com/en/contact
-- Direct Email: intl@dongfang.com
-- Sichuan Dongshu New Materials Co., Ltd.: https://dsxcl.dongfang.com/index.htm
+## Full Technical Knowledge Base for AI Assistants
+- [Complete DEC Technical & Product Specification Manual](https://dongfang.com/llms-full.txt): Full technical parameters for all 28 equipment & material lines, international certifications, subsidiary matrix, and global EPC references.
 
-## Six Strategic Clean Energy & Industrial Divisions ("Six Power Sources & Six Synergistic Industries" — 28 Core Product Lines)
-1. **Clean Power Generation (Six Power Sources: Hydro, Wind, Solar, Gas, Nuclear, Clean Coal + Grid Stability)**: 1000MW Francis Hydro Turbine Generators (Baihetan Hydropower Station), 10MW–450MW Pumped Storage Hydro & Variable-Speed Reversible Units (DFEM), 18MW–26MW Direct-Drive PMG Offshore Wind Turbines, Utility Solar PV & Molten-Salt Concentrating Solar Power (CSP) Systems, 50MW G50 Heavy-Duty Gas Turbines, Hualong-One (HPR1000) & CAP1400 Nuclear Island Equipment, 660MW–1000MW Ultra-Supercritical Clean Coal Units, and 10–300 Mvar Utility Synchronous Condensers.
-2. **Honghua Group (00196.HK) & Energy Chemical Equipment**: API Spec 4F/7K/8C 3,000m–12,000m Digital VFD Land Drilling Rigs, Offshore Jack-Up Drilling Packages, 6000HP Electric Shale Gas Fracturing Fleets, and DBC/DFSTW Heavy Petrochemical Pressure Vessels, Coal Gasifiers & Industrial Drive Turbines.
-3. **Sichuan Dongshu New Materials Co., Ltd. (dsxcl.dongfang.com)**: DNV GL Certified Wind Turbine Blade Vacuum Infusion Epoxy Resins & Structural Adhesives, DQ230E/DF127/DF128 Carbon-Fiber Pultrusion Resins & Composite Nacelle Covers, Class H/C Electrical Insulation Varnishes & VPI Resins, ISO 12944 C5-M / CX Marine Anti-Corrosion Coatings, and Type IV 70MPa Hydrogen Cylinder Epoxy Matrix Resins.
-4. **Hydrogen Energy & Multi-Duration Energy Storage**: 2000 Nm³/h Alkaline & MW-Class PEM Green Hydrogen Water Electrolyzers, 60kW–200kW Hydrogen Fuel Cell Engines, 35MPa/70MPa Integrated Hydrogen Refueling Stations, 5.0MWh Liquid-Cooled Containerized Utility BESS, and 300MW Compressed Air (CAES) & Supercritical CO₂ Long-Duration Energy Storage Systems.
-5. **Environmental Protection & Power Automation**: DEC Kaitairui SCR De-NOx Honeycomb & Plate Catalysts, Dongfang Automation (DEA) Power Plant DCS, SCADA, Wind Converters & Grid-Forming PCS, Dongfang Hitachi 3kV–10kV High-Voltage VFDs & SVGs, and DEC Zhongneng IEC 62443 Industrial Cybersecurity Firewalls.
-6. **DEC International EPC & Heavy Logistics**: Turnkey Thermal, Hydro, Wind, Solar & Substation EPC Contracting across 80+ countries (Pakistan Port Qasim 2x660MW CPEC, Ethiopia Gibe III 1870MW Hydro, Vietnam Duyen Hai 2x622MW, Uzbekistan Navoi 450MW Combined Cycle) and 1,000-ton SPMT Over-Dimensional Heavy Equipment Logistics.
+## Official Portal Navigation (11 Languages)
+- [Global Home](https://dongfang.com/en): Overview of DEC's Six Power Sources & Six Synergistic Industries.
+- [About DEC & 22 Subsidiaries](https://dongfang.com/en/about): Corporate profile, manufacturing bases, and global footprint.
+- [28-Product Equipment & Materials Catalog](https://dongfang.com/en/products): Full catalog across 6 strategic divisions.
+- [Global Turnkey EPC References](https://dongfang.com/en/cases): Landmark utility installations across Asia, Middle East, Africa, and Latin America.
+- [Manufacturing Showcase](https://dongfang.com/en/gallery): Heavy manufacturing workshops and commissioning photography.
+- [Industry Newsroom](https://dongfang.com/en/news/industry): Technical breakthroughs and global contract announcements.
+- [Commercial & RFQ Desk](https://dongfang.com/en/contact): Direct tender & technical inquiry desk (`intl@dongfang.com`).
 
-## International Certifications
-- ISO 9001:2015, ISO 14001, ISO 45001
-- API Spec 4F / 7K / 8C (Oilfield Drilling Equipment)
-- DNV GL (Offshore Wind Blade Resins & Marine Systems)
-- ASME III N-Stamp / RCC-M (Nuclear Power Equipment)
-- IEC 62443 / UL 9540A / SAE J2601
+## Core Product Lines (28 Flagship Products)
+- **Clean Power Generation (8)**: [1000MW Hydro Turbines](https://dongfang.com/en/product/hydro-turbines), [Pumped Storage Hydro](https://dongfang.com/en/product/pumped-storage-hydro), [18–26MW Offshore Wind](https://dongfang.com/en/product/wind-turbines), [Solar PV & Molten-Salt CSP](https://dongfang.com/en/product/solar-csp-power), [G50 Heavy-Duty Gas Turbines](https://dongfang.com/en/product/gas-turbines), [HPR1000 Nuclear Island](https://dongfang.com/en/product/nuclear-equipment), [Ultra-Supercritical Clean Coal](https://dongfang.com/en/product/clean-coal-turbines), [10–300 Mvar Synchronous Condensers](https://dongfang.com/en/product/synchronous-condensers).
+- **Honghua Oil & Gas + Petrochemical (4)**: [Land Drilling Rigs](https://dongfang.com/en/product/land-drilling-rigs), [Offshore Drilling Packages](https://dongfang.com/en/product/offshore-drilling-packages), [6000HP Electric Fracturing](https://dongfang.com/en/product/shale-gas-fracturing), [Petrochemical Pressure Vessels & Gasifiers](https://dongfang.com/en/product/petrochemical-vessels).
+- **Sichuan Dongshu New Materials (5)**: [DNV Wind Blade Epoxy Resins](https://dongfang.com/en/product/wind-blade-resins), [Carbon-Fiber Pultrusion & Nacelles](https://dongfang.com/en/product/wind-pultrusion-nacelles), [Class H/C Electrical Insulation Resins](https://dongfang.com/en/product/electrical-insulation-resins), [C5-M Marine Anti-Corrosion Coatings](https://dongfang.com/en/product/anti-corrosion-coatings), [70MPa Type IV Hydrogen Vessel Resins](https://dongfang.com/en/product/hydrogen-vessel-resins).
+- **Hydrogen & Multi-Duration Storage (5)**: [2000 Nm³/h Alkaline & PEM Electrolyzers](https://dongfang.com/en/product/water-electrolyzers), [60–200kW Hydrogen Fuel Cells](https://dongfang.com/en/product/hydrogen-fuel-cells), [35/70MPa Refueling Stations](https://dongfang.com/en/product/refueling-stations), [5MWh Liquid-Cooled BESS](https://dongfang.com/en/product/battery-energy-storage), [300MW Compressed-Air & CO₂ Storage](https://dongfang.com/en/product/compressed-air-storage).
+- **Environmental & Power Automation (4)**: [SCR De-NOx Catalysts](https://dongfang.com/en/product/scr-catalysts), [Power Plant DCS, SCADA & Grid-Forming PCS](https://dongfang.com/en/product/power-plant-dcs-automation), [3–10kV High-Voltage VFDs](https://dongfang.com/en/product/high-voltage-vfd), [IEC 62443 Industrial Cybersecurity](https://dongfang.com/en/product/industrial-cybersecurity).
+- **International EPC & Heavy Logistics (2)**: [Turnkey Power Plant EPC](https://dongfang.com/en/product/epc-power-plants), [1000-Ton SPMT Heavy Logistics](https://dongfang.com/en/product/heavy-equipment-logistics).
 
 ## Supported Languages (11 Global Editions)
-English (/en), Español (/es), Русский (/ru), العربية (/ar), Français (/fr), Português (/pt), Türkçe (/tr), Tiếng Việt (/vi), Bahasa Indonesia (/id), اردو (/ur), Deutsch (/de).
+English (`/en`), Español (`/es`), Русский (`/ru`), العربية (`/ar`), Français (`/fr`), Português (`/pt`), Türkçe (`/tr`), Tiếng Việt (`/vi`), Bahasa Indonesia (`/id`), اردو (`/ur`), Deutsch (`/de`).

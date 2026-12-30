@@ -152,6 +152,10 @@ export default function ProductDetail() {
               <img
                 src={currentMedia.src}
                 alt={title}
+                width={1344}
+                height={756}
+                decoding="async"
+                fetchPriority="high"
                 className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500"
               />
               <div className="absolute bottom-3 ltr:right-3 rtl:left-3 bg-[#071426]/85 text-white px-3 py-1.5 text-xs font-medium inline-flex items-center gap-1.5">
@@ -198,7 +202,7 @@ export default function ProductDetail() {
                         : 'border-slate-200 opacity-70 hover:opacity-100'
                     }`}
                   >
-                    <img src={m.src} alt={title} className="w-full h-full object-cover" />
+                    <img src={m.src} alt={title} width={220} height={140} loading="lazy" decoding="async" className="w-full h-full object-cover" />
                   </button>
                 ))}
               </div>
@@ -399,7 +403,10 @@ export default function ProductDetail() {
                   <img
                     src={rp.img}
                     alt={rp.name}
+                    width={1344}
+                    height={756}
                     loading="lazy"
+                    decoding="async"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />
                 </div>
@@ -434,6 +441,9 @@ export default function ProductDetail() {
           <img
             src={currentMedia.src}
             alt={title}
+            width={1344}
+            height={756}
+            decoding="async"
             className="max-w-[92vw] max-h-[85vh] object-contain"
             onClick={(e) => e.stopPropagation()}
           />

@@ -135,7 +135,10 @@ export default function Home() {
                   <img
                     src={PILLAR_IMAGES[idx] || IMG_HERO}
                     alt={pillar.title}
+                    width={1344}
+                    height={756}
                     loading="lazy"
+                    decoding="async"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                   />
                   <span className="absolute top-3 ltr:left-3 rtl:right-3 bg-[#002F6C]/90 text-white font-mono text-[11px] px-2.5 py-1 tracking-wider">
@@ -230,7 +233,10 @@ export default function Home() {
                     <img
                       src={itemImg}
                       alt={pData.name}
+                      width={1344}
+                      height={756}
                       loading="lazy"
+                      decoding="async"
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                     />
                     <span className="absolute bottom-3 ltr:left-3 rtl:right-3 bg-white/95 text-[#071426] text-[10px] font-mono font-semibold px-2.5 py-1 uppercase tracking-wider shadow-sm max-w-[90%] truncate">

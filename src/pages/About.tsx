@@ -18,6 +18,10 @@ export default function About() {
         <img
           src="/images/dec/dec-hero-official-wind.jpg"
           alt={loc.companyName}
+          width={1920}
+          height={1080}
+          decoding="async"
+          fetchPriority="high"
           className="absolute inset-0 w-full h-full object-cover object-center"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-[#00204A]/52 via-[#00204A]/20 to-transparent rtl:bg-gradient-to-l" />
@@ -74,7 +78,10 @@ export default function About() {
                   <img
                     src={STRENGTH_IMAGES[idx] || IMG_HYDRO}
                     alt={s.title}
+                    width={1344}
+                    height={756}
                     loading="lazy"
+                    decoding="async"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                   />
                   <span className="absolute bottom-3 ltr:left-3 rtl:right-3 bg-white/95 text-[#004EA2] font-mono text-[10px] font-semibold px-2.5 py-1 uppercase tracking-wider shadow-sm">
