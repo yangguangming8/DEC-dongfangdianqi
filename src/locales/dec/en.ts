@@ -55,11 +55,11 @@ export const decEn: DecLocale = {
       'Welcome to China Dongfang Electric Corporation (DEC) Technical Desk. How can our engineers assist you with clean energy turbines, Honghua oil rigs, Dongshu composite materials, or global power EPC tenders?',
     placeholder: 'Ask about turbines, rigs, resins, or EPC...',
     fallbackReply:
-      'Thank you for your inquiry. Please contact intl@dongfang.com for direct engineering support.',
+      'Thank you for your inquiry. Please contact info@dec-electric.com for direct engineering support.',
     leadCaptured:
       'Thank you — our DEC international commercial desk has received your contact details and will respond promptly.',
     busyError:
-      'Our live desk is currently busy. Please email intl@dongfang.com or submit an RFQ via the Contact page.',
+      'Our live desk is currently busy. Please email info@dec-electric.com or submit an RFQ via the Contact page.',
   },
   categories: {
     'clean-energy': 'Clean & High-Efficiency Energy Equipment',
@@ -265,7 +265,7 @@ export const decEn: DecLocale = {
       },
       {
         q: 'How can we request technical datasheets or a commercial tender quotation?',
-        a: 'Click "Request Commercial Quote" on this page, submit an inquiry on our Contact page, or email intl@dongfang.com directly with your project specifications.',
+        a: 'Click "Request Commercial Quote" on this page, submit an inquiry on our Contact page, or email info@dec-electric.com directly with your project specifications.',
       },
     ],
     relatedTitle: 'Related DEC Equipment & Materials',
@@ -530,7 +530,7 @@ export const decEn: DecLocale = {
         'Please share required capacity (MW), equipment scope, target delivery schedule, or material specification standards (DNV / API / IEC)...',
       submit: 'Submit Technical Commercial Inquiry',
       submitting: 'Submitting Inquiry...',
-      error: 'Failed to send your inquiry. Please try again or email intl@dongfang.com directly.',
+      error: 'Failed to send your inquiry. Please try again or email info@dec-electric.com directly.',
       confidentialNote:
         'All commercial inquiries are handled confidentially by China Dongfang Electric Corporation International Business Division.',
     },
@@ -554,7 +554,7 @@ export const decEn: DecLocale = {
     message: 'Project Details & Specifications *',
     submit: 'Submit Quote Request',
     submitting: 'Sending...',
-    error: 'Failed to send request. Please try again or email intl@dongfang.com.',
+    error: 'Failed to send request. Please try again or email info@dec-electric.com.',
   },
   seo: {
     homeTitle: 'China Dongfang Electric Corporation (DEC) | Global Clean Energy & Heavy Equipment',
@@ -574,7 +574,7 @@ export const decEn: DecLocale = {
       'High-resolution industrial photography of DEC 1000MW hydro runners, 18MW offshore wind turbines, G50 gas turbines, Honghua drilling rigs, and Sichuan Dongshu composite resin production lines.',
     contactTitle: 'Contact Global Sales & EPC Engineering Desk | DEC',
     contactDesc:
-      'Request technical datasheets, commercial quotations, Dongshu material samples, or turnkey power EPC proposals directly from China Dongfang Electric Corporation (intl@dongfang.com).',
+      'Request technical datasheets, commercial quotations, Dongshu material samples, or turnkey power EPC proposals directly from China Dongfang Electric Corporation (info@dec-electric.com).',
     newsTitle: 'Clean Energy & Heavy Industry Newsroom | DEC',
     newsDesc:
       'Official updates from China Dongfang Electric Corporation covering 1000MW hydro commissions, offshore wind rollouts, Honghua international rig contracts, and Dongshu DNV certifications.',

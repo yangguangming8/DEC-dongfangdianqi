@@ -55,11 +55,11 @@ export const decDe: DecLocale = {
       'Willkommen beim Technik-Desk der China Dongfang Electric Corporation (DEC). Wie können unsere Ingenieure Sie bei Turbinen für saubere Energie, Honghua-Bohranlagen, Dongshu-Verbundwerkstoffen oder internationalen Kraftwerks-EPC-Ausschreibungen unterstützen?',
     placeholder: 'Fragen zu Turbinen, Bohranlagen, Harzen oder EPC...',
     fallbackReply:
-      'Vielen Dank für Ihre Anfrage. Bitte wenden Sie sich für direkten technischen Support an intl@dongfang.com.',
+      'Vielen Dank für Ihre Anfrage. Bitte wenden Sie sich für direkten technischen Support an info@dec-electric.com.',
     leadCaptured:
       'Vielen Dank — unser internationales Vertriebsbüro von DEC hat Ihre Kontaktdaten erhalten und meldet sich zeitnah bei Ihnen.',
     busyError:
-      'Unser Live-Desk ist derzeit ausgelastet. Bitte senden Sie eine E-Mail an intl@dongfang.com oder nutzen Sie das Anfrageformular auf der Kontaktseite.',
+      'Unser Live-Desk ist derzeit ausgelastet. Bitte senden Sie eine E-Mail an info@dec-electric.com oder nutzen Sie das Anfrageformular auf der Kontaktseite.',
   },
   categories: {
     'clean-energy': 'Anlagen für Saubere & Hocheffiziente Energieerzeugung',
@@ -265,7 +265,7 @@ export const decDe: DecLocale = {
       },
       {
         q: 'Wie können wir technische Datenblätter oder ein Ausschreibungsangebot anfordern?',
-        a: 'Klicken Sie auf dieser Seite auf „Kommerzielles Angebot anfordern“, senden Sie eine Anfrage über unsere Kontaktseite oder schreiben Sie mit Ihren Projektspezifikationen direkt an intl@dongfang.com.',
+        a: 'Klicken Sie auf dieser Seite auf „Kommerzielles Angebot anfordern“, senden Sie eine Anfrage über unsere Kontaktseite oder schreiben Sie mit Ihren Projektspezifikationen direkt an info@dec-electric.com.',
       },
     ],
     relatedTitle: 'Verwandte DEC-Anlagen & Werkstoffe',
@@ -530,7 +530,7 @@ export const decDe: DecLocale = {
         'Bitte teilen Sie uns die gewünschte Leistung (MW), den Anlagenumfang, den Zieltermin oder maßgebliche Normen (DNV / API / IEC) mit...',
       submit: 'Technische & Kommerzielle Anfrage absenden',
       submitting: 'Anfrage wird übermittelt...',
-      error: 'Ihre Anfrage konnte nicht gesendet werden. Bitte versuchen Sie es erneut oder schreiben Sie direkt an intl@dongfang.com.',
+      error: 'Ihre Anfrage konnte nicht gesendet werden. Bitte versuchen Sie es erneut oder schreiben Sie direkt an info@dec-electric.com.',
       confidentialNote:
         'Alle kommerziellen Anfragen werden von der International Business Division der China Dongfang Electric Corporation streng vertraulich behandelt.',
     },
@@ -554,7 +554,7 @@ export const decDe: DecLocale = {
     message: 'Projektdetails & Spezifikationen *',
     submit: 'Angebotsanfrage senden',
     submitting: 'Wird gesendet...',
-    error: 'Versand fehlgeschlagen. Bitte versuchen Sie es erneut oder schreiben Sie an intl@dongfang.com.',
+    error: 'Versand fehlgeschlagen. Bitte versuchen Sie es erneut oder schreiben Sie an info@dec-electric.com.',
   },
   seo: {
     homeTitle: 'China Dongfang Electric Corporation (DEC) | Globale Saubere Energie & Schweranlagen',
@@ -574,7 +574,7 @@ export const decDe: DecLocale = {
       'Hochauflösende Industriefotografie von DEC 1.000-MW-Wasserkraftlaufrädern, 18-MW-Offshore-Windturbinen, G50-Gasturbinen, Honghua-Bohranlagen und Verbundharz-Produktionslinien von Sichuan Dongshu.',
     contactTitle: 'Kontakt zum Globalen Vertriebs- & EPC-Engineering-Desk | DEC',
     contactDesc:
-      'Fordern Sie technische Datenblätter, kommerzielle Angebote, Dongshu-Werkstoffmuster oder schlüsselfertige Kraftwerks-EPC-Angebote direkt bei China Dongfang Electric Corporation an (intl@dongfang.com).',
+      'Fordern Sie technische Datenblätter, kommerzielle Angebote, Dongshu-Werkstoffmuster oder schlüsselfertige Kraftwerks-EPC-Angebote direkt bei China Dongfang Electric Corporation an (info@dec-electric.com).',
     newsTitle: 'Newsroom für Saubere Energie & Schwerindustrie | DEC',
     newsDesc:
       'Offizielle Meldungen der China Dongfang Electric Corporation zu 1.000-MW-Wasserkraft-Inbetriebnahmen, Offshore-Wind-Innovationen, internationalen Honghua-Bohranlagenverträgen und Dongshu-DNV-Zertifizierungen.',

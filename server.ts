@@ -72,7 +72,7 @@ async function startServer() {
         }
       });
       const transporter = nodemailer.createTransport({ SES: { sesClient, SendEmailCommand: aws.SendEmailCommand } });
-      const senderEmail = process.env.AWS_SES_SENDER || "sales@dongfang.com";
+      const senderEmail = process.env.AWS_SES_SENDER || "info@dec-electric.com";
 
       await transporter.sendMail({
         from: senderEmail,
@@ -169,7 +169,7 @@ async function startServer() {
         SES: { sesClient, SendEmailCommand: aws.SendEmailCommand }
       });
 
-      const senderEmail = process.env.AWS_SES_SENDER || "intl@dongfang.com";
+      const senderEmail = process.env.AWS_SES_SENDER || "info@dec-electric.com";
 
       const attachments = file ? [{
         filename: file.originalname,

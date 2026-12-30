@@ -117,11 +117,11 @@ export default function Contact() {
                       {loc.contactPage.emailLabel}
                     </h3>
                     <a
-                      href="mailto:intl@dongfang.com"
+                      href="mailto:info@dec-electric.com"
                       className="text-sm text-[#004EA2] hover:text-[#003D82] font-semibold"
                       dir="ltr"
                     >
-                      intl@dongfang.com
+                      info@dec-electric.com
                     </a>
                   </div>
                 </div>

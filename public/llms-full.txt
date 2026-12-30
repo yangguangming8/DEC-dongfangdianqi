@@ -1,9 +1,9 @@
 # China Dongfang Electric Corporation (DEC Group) — Full Technical & Commercial Knowledge Manual
 
-> Canonical Source: https://dongfang.com/en
+> Canonical Source: https://dec-electric.com/en
 > Stock Listings: HKEX: 1072 | SSE: 600875 | Subsidiary Honghua Group: HKEX: 00196
 > Headquarters: No. 18 Xixin Road, High-Tech West Zone, Chengdu, Sichuan 611731, P.R. China
-> International Commercial & Tender Desk: intl@dongfang.com
+> International Commercial & Tender Desk: info@dec-electric.com
 
 ---
 
@@ -27,71 +27,71 @@
 ## 2. Complete 28-Product Technical Catalog
 
 ### Division 1: Clean & High-Efficiency Power Generation (8 Products)
-1. **1000MW Francis Hydro Turbine Generators** (`https://dongfang.com/en/product/hydro-turbines`)
+1. **1000MW Francis Hydro Turbine Generators** (`https://dec-electric.com/en/product/hydro-turbines`)
    - Unit Rating: Up to 1,000 MW (Baihetan world record); Efficiency: >96.7%; Runner Diameter: >8.8 m.
-2. **Pumped Storage Hydro & Variable-Speed Reversible Units** (`https://dongfang.com/en/product/pumped-storage-hydro`)
+2. **Pumped Storage Hydro & Variable-Speed Reversible Units** (`https://dec-electric.com/en/product/pumped-storage-hydro`)
    - Capacity Range: 10 MW – 450 MW; Max Water Head: up to 750 m; Mode Switch: <90s rapid grid frequency regulation.
-3. **18MW–26MW Direct-Drive PMG Offshore Wind Turbines** (`https://dongfang.com/en/product/wind-turbines`)
+3. **18MW–26MW Direct-Drive PMG Offshore Wind Turbines** (`https://dec-electric.com/en/product/wind-turbines`)
    - Rated Power: 18 MW – 26 MW; Rotor Diameter: 260 m – 310 m; Typhoon Class: IEC Class S (anti-typhoon up to 77 m/s).
-4. **Utility Solar PV & Molten-Salt Concentrating Solar Power (CSP)** (`https://dongfang.com/en/product/solar-csp-power`)
+4. **Utility Solar PV & Molten-Salt Concentrating Solar Power (CSP)** (`https://dec-electric.com/en/product/solar-csp-power`)
    - CSP Thermal Storage: 8–15 hours continuous dispatchable solar generation; Tower Capacity: 50 MW – 100 MW; Floating PV & desert utility arrays.
-5. **G50 (50MW) Heavy-Duty Gas Turbines** (`https://dongfang.com/en/product/gas-turbines`)
+5. **G50 (50MW) Heavy-Duty Gas Turbines** (`https://dec-electric.com/en/product/gas-turbines`)
    - Simple Cycle Output: 50 MW; Combined Cycle Efficiency: >57%; Fuel Flexibility: Natural gas & hydrogen-blended fuels.
-6. **Gen-III Nuclear Island & Conventional Island Equipment** (`https://dongfang.com/en/product/nuclear-equipment`)
+6. **Gen-III Nuclear Island & Conventional Island Equipment** (`https://dec-electric.com/en/product/nuclear-equipment`)
    - Reactor Types: Hualong-One (HPR1000), CAP1400, EPR; Design Life: 60 years; Certifications: ASME III N-Stamp, RCC-M.
-7. **660MW–1000MW Ultra-Supercritical Clean Coal Units** (`https://dongfang.com/en/product/clean-coal-turbines`)
+7. **660MW–1000MW Ultra-Supercritical Clean Coal Units** (`https://dec-electric.com/en/product/clean-coal-turbines`)
    - Steam Parameters: 600°C–620°C / 31 MPa; Coal Consumption: <265 g/kWh; Ultra-low NOx/SO₂/dust emissions.
-8. **10–300 Mvar Utility Synchronous Condensers** (`https://dongfang.com/en/product/synchronous-condensers`)
+8. **10–300 Mvar Utility Synchronous Condensers** (`https://dec-electric.com/en/product/synchronous-condensers`)
    - Reactive Power: 10 – 300 Mvar; Overload Capacity: 2.5× short-time reactive support for UHVDC & high-renewable grids.
 
 ### Division 2: Honghua Group (00196.HK) & Energy Chemical Equipment (4 Products)
-9. **3,000m–12,000m Digital VFD Land Drilling Rigs** (`https://dongfang.com/en/product/land-drilling-rigs`)
+9. **3,000m–12,000m Digital VFD Land Drilling Rigs** (`https://dec-electric.com/en/product/land-drilling-rigs`)
    - Drilling Depth: 3,000 m – 12,000 m; Certifications: API Spec 4F / 7K / 8C; Desert fast-moving & Arctic (-45°C) packages.
-10. **Offshore Jack-Up & Semi-Submersible Drilling Packages** (`https://dongfang.com/en/product/offshore-drilling-packages`)
+10. **Offshore Jack-Up & Semi-Submersible Drilling Packages** (`https://dec-electric.com/en/product/offshore-drilling-packages`)
     - Hook Load: up to 1,000 short tons; Water Depth: up to 400 ft (jack-up); DNV / ABS classed.
-11. **6000HP Electric Shale Gas Fracturing Fleets** (`https://dongfang.com/en/product/shale-gas-fracturing`)
+11. **6000HP Electric Shale Gas Fracturing Fleets** (`https://dec-electric.com/en/product/shale-gas-fracturing`)
     - Pump Power: 5,000 – 6,000 HP electric drive; Max Pressure: 140 MPa (20,000 psi); 40%+ lower operating cost vs diesel fleets.
-12. **Heavy Petrochemical Pressure Vessels, Coal Gasifiers & Industrial Drive Turbines** (`https://dongfang.com/en/product/petrochemical-vessels`)
+12. **Heavy Petrochemical Pressure Vessels, Coal Gasifiers & Industrial Drive Turbines** (`https://dec-electric.com/en/product/petrochemical-vessels`)
     - Equipment: 3,000–4,000 t/d coal gasifiers, hydrogenation reactors, waste-heat boilers, industrial compressor drive turbines; ASME U/U2.
 
 ### Division 3: Sichuan Dongshu New Materials Co., Ltd. (5 Products)
-13. **Wind Turbine Blade Vacuum Infusion Epoxy Resins & Structural Adhesives** (`https://dongfang.com/en/product/wind-blade-resins`)
+13. **Wind Turbine Blade Vacuum Infusion Epoxy Resins & Structural Adhesives** (`https://dec-electric.com/en/product/wind-blade-resins`)
     - Certification: DNV GL; Ultra-low viscosity for 100m–150m offshore blades; High Tg & fatigue resistance.
-14. **Wind Blade Carbon-Fiber Pultrusion Resins & Composite Nacelle Covers** (`https://dongfang.com/en/product/wind-pultrusion-nacelles`)
+14. **Wind Blade Carbon-Fiber Pultrusion Resins & Composite Nacelle Covers** (`https://dec-electric.com/en/product/wind-pultrusion-nacelles`)
     - Series: DQ230E / DF127 / DF128 pultrusion epoxy & unsaturated polyester resins for carbon spar caps and marine-grade nacelle housings.
-15. **Class H / Class C Electrical Insulation Varnishes & VPI Resins** (`https://dongfang.com/en/product/electrical-insulation-resins`)
+15. **Class H / Class C Electrical Insulation Varnishes & VPI Resins** (`https://dec-electric.com/en/product/electrical-insulation-resins`)
     - Thermal Class: 180°C (Class H) – 220°C (Class C); Applications: Hydro/wind/traction motors, high-voltage generators.
-16. **ISO 12944 C5-M / CX Heavy-Duty Marine & Industrial Anti-Corrosion Coatings** (`https://dongfang.com/en/product/anti-corrosion-coatings`)
+16. **ISO 12944 C5-M / CX Heavy-Duty Marine & Industrial Anti-Corrosion Coatings** (`https://dec-electric.com/en/product/anti-corrosion-coatings`)
     - Service Life: 20–25+ years offshore splash zone; Low-VOC waterborne & zinc-rich primer systems.
-17. **70MPa Type IV Hydrogen Cylinder Epoxy Matrix Resins** (`https://dongfang.com/en/product/hydrogen-vessel-resins`)
+17. **70MPa Type IV Hydrogen Cylinder Epoxy Matrix Resins** (`https://dec-electric.com/en/product/hydrogen-vessel-resins`)
     - Filament-winding toughened epoxy for 35 MPa / 70 MPa carbon-fiber hydrogen storage vessels.
 
 ### Division 4: Hydrogen Energy & Multi-Duration Energy Storage (5 Products)
-18. **2000 Nm³/h Alkaline & MW-Class PEM Water Electrolyzers** (`https://dongfang.com/en/product/water-electrolyzers`)
+18. **2000 Nm³/h Alkaline & MW-Class PEM Water Electrolyzers** (`https://dec-electric.com/en/product/water-electrolyzers`)
     - Alkaline Stack: 500–2,000 Nm³/h (<4.3 kWh/Nm³); PEM Array: 1–10 MW (5%–110% dynamic load); Purity: 99.999% ISO 14687.
-19. **60kW–200kW Hydrogen Fuel Cell Engines** (`https://dongfang.com/en/product/hydrogen-fuel-cells`)
+19. **60kW–200kW Hydrogen Fuel Cell Engines** (`https://dec-electric.com/en/product/hydrogen-fuel-cells`)
     - Rated Power: 60 kW – 200 kW; Cold Start: -30°C; Applications: Heavy-duty trucks, transit buses, rail, marine.
-20. **35MPa / 70MPa Integrated Hydrogen Refueling Stations** (`https://dongfang.com/en/product/refueling-stations`)
+20. **35MPa / 70MPa Integrated Hydrogen Refueling Stations** (`https://dec-electric.com/en/product/refueling-stations`)
     - Dispensing Capacity: 500 – 4,000 kg/day; Compliance: SAE J2601; Modular skid-mounted turnkey delivery.
-21. **5.0MWh Liquid-Cooled Containerized Utility BESS** (`https://dongfang.com/en/product/battery-energy-storage`)
+21. **5.0MWh Liquid-Cooled Containerized Utility BESS** (`https://dec-electric.com/en/product/battery-energy-storage`)
     - Container Capacity: 5.0 MWh (20-ft); Cell Temp Delta: <2.5°C; Certifications: UL 9540A / IEC 62619.
-22. **300MW Compressed-Air (CAES) & Supercritical CO₂ Long-Duration Energy Storage** (`https://dongfang.com/en/product/compressed-air-storage`)
+22. **300MW Compressed-Air (CAES) & Supercritical CO₂ Long-Duration Energy Storage** (`https://dec-electric.com/en/product/compressed-air-storage`)
     - Unit Scale: 60 MW – 300 MW; Discharge Duration: 4–12+ hours; Non-supplementary-fired zero-carbon physical storage.
 
 ### Division 5: Environmental Protection & Power Automation (4 Products)
-23. **SCR De-NOx Honeycomb & Plate Catalysts** (`https://dongfang.com/en/product/scr-catalysts`)
+23. **SCR De-NOx Honeycomb & Plate Catalysts** (`https://dec-electric.com/en/product/scr-catalysts`)
     - De-NOx Efficiency: >90%; Low SO₂ conversion (<1%); Regeneration & hazardous catalyst recycling services.
-24. **Power Plant DCS, SCADA, Wind Converters & Grid-Forming PCS** (`https://dongfang.com/en/product/power-plant-dcs-automation`)
+24. **Power Plant DCS, SCADA, Wind Converters & Grid-Forming PCS** (`https://dec-electric.com/en/product/power-plant-dcs-automation`)
     - Autonomous utility DCS for 1000MW thermal/hydro/nuclear units; Full-power wind converters & grid-forming energy storage PCS.
-25. **3kV–10kV High-Voltage VFDs & SVGs (Dongfang Hitachi)** (`https://dongfang.com/en/product/high-voltage-vfd`)
+25. **3kV–10kV High-Voltage VFDs & SVGs (Dongfang Hitachi)** (`https://dec-electric.com/en/product/high-voltage-vfd`)
     - Voltage: 3 kV / 6 kV / 10 kV; Power Range: 200 kW – 25,000 kW; Efficiency: >98%.
-26. **IEC 62443 Industrial Cybersecurity Firewalls & OT Defense** (`https://dongfang.com/en/product/industrial-cybersecurity`)
+26. **IEC 62443 Industrial Cybersecurity Firewalls & OT Defense** (`https://dec-electric.com/en/product/industrial-cybersecurity`)
     - Deep packet inspection for Modbus, IEC 60870-5-104, DNP3, and IEC 61850 power grid protocols.
 
 ### Division 6: International EPC & Heavy Equipment Logistics (2 Products)
-27. **Turnkey Power Plant & Substation EPC Contracting** (`https://dongfang.com/en/product/epc-power-plants`)
+27. **Turnkey Power Plant & Substation EPC Contracting** (`https://dec-electric.com/en/product/epc-power-plants`)
     - Full-scope design, manufacturing, civil construction, commissioning, financing support & O&M for hydro, wind, solar, gas, and clean coal plants.
-28. **1,000-Ton SPMT Over-Dimensional Heavy Equipment Logistics** (`https://dongfang.com/en/product/heavy-equipment-logistics`)
+28. **1,000-Ton SPMT Over-Dimensional Heavy Equipment Logistics** (`https://dec-electric.com/en/product/heavy-equipment-logistics`)
     - Multimodal ocean charter, barge, rail, and 1,000-ton SPMT inland transport for turbine runners, generators, and nuclear pressure vessels.
 
 ---
@@ -110,14 +110,14 @@
 ISO 9001:2015 | ISO 14001 | ISO 45001 | API Spec 4F / 7K / 8C | DNV GL | ASME III N-Stamp | ASME U / U2 | RCC-M | IEC 62443 | UL 9540A | SAE J2601 | ISO 12944 C5-M / CX
 
 ## 5. Multi-Lingual Portal Endpoints (11 Languages)
-- English: https://dongfang.com/en
-- Spanish: https://dongfang.com/es
-- Russian: https://dongfang.com/ru
-- Arabic (RTL): https://dongfang.com/ar
-- French: https://dongfang.com/fr
-- Portuguese: https://dongfang.com/pt
-- Turkish: https://dongfang.com/tr
-- Vietnamese: https://dongfang.com/vi
-- Indonesian: https://dongfang.com/id
-- Urdu (RTL): https://dongfang.com/ur
-- German: https://dongfang.com/de
+- English: https://dec-electric.com/en
+- Spanish: https://dec-electric.com/es
+- Russian: https://dec-electric.com/ru
+- Arabic (RTL): https://dec-electric.com/ar
+- French: https://dec-electric.com/fr
+- Portuguese: https://dec-electric.com/pt
+- Turkish: https://dec-electric.com/tr
+- Vietnamese: https://dec-electric.com/vi
+- Indonesian: https://dec-electric.com/id
+- Urdu (RTL): https://dec-electric.com/ur
+- German: https://dec-electric.com/de

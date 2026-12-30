@@ -174,15 +174,15 @@ const today = new Date().toISOString().slice(0, 10);
 function buildUrlsetXml(routeList, priorityFn, changefreqFn) {
   let xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n        xmlns:xhtml="http://www.w3.org/1999/xhtml">\n`;
   routeList.forEach((routeUrl) => {
-    const fullUrl = `https://dongfang.com${routeUrl}`;
+    const fullUrl = `https://dec-electric.com${routeUrl}`;
     const suffix = routeUrl.replace(/^\/[a-z]{2}/, '');
     const priority = priorityFn(routeUrl);
     const changefreq = changefreqFn(routeUrl);
     xml += `  <url>\n    <loc>${fullUrl}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>${changefreq}</changefreq>\n    <priority>${priority}</priority>\n`;
     languages.forEach((altLang) => {
-      xml += `    <xhtml:link rel="alternate" hreflang="${altLang}" href="https://dongfang.com/${altLang}${suffix}" />\n`;
+      xml += `    <xhtml:link rel="alternate" hreflang="${altLang}" href="https://dec-electric.com/${altLang}${suffix}" />\n`;
     });
-    xml += `    <xhtml:link rel="alternate" hreflang="x-default" href="https://dongfang.com/en${suffix}" />\n`;
+    xml += `    <xhtml:link rel="alternate" hreflang="x-default" href="https://dec-electric.com/en${suffix}" />\n`;
     xml += `  </url>\n`;
   });
   xml += `</urlset>\n`;
@@ -222,7 +222,7 @@ newsSectors.forEach((sec) => {
 // 3. Root Sitemap Index (sitemap.xml)
 let indexXml = `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n`;
 sitemapIndexEntries.forEach((file) => {
-  indexXml += `  <sitemap>\n    <loc>https://dongfang.com/${file}</loc>\n    <lastmod>${today}</lastmod>\n  </sitemap>\n`;
+  indexXml += `  <sitemap>\n    <loc>https://dec-electric.com/${file}</loc>\n    <lastmod>${today}</lastmod>\n  </sitemap>\n`;
 });
 indexXml += `</sitemapindex>\n`;
 writeBoth('sitemap.xml', indexXml);

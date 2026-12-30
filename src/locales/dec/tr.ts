@@ -55,11 +55,11 @@ export const decTr: DecLocale = {
       'Çin Dongfang Electric Şirketi (DEC) Teknik Masasına hoş geldiniz. Mühendislerimiz temiz enerji türbinleri, Honghua petrol sondaj kuleleri, Dongshu kompozit malzemeleri veya küresel enerji EPC ihaleleri konusunda size nasıl yardımcı olabilir?',
     placeholder: 'Türbinler, sondaj kuleleri, reçineler veya EPC hakkında sorun...',
     fallbackReply:
-      'Talebiniz için teşekkür ederiz. Doğrudan mühendislik desteği için lütfen intl@dongfang.com adresiyle iletişime geçin.',
+      'Talebiniz için teşekkür ederiz. Doğrudan mühendislik desteği için lütfen info@dec-electric.com adresiyle iletişime geçin.',
     leadCaptured:
       'Teşekkür ederiz — DEC uluslararası ticari masası iletişim bilgilerinizi aldı ve en kısa sürede dönüş yapacaktır.',
     busyError:
-      'Canlı destek masamız şu anda meşgul. Lütfen intl@dongfang.com adresine e-posta gönderin veya İletişim sayfasından RFQ talebi oluşturun.',
+      'Canlı destek masamız şu anda meşgul. Lütfen info@dec-electric.com adresine e-posta gönderin veya İletişim sayfasından RFQ talebi oluşturun.',
   },
   categories: {
     'clean-energy': 'Temiz ve Yüksek Verimli Enerji Ekipmanları',
@@ -265,7 +265,7 @@ export const decTr: DecLocale = {
       },
       {
         q: 'Teknik veri föylerini veya ticari ihale teklifini nasıl talep edebiliriz?',
-        a: 'Bu sayfadaki "Ticari Teklif İste" düğmesine tıklayın, İletişim sayfamızdan talep gönderin veya proje şartnamelerinizle doğrudan intl@dongfang.com adresine e-posta gönderin.',
+        a: 'Bu sayfadaki "Ticari Teklif İste" düğmesine tıklayın, İletişim sayfamızdan talep gönderin veya proje şartnamelerinizle doğrudan info@dec-electric.com adresine e-posta gönderin.',
       },
     ],
     relatedTitle: 'İlgili DEC Ekipman ve Malzemeleri',
@@ -530,7 +530,7 @@ export const decTr: DecLocale = {
         'Lütfen gerekli kapasiteyi (MW), ekipman kapsamını, hedef teslim takvimini veya malzeme standartlarını (DNV GL / API / IEC) paylaşın...',
       submit: 'Teknik ve Ticari Talebi Gönder',
       submitting: 'Talep Gönderiliyor...',
-      error: 'Talebiniz gönderilemedi. Lütfen tekrar deneyin veya doğrudan intl@dongfang.com adresine e-posta gönderin.',
+      error: 'Talebiniz gönderilemedi. Lütfen tekrar deneyin veya doğrudan info@dec-electric.com adresine e-posta gönderin.',
       confidentialNote:
         'Tüm ticari talepler Çin Dongfang Electric Şirketi Uluslararası İş Bölümü tarafından gizlilikle işlenir.',
     },
@@ -554,7 +554,7 @@ export const decTr: DecLocale = {
     message: 'Proje Detayları ve Şartnameler *',
     submit: 'Teklif Talebini Gönder',
     submitting: 'Gönderiliyor...',
-    error: 'Talep gönderilemedi. Lütfen tekrar deneyin veya intl@dongfang.com adresine e-posta gönderin.',
+    error: 'Talep gönderilemedi. Lütfen tekrar deneyin veya info@dec-electric.com adresine e-posta gönderin.',
   },
   seo: {
     homeTitle: 'Çin Dongfang Electric Şirketi (DEC) | Küresel Temiz Enerji ve Ağır Ekipman',
@@ -574,7 +574,7 @@ export const decTr: DecLocale = {
       'DEC 1000 MW hidro çarkları, 18 MW açık deniz rüzgar türbinleri, G50 gaz türbinleri, Honghua sondaj kuleleri ve Sichuan Dongshu kompozit reçine üretim hatlarının yüksek çözünürlüklü endüstriyel fotoğrafları.',
     contactTitle: 'Küresel Satış ve EPC Mühendislik Masası İletişim | DEC',
     contactDesc:
-      'Doğrudan Çin Dongfang Electric Şirketinden (intl@dongfang.com) teknik veri föyleri, ticari teklifler, Dongshu malzeme numuneleri veya anahtar teslim enerji EPC önerileri talep edin.',
+      'Doğrudan Çin Dongfang Electric Şirketinden (info@dec-electric.com) teknik veri föyleri, ticari teklifler, Dongshu malzeme numuneleri veya anahtar teslim enerji EPC önerileri talep edin.',
     newsTitle: 'Temiz Enerji ve Ağır Sanayi Haber Merkezi | DEC',
     newsDesc:
       '1000 MW hidro devreye almaları, açık deniz rüzgar lansmanları, Honghua uluslararası sondaj sözleşmeleri ve Dongshu DNV GL sertifikasyonlarına dair resmi DEC güncellemeleri.',

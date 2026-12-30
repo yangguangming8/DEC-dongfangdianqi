@@ -55,11 +55,11 @@ export const decVi: DecLocale = {
       'Chào mừng Quý khách đến với Bộ phận Kỹ thuật Tập đoàn Điện khí Đông Phương (DEC). Các kỹ sư của chúng tôi có thể hỗ trợ Quý khách về tua-bin năng lượng sạch, giàn khoan dầu khí Honghua, vật liệu composite Dongshu hoặc hồ sơ thầu EPC điện lực quốc tế như thế nào?',
     placeholder: 'Hỏi về tua-bin, giàn khoan, nhựa epoxy hoặc EPC...',
     fallbackReply:
-      'Cảm ơn Quý khách đã liên hệ. Vui lòng gửi email tới intl@dongfang.com để được hỗ trợ kỹ thuật trực tiếp.',
+      'Cảm ơn Quý khách đã liên hệ. Vui lòng gửi email tới info@dec-electric.com để được hỗ trợ kỹ thuật trực tiếp.',
     leadCaptured:
       'Xin cảm ơn — bộ phận thương mại quốc tế DEC đã tiếp nhận thông tin liên hệ của Quý khách và sẽ phản hồi trong thời gian sớm nhất.',
     busyError:
-      'Hệ thống hỗ trợ trực tuyến hiện đang bận. Vui lòng gửi email tới intl@dongfang.com hoặc gửi yêu cầu báo giá tại trang Liên hệ.',
+      'Hệ thống hỗ trợ trực tuyến hiện đang bận. Vui lòng gửi email tới info@dec-electric.com hoặc gửi yêu cầu báo giá tại trang Liên hệ.',
   },
   categories: {
     'clean-energy': 'Thiết bị Năng lượng Sạch & Hiệu suất Cao',
@@ -265,7 +265,7 @@ export const decVi: DecLocale = {
       },
       {
         q: 'Làm thế nào để yêu cầu bảng dữ liệu kỹ thuật hoặc báo giá đấu thầu thương mại?',
-        a: 'Nhấp vào nút "Yêu cầu Báo giá Thương mại" trên trang này, gửi thông tin qua trang Liên hệ hoặc gửi email trực tiếp tới intl@dongfang.com kèm thông số dự án của Quý khách.',
+        a: 'Nhấp vào nút "Yêu cầu Báo giá Thương mại" trên trang này, gửi thông tin qua trang Liên hệ hoặc gửi email trực tiếp tới info@dec-electric.com kèm thông số dự án của Quý khách.',
       },
     ],
     relatedTitle: 'Thiết bị & Vật liệu DEC Liên quan',
@@ -530,7 +530,7 @@ export const decVi: DecLocale = {
         'Vui lòng cung cấp công suất yêu cầu (MW), phạm vi thiết bị, tiến độ giao hàng mục tiêu hoặc tiêu chuẩn kỹ thuật vật liệu (DNV / API / IEC)...',
       submit: 'Gửi Yêu cầu Kỹ thuật & Thương mại',
       submitting: 'Đang gửi Yêu cầu...',
-      error: 'Gửi yêu cầu không thành công. Vui lòng thử lại hoặc gửi email trực tiếp tới intl@dongfang.com.',
+      error: 'Gửi yêu cầu không thành công. Vui lòng thử lại hoặc gửi email trực tiếp tới info@dec-electric.com.',
       confidentialNote:
         'Mọi yêu cầu thương mại đều được Bộ phận Kinh doanh Quốc tế Tập đoàn Điện khí Đông Phương Trung Quốc bảo mật tuyệt đối.',
     },
@@ -554,7 +554,7 @@ export const decVi: DecLocale = {
     message: 'Chi tiết Dự án & Thông số Kỹ thuật *',
     submit: 'Gửi Yêu cầu Báo giá',
     submitting: 'Đang gửi...',
-    error: 'Gửi yêu cầu thất bại. Vui lòng thử lại hoặc gửi email tới intl@dongfang.com.',
+    error: 'Gửi yêu cầu thất bại. Vui lòng thử lại hoặc gửi email tới info@dec-electric.com.',
   },
   seo: {
     homeTitle: 'Tập đoàn Điện khí Đông Phương Trung Quốc (DEC) | Năng lượng Sạch & Thiết bị Hạng nặng Toàn cầu',
@@ -574,7 +574,7 @@ export const decVi: DecLocale = {
       'Hình ảnh công nghiệp độ phân giải cao về bánh công tác thủy điện 1000MW, tua-bin gió ngoài khơi 18MW, tua-bin khí G50, giàn khoan Honghua và dây chuyền sản xuất nhựa composite Dongshu Tứ Xuyên.',
     contactTitle: 'Liên hệ Bộ phận Kinh doanh Toàn cầu & Kỹ thuật EPC | DEC',
     contactDesc:
-      'Yêu cầu tài liệu kỹ thuật, báo giá thương mại, mẫu vật liệu Dongshu hoặc đề xuất tổng thầu EPC chìa khóa trao tay trực tiếp từ Tập đoàn Điện khí Đông Phương Trung Quốc (intl@dongfang.com).',
+      'Yêu cầu tài liệu kỹ thuật, báo giá thương mại, mẫu vật liệu Dongshu hoặc đề xuất tổng thầu EPC chìa khóa trao tay trực tiếp từ Tập đoàn Điện khí Đông Phương Trung Quốc (info@dec-electric.com).',
     newsTitle: 'Tin tức Năng lượng Sạch & Công nghiệp Hạng nặng | DEC',
     newsDesc:
       'Tin tức chính thức từ Tập đoàn Điện khí Đông Phương Trung Quốc về vận hành thủy điện 1000MW, ra mắt điện gió ngoài khơi, hợp đồng giàn khoan quốc tế Honghua và chứng nhận DNV của Dongshu.',

@@ -60,12 +60,12 @@ export default function Header() {
             </span>
             <span className="hidden lg:inline text-blue-300/60">|</span>
             <a
-              href="mailto:intl@dongfang.com"
+              href="mailto:info@dec-electric.com"
               className="hidden lg:inline-flex items-center gap-1.5 text-blue-100 hover:text-white transition-colors"
               dir="ltr"
             >
               <Mail className="w-3 h-3 text-sky-300" />
-              intl@dongfang.com
+              info@dec-electric.com
             </a>
           </div>
 

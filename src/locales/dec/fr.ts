@@ -55,11 +55,11 @@ export const decFr: DecLocale = {
       'Bienvenue au bureau technique de China Dongfang Electric Corporation (DEC). Comment nos ingénieurs peuvent-ils vous accompagner concernant nos turbines d’énergie propre, appareils de forage Honghua, matériaux composites Dongshu ou appels d’offres EPC internationaux ?',
     placeholder: 'Interrogez-nous sur nos turbines, forages, résines ou EPC...',
     fallbackReply:
-      'Merci pour votre demande. Veuillez contacter intl@dongfang.com pour bénéficier d’un support technique direct.',
+      'Merci pour votre demande. Veuillez contacter info@dec-electric.com pour bénéficier d’un support technique direct.',
     leadCaptured:
       'Merci — notre bureau commercial international DEC a bien reçu vos coordonnées et vous répondra dans les plus brefs délais.',
     busyError:
-      'Notre assistance en direct est actuellement occupée. Veuillez écrire à intl@dongfang.com ou soumettre une demande de devis via la page Contact.',
+      'Notre assistance en direct est actuellement occupée. Veuillez écrire à info@dec-electric.com ou soumettre une demande de devis via la page Contact.',
   },
   categories: {
     'clean-energy': 'Équipements d’Énergie Propre et à Haut Rendement',
@@ -265,7 +265,7 @@ export const decFr: DecLocale = {
       },
       {
         q: 'Comment demander les fiches techniques ou un devis commercial pour appel d’offres ?',
-        a: 'Cliquez sur « Demander un Devis Commercial » sur cette page, envoyez une demande via notre page Contact ou écrivez directement à intl@dongfang.com avec les spécifications de votre projet.',
+        a: 'Cliquez sur « Demander un Devis Commercial » sur cette page, envoyez une demande via notre page Contact ou écrivez directement à info@dec-electric.com avec les spécifications de votre projet.',
       },
     ],
     relatedTitle: 'Équipements & Matériaux DEC Associés',
@@ -530,7 +530,7 @@ export const decFr: DecLocale = {
         'Veuillez préciser la puissance requise (MW), le périmètre d’équipement, le calendrier de livraison souhaité ou les normes applicables (DNV / API / IEC)...',
       submit: 'Soumettre la Demande Technique et Commerciale',
       submitting: 'Envoi de la demande en cours...',
-      error: 'Échec de l’envoi de votre demande. Veuillez réessayer ou écrire directement à intl@dongfang.com.',
+      error: 'Échec de l’envoi de votre demande. Veuillez réessayer ou écrire directement à info@dec-electric.com.',
       confidentialNote:
         'Toutes les demandes commerciales sont traitées en toute confidentialité par la Division des Affaires Internationales de China Dongfang Electric Corporation.',
     },
@@ -554,7 +554,7 @@ export const decFr: DecLocale = {
     message: 'Détails et Spécifications du Projet *',
     submit: 'Envoyer la Demande de Devis',
     submitting: 'Envoi en cours...',
-    error: 'Échec de l’envoi. Veuillez réessayer ou écrire à intl@dongfang.com.',
+    error: 'Échec de l’envoi. Veuillez réessayer ou écrire à info@dec-electric.com.',
   },
   seo: {
     homeTitle: 'China Dongfang Electric Corporation (DEC) | Énergies Propres & Équipements Lourds',
@@ -574,7 +574,7 @@ export const decFr: DecLocale = {
       'Photographies industrielles haute résolution des roues hydroélectriques 1 000 MW DEC, éoliennes offshore 18 MW, turbines à gaz G50, appareils de forage Honghua et lignes de production de résines composites Sichuan Dongshu.',
     contactTitle: 'Contacter le Bureau Mondial Ventes & Ingénierie EPC | DEC',
     contactDesc:
-      'Demandez des fiches techniques, devis commerciaux, échantillons de matériaux Dongshu ou propositions EPC clé en main directement auprès de China Dongfang Electric Corporation (intl@dongfang.com).',
+      'Demandez des fiches techniques, devis commerciaux, échantillons de matériaux Dongshu ou propositions EPC clé en main directement auprès de China Dongfang Electric Corporation (info@dec-electric.com).',
     newsTitle: 'Actualités Énergies Propres & Industrie Lourde | DEC',
     newsDesc:
       'Actualités officielles de China Dongfang Electric Corporation : mises en service hydroélectriques 1 000 MW, lancements éoliens offshore, contrats internationaux Honghua et certifications DNV Dongshu.',

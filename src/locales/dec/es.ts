@@ -55,11 +55,11 @@ export const decEs: DecLocale = {
       'Bienvenido a la Mesa Técnica de China Dongfang Electric Corporation (DEC). ¿Cómo pueden ayudarle nuestros ingenieros con turbinas de energía limpia, equipos de perforación Honghua, materiales compuestos Dongshu o licitaciones globales de centrales EPC?',
     placeholder: 'Consulte sobre turbinas, perforadoras, resinas o EPC...',
     fallbackReply:
-      'Gracias por su consulta. Por favor, escriba a intl@dongfang.com para recibir soporte directo de ingeniería.',
+      'Gracias por su consulta. Por favor, escriba a info@dec-electric.com para recibir soporte directo de ingeniería.',
     leadCaptured:
       'Gracias: nuestra mesa comercial internacional de DEC ha recibido sus datos de contacto y responderá a la brevedad.',
     busyError:
-      'Nuestra mesa en línea está ocupada en este momento. Por favor, envíe un correo a intl@dongfang.com o presente una solicitud de cotización en la página de Contacto.',
+      'Nuestra mesa en línea está ocupada en este momento. Por favor, envíe un correo a info@dec-electric.com o presente una solicitud de cotización en la página de Contacto.',
   },
   categories: {
     'clean-energy': 'Equipos de Energía Limpia y Alta Eficiencia',
@@ -265,7 +265,7 @@ export const decEs: DecLocale = {
       },
       {
         q: '¿Cómo podemos solicitar fichas técnicas o una cotización comercial para licitación?',
-        a: 'Haga clic en «Solicitar Cotización Comercial» en esta página, envíe una consulta a través de nuestra página de Contacto o escriba directamente a intl@dongfang.com con las especificaciones de su proyecto.',
+        a: 'Haga clic en «Solicitar Cotización Comercial» en esta página, envíe una consulta a través de nuestra página de Contacto o escriba directamente a info@dec-electric.com con las especificaciones de su proyecto.',
       },
     ],
     relatedTitle: 'Equipos y Materiales Relacionados de DEC',
@@ -530,7 +530,7 @@ export const decEs: DecLocale = {
         'Indique la capacidad requerida (MW), alcance del equipamiento, cronograma objetivo de entrega o normas técnicas aplicables (DNV / API / IEC)...',
       submit: 'Enviar Consulta Técnica y Comercial',
       submitting: 'Enviando Consulta...',
-      error: 'No se pudo enviar su consulta. Inténtelo de nuevo o escriba directamente a intl@dongfang.com.',
+      error: 'No se pudo enviar su consulta. Inténtelo de nuevo o escriba directamente a info@dec-electric.com.',
       confidentialNote:
         'Todas las consultas comerciales son tratadas con estricta confidencialidad por la División de Negocios Internacionales de China Dongfang Electric Corporation.',
     },
@@ -554,7 +554,7 @@ export const decEs: DecLocale = {
     message: 'Detalles y Especificaciones del Proyecto *',
     submit: 'Enviar Solicitud de Cotización',
     submitting: 'Enviando...',
-    error: 'No se pudo enviar la solicitud. Inténtelo nuevamente o escriba a intl@dongfang.com.',
+    error: 'No se pudo enviar la solicitud. Inténtelo nuevamente o escriba a info@dec-electric.com.',
   },
   seo: {
     homeTitle: 'China Dongfang Electric Corporation (DEC) | Energía Limpia y Maquinaria Pesada Global',
@@ -574,7 +574,7 @@ export const decEs: DecLocale = {
       'Fotografía industrial de alta resolución de rodetes hidráulicos DEC de 1000 MW, aerogeneradores marinos de 18 MW, turbinas de gas G50, equipos de perforación Honghua y líneas de producción de resinas compuestas Sichuan Dongshu.',
     contactTitle: 'Contacto de Ventas Globales y Mesa de Ingeniería EPC | DEC',
     contactDesc:
-      'Solicite fichas técnicas, cotizaciones comerciales, muestras de materiales Dongshu o propuestas de centrales eléctricas EPC llave en mano directamente a China Dongfang Electric Corporation (intl@dongfang.com).',
+      'Solicite fichas técnicas, cotizaciones comerciales, muestras de materiales Dongshu o propuestas de centrales eléctricas EPC llave en mano directamente a China Dongfang Electric Corporation (info@dec-electric.com).',
     newsTitle: 'Sala de Prensa de Energía Limpia e Industria Pesada | DEC',
     newsDesc:
       'Noticias oficiales de China Dongfang Electric Corporation sobre puestas en marcha hidroeléctricas de 1000 MW, lanzamientos eólicos marinos, contratos internacionales de Honghua y certificaciones DNV de Dongshu.',

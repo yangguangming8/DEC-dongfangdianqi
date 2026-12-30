@@ -117,12 +117,12 @@ export default function Footer() {
               </p>
               <p className="pt-1">
                 <a
-                  href="mailto:intl@dongfang.com"
+                  href="mailto:info@dec-electric.com"
                   className="inline-flex items-center gap-2 text-white hover:text-[#0095D9] font-medium transition-colors"
                   dir="ltr"
                 >
                   <Mail className="w-4 h-4 text-[#0095D9]" />
-                  <span>intl@dongfang.com</span>
+                  <span>info@dec-electric.com</span>
                 </a>
               </p>
               <div className="pt-2">

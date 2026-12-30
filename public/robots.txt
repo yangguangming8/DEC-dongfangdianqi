@@ -39,6 +39,6 @@ User-agent: Meta-ExternalAgent
 Allow: /
 
 # Sitemap & AI Knowledge Manifests
-Sitemap: https://dongfang.com/sitemap.xml
-# LLMs Index: https://dongfang.com/llms.txt
-# LLMs Full Technical Manual: https://dongfang.com/llms-full.txt
+Sitemap: https://dec-electric.com/sitemap.xml
+# LLMs Index: https://dec-electric.com/llms.txt
+# LLMs Full Technical Manual: https://dec-electric.com/llms-full.txt

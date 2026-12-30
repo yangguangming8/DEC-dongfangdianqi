@@ -55,11 +55,11 @@ export const decId: DecLocale = {
       'Selamat datang di Meja Teknis China Dongfang Electric Corporation (DEC). Bagaimana para insinyur kami dapat membantu Anda terkait turbin energi bersih, rig pengeboran Honghua, material komposit Dongshu, atau tender EPC pembangkit listrik global?',
     placeholder: 'Tanyakan tentang turbin, rig, resin, atau EPC...',
     fallbackReply:
-      'Terima kasih atas pertanyaan Anda. Silakan hubungi intl@dongfang.com untuk dukungan rekayasa langsung.',
+      'Terima kasih atas pertanyaan Anda. Silakan hubungi info@dec-electric.com untuk dukungan rekayasa langsung.',
     leadCaptured:
       'Terima kasih — tim komersial internasional DEC telah menerima detail kontak Anda dan akan segera merespons.',
     busyError:
-      'Layanan langsung kami sedang sibuk. Silakan kirim email ke intl@dongfang.com atau ajukan RFQ melalui halaman Kontak.',
+      'Layanan langsung kami sedang sibuk. Silakan kirim email ke info@dec-electric.com atau ajukan RFQ melalui halaman Kontak.',
   },
   categories: {
     'clean-energy': 'Peralatan Energi Bersih & Efisiensi Tinggi',
@@ -265,7 +265,7 @@ export const decId: DecLocale = {
       },
       {
         q: 'Bagaimana cara meminta lembar data teknis atau penawaran tender komersial?',
-        a: 'Klik "Minta Penawaran Komersial" di halaman ini, kirimkan permintaan melalui halaman Kontak kami, atau kirim email langsung ke intl@dongfang.com dengan spesifikasi proyek Anda.',
+        a: 'Klik "Minta Penawaran Komersial" di halaman ini, kirimkan permintaan melalui halaman Kontak kami, atau kirim email langsung ke info@dec-electric.com dengan spesifikasi proyek Anda.',
       },
     ],
     relatedTitle: 'Peralatan & Material DEC Terkait',
@@ -530,7 +530,7 @@ export const decId: DecLocale = {
         'Mohon sampaikan kapasitas yang dibutuhkan (MW), lingkup peralatan, target jadwal pengiriman, atau standar spesifikasi material (DNV / API / IEC)...',
       submit: 'Kirim Permintaan Teknis & Komersial',
       submitting: 'Mengirim Permintaan...',
-      error: 'Gagal mengirim permintaan Anda. Silakan coba lagi atau kirim email langsung ke intl@dongfang.com.',
+      error: 'Gagal mengirim permintaan Anda. Silakan coba lagi atau kirim email langsung ke info@dec-electric.com.',
       confidentialNote:
         'Seluruh permintaan komersial ditangani secara rahasia oleh Divisi Bisnis Internasional China Dongfang Electric Corporation.',
     },
@@ -554,7 +554,7 @@ export const decId: DecLocale = {
     message: 'Detail & Spesifikasi Proyek *',
     submit: 'Kirim Permintaan Penawaran',
     submitting: 'Mengirim...',
-    error: 'Gagal mengirim permintaan. Silakan coba lagi atau kirim email ke intl@dongfang.com.',
+    error: 'Gagal mengirim permintaan. Silakan coba lagi atau kirim email ke info@dec-electric.com.',
   },
   seo: {
     homeTitle: 'China Dongfang Electric Corporation (DEC) | Energi Bersih & Peralatan Berat Global',
@@ -574,7 +574,7 @@ export const decId: DecLocale = {
       'Fotografi industri resolusi tinggi runner hidro 1000MW DEC, turbin angin lepas pantai 18MW, turbin gas G50, rig pengeboran Honghua, dan lini produksi resin komposit Sichuan Dongshu.',
     contactTitle: 'Hubungi Penjualan Global & Meja Rekayasa EPC | DEC',
     contactDesc:
-      'Minta lembar data teknis, penawaran komersial, sampel material Dongshu, atau proposal EPC pembangkit listrik siap pakai langsung dari China Dongfang Electric Corporation (intl@dongfang.com).',
+      'Minta lembar data teknis, penawaran komersial, sampel material Dongshu, atau proposal EPC pembangkit listrik siap pakai langsung dari China Dongfang Electric Corporation (info@dec-electric.com).',
     newsTitle: 'Ruang Berita Energi Bersih & Industri Berat | DEC',
     newsDesc:
       'Pembaruan resmi dari China Dongfang Electric Corporation mengenai komisioning PLTA 1000MW, peluncuran angin lepas pantai, kontrak rig internasional Honghua, dan sertifikasi DNV Dongshu.',

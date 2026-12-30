@@ -55,11 +55,11 @@ export const decPt: DecLocale = {
       'Bem-vindo à Central Técnica da China Dongfang Electric Corporation (DEC). Como nossos engenheiros podem auxiliar com turbinas de energia limpa, sondas petrolíferas Honghua, materiais compósitos Dongshu ou licitações globais de usinas EPC?',
     placeholder: 'Pergunte sobre turbinas, sondas, resinas ou EPC...',
     fallbackReply:
-      'Obrigado pela sua consulta. Entre em contato pelo e-mail intl@dongfang.com para suporte direto de engenharia.',
+      'Obrigado pela sua consulta. Entre em contato pelo e-mail info@dec-electric.com para suporte direto de engenharia.',
     leadCaptured:
       'Obrigado — nossa central comercial internacional da DEC recebeu seus dados de contato e responderá em breve.',
     busyError:
-      'Nossa central ao vivo está ocupada no momento. Envie um e-mail para intl@dongfang.com ou envie uma RFQ pela página de Contato.',
+      'Nossa central ao vivo está ocupada no momento. Envie um e-mail para info@dec-electric.com ou envie uma RFQ pela página de Contato.',
   },
   categories: {
     'clean-energy': 'Equipamentos de Energia Limpa e Alta Eficiência',
@@ -265,7 +265,7 @@ export const decPt: DecLocale = {
       },
       {
         q: 'Como podemos solicitar folhas de dados técnicos ou uma cotação comercial para licitação?',
-        a: 'Clique em "Solicitar Cotação Comercial" nesta página, envie uma consulta na página de Contato ou escreva diretamente para intl@dongfang.com com as especificações do seu projeto.',
+        a: 'Clique em "Solicitar Cotação Comercial" nesta página, envie uma consulta na página de Contato ou escreva diretamente para info@dec-electric.com com as especificações do seu projeto.',
       },
     ],
     relatedTitle: 'Equipamentos e Materiais Relacionados da DEC',
@@ -530,7 +530,7 @@ export const decPt: DecLocale = {
         'Informe a capacidade necessária (MW), escopo de equipamentos, cronograma previsto de entrega ou normas técnicas exigidas (DNV / API / IEC)...',
       submit: 'Enviar Consulta Técnica e Comercial',
       submitting: 'Enviando Consulta...',
-      error: 'Falha ao enviar sua consulta. Tente novamente ou envie um e-mail diretamente para intl@dongfang.com.',
+      error: 'Falha ao enviar sua consulta. Tente novamente ou envie um e-mail diretamente para info@dec-electric.com.',
       confidentialNote:
         'Todas as consultas comerciais são tratadas com confidencialidade pela Divisão de Negócios Internacionais da China Dongfang Electric Corporation.',
     },
@@ -554,7 +554,7 @@ export const decPt: DecLocale = {
     message: 'Detalhes e Especificações do Projeto *',
     submit: 'Enviar Solicitação de Cotação',
     submitting: 'Enviando...',
-    error: 'Falha ao enviar a solicitação. Tente novamente ou escreva para intl@dongfang.com.',
+    error: 'Falha ao enviar a solicitação. Tente novamente ou escreva para info@dec-electric.com.',
   },
   seo: {
     homeTitle: 'China Dongfang Electric Corporation (DEC) | Energia Limpa e Equipamentos Pesados Globais',
@@ -574,7 +574,7 @@ export const decPt: DecLocale = {
       'Fotografia industrial em alta resolução de rotores hidráulicos DEC de 1000 MW, aerogeradores offshore de 18 MW, turbinas a gás G50, sondas de perfuração Honghua e linhas de produção de resinas compósitas Sichuan Dongshu.',
     contactTitle: 'Contato de Vendas Globais e Central de Engenharia EPC | DEC',
     contactDesc:
-      'Solicite folhas de dados técnicos, cotações comerciais, amostras de materiais Dongshu ou propostas de usinas EPC chave na mão diretamente à China Dongfang Electric Corporation (intl@dongfang.com).',
+      'Solicite folhas de dados técnicos, cotações comerciais, amostras de materiais Dongshu ou propostas de usinas EPC chave na mão diretamente à China Dongfang Electric Corporation (info@dec-electric.com).',
     newsTitle: 'Sala de Imprensa de Energia Limpa e Indústria Pesada | DEC',
     newsDesc:
       'Atualizações oficiais da China Dongfang Electric Corporation sobre comissionamentos hidrelétricos de 1000 MW, lançamentos de eólica offshore, contratos internacionais da Honghua e certificações DNV da Dongshu.',

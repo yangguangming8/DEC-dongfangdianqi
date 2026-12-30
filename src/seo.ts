@@ -14,7 +14,7 @@ import { getDecLocale } from './locales/dec';
 
 export const LANG_CODES = ['en', 'es', 'ru', 'ar', 'fr', 'pt', 'tr', 'vi', 'id', 'ur', 'de'] as const;
 export type Lang = typeof LANG_CODES[number];
-export const SITE_URL = 'https://dongfang.com';
+export const SITE_URL = 'https://dec-electric.com';
 export const DEFAULT_OG_IMAGE = `${SITE_URL}/images/dec/dec-hero-official-wind.jpg`;
 
 const HOME_KEYWORDS: Record<Lang, string> = {
@@ -91,7 +91,7 @@ function buildOrganizationSchema(companyName: string): Record<string, any> {
     },
     image: DEFAULT_OG_IMAGE,
     foundingDate: '1958',
-    email: 'intl@dongfang.com',
+    email: 'info@dec-electric.com',
     address: {
       '@type': 'PostalAddress',
       streetAddress: 'No. 18 Xixin Road, High-Tech West Zone',
@@ -104,7 +104,7 @@ function buildOrganizationSchema(companyName: string): Record<string, any> {
       {
         '@type': 'ContactPoint',
         contactType: 'sales',
-        email: 'intl@dongfang.com',
+        email: 'info@dec-electric.com',
         url: `${SITE_URL}/en/contact`,
         areaServed: 'Worldwide',
         availableLanguage: [
@@ -186,7 +186,7 @@ function buildEnterpriseFaqSchema(): Record<string, any> {
         name: 'How can international utilities or EPC contractors request a technical quotation from DEC?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'International utilities, developers, and EPC partners can submit tender specifications or RFQ inquiries directly via https://dongfang.com/en/contact or by emailing intl@dongfang.com for multi-lingual engineering support across 11 languages.',
+          text: 'International utilities, developers, and EPC partners can submit tender specifications or RFQ inquiries directly via https://dec-electric.com/en/contact or by emailing info@dec-electric.com for multi-lingual engineering support across 11 languages.',
         },
       },
     ],
