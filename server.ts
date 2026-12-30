@@ -349,8 +349,8 @@ async function startServer() {
     }));
 
     // Root static files (images, favicons, robots.txt, sitemap.xml) — short cache (1 hour).
-    // index:false → HTML directories fall through to SSG / SSR catch-all below.
-    app.use(express.static(distPath, { maxAge: '1h', index: false }));
+    // index:false & redirect:false → HTML directories never trigger trailing-slash redirect loops.
+    app.use(express.static(distPath, { maxAge: '1h', index: false, redirect: false }));
 
     const template = fs.readFileSync(path.join(distPath, 'index.html'), 'utf8');
     const ssrCache = new Map<string, { out: string; at: number }>();
