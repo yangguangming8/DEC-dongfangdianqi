@@ -1,0 +1,230 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-sans: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Official Dongfang Electric (DEC) Corporate VI Palette */
+  --color-dec-navy: #002F6C;
+  --color-dec-navy-mid: #003E85;
+  --color-dec-blue: #004EA2;
+  --color-dec-blue-hover: #003D82;
+  --color-dec-azure: #0077C8;
+  --color-dec-mist: #F4F7FA;
+  --color-dec-border: #DCE4EE;
+  --color-dec-ink: #0F172A;
+  --color-dec-muted: #475569;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #FFFFFF;
+    color: #0F172A;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+}
+
+/* Precision Architectural Surfaces */
+.dec-card {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.dec-card:hover {
+  border-color: #004EA2;
+  box-shadow: 0 12px 32px -12px rgba(0, 47, 108, 0.14);
+  transform: translateY(-2px);
+}
+
+.dec-card-corporate {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  transition: border-color 0.25s ease, background-color 0.25s ease, transform 0.25s ease;
+}
+
+.dec-card-corporate:hover {
+  background: rgba(255, 255, 255, 0.14);
+  border-color: rgba(255, 255, 255, 0.45);
+  transform: translateY(-2px);
+}
+
+/* Dynamic Hero Showcase Equipment & Backdrop Animations (GPU-accelerated 60fps) */
+@keyframes dec-ken-burns {
+  0% {
+    transform: scale(1.09) translate3d(0, 0, 0);
+  }
+  100% {
+    transform: scale(1.0) translate3d(-1.2%, -0.6%, 0);
+  }
+}
+
+@keyframes dec-spin-cw {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes dec-spin-ccw {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes dec-dash-flow {
+  from {
+    stroke-dashoffset: 120;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes dec-progress-fill {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes dec-hero-copy-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes dec-beacon {
+  0%, 100% {
+    opacity: 0.35;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.animate-ken-burns {
+  animation: dec-ken-burns 7s ease-out forwards;
+}
+
+.animate-wind-rotor {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: dec-spin-cw 8.5s linear infinite;
+}
+
+.animate-wind-rotor-slow {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: dec-spin-cw 11s linear infinite;
+}
+
+.animate-hydro-runner {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: dec-spin-cw 10s linear infinite;
+}
+
+.animate-hydro-ring {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: dec-spin-ccw 22s linear infinite;
+}
+
+.animate-gas-rotor-fast {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: dec-spin-cw 3.6s linear infinite;
+}
+
+.animate-gas-rotor-ccw {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: dec-spin-ccw 6.5s linear infinite;
+}
+
+.animate-energy-flow {
+  animation: dec-dash-flow 2.8s linear infinite;
+}
+
+.animate-beacon {
+  animation: dec-beacon 2.2s ease-in-out infinite;
+}
+
+.animate-slide-progress {
+  transform-origin: left center;
+  animation: dec-progress-fill 6.5s linear forwards;
+}
+
+.animate-hero-copy {
+  animation: dec-hero-copy-in 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+[dir="rtl"] .animate-slide-progress {
+  transform-origin: right center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-ken-burns,
+  .animate-wind-rotor,
+  .animate-wind-rotor-slow,
+  .animate-hydro-runner,
+  .animate-hydro-ring,
+  .animate-gas-rotor-fast,
+  .animate-gas-rotor-ccw,
+  .animate-energy-flow,
+  .animate-beacon,
+  .animate-slide-progress,
+  .animate-hero-copy {
+    animation: none !important;
+  }
+}
+
+/* RTL Support */
+[dir="rtl"] {
+  text-align: right;
+}
+
+/* Refined Corporate Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F1F5F9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #94A3B8;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #004EA2;
+}

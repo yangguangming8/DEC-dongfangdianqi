@@ -1,0 +1,46 @@
+[
+  {
+    "id": "dec-baihetan-1000mw-hydro",
+    "title": "DEC Successfully Commissioned World's First 1000MW Hydro Turbine Generator at Baihetan",
+    "date": "2024-05-18",
+    "summary": "China Dongfang Electric Corporation (DEC) has successfully commissioned the world's first 1000MW Francis hydro turbine generator unit at Baihetan Hydropower Station, achieving zero vibration and hydraulic efficiency exceeding 96.5%.",
+    "content": "The Baihetan 1000MW unit represents the supreme technological peak of international hydroelectric machinery. Featuring 100% independent intellectual property rights, the air-cooled generator rotor system and CFD-optimized runner engineered by DEC set new worldwide engineering benchmarks.",
+    "category": "Clean Energy",
+    "author": "DEC Clean Energy Newsroom",
+    "readTime": "4 min read",
+    "image": "/images/dec/dec-hydro-1000mw.jpg"
+  },
+  {
+    "id": "dec-18mw-offshore-wind",
+    "title": "DEC Unveils 18MW / 26MW Direct-Drive PMG Offshore Wind Turbine Platform",
+    "date": "2024-06-22",
+    "summary": "DEC has officially rolled out its flagship 18MW offshore wind turbine. Equipped with a 260m+ rotor diameter and active typhoon-resistant yaw control, a single unit generates 72 million kWh annually.",
+    "content": "Designed for harsh marine environments, the 18MW turbine integrates Dongshu anti-corrosion C5-M coatings and high-strength epoxy resin carbon fiber blades, ensuring continuous clean power generation even during Category 17 typhoons.",
+    "category": "Wind Power",
+    "author": "DEC Renewables Division",
+    "readTime": "5 min read",
+    "image": "/images/dec/dec-hero-clean-energy.jpg"
+  },
+  {
+    "id": "honghua-middle-east-contract",
+    "title": "Honghua Group Secures $200M Middle East Rig Order for API 9000m VFD Land Rigs",
+    "date": "2024-07-10",
+    "summary": "Honghua Group (a DEC subsidiary, 00196.HK) signed major rig supply contracts with leading Middle East oilfield operators for API Spec 4F/7K 9000m land VFD drilling rigs.",
+    "content": "The custom desert rigs feature automated iron roughnecks, walk-over cluster well hydraulic systems, and DBS full digital VFD drives engineered for extreme desert ambient temperatures (+55°C).",
+    "category": "Oil & Gas Rigs",
+    "author": "Honghua Group Press Office",
+    "readTime": "3 min read",
+    "image": "/images/dec/dec-honghua-rig.jpg"
+  },
+  {
+    "id": "dongshu-dnv-certification",
+    "title": "Sichuan Dongshu New Materials Achieves DNV GL Certification for Offshore Wind Blade Resins",
+    "date": "2024-08-05",
+    "summary": "Sichuan Dongshu New Materials Co., Ltd. (dsxcl.dongfang.com) has officially been awarded DNV GL certification for its structural epoxy infusion resins and adhesives tailored for 100m+ offshore wind blades.",
+    "content": "This international certification highlights Dongshu's core material research strength. Dongshu resins deliver superior Tg (>105°C) thermal performance, low infusion viscosity, and long-term fatigue resistance for North Sea and South China Sea offshore installations.",
+    "category": "Advanced Materials",
+    "author": "Dongshu New Materials R&D Center",
+    "readTime": "4 min read",
+    "image": "/images/dec/dec-dongshu-materials.jpg"
+  }
+]

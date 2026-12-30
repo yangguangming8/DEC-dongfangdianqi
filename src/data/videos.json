@@ -1,0 +1,35 @@
+[
+  {
+    "id": "epb-tbm-breakthrough",
+    "videoType": "youtube",
+    "youtubeId": "dQw4w9WgXcQ",
+    "poster": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
+    "channelUrl": "https://www.youtube.com/@TunnelBoringMachinery",
+    "title": "12.5m EPB Tunnel Boring Machine Undersea Metro Breakthrough",
+    "description": "Real-world operational footage of a 12.5-meter diameter EPB TBM completing a 6.8km undersea metro tunnel excavation with automated segment erection.",
+    "category": "Metro Tunneling",
+    "date": "2026-02-15"
+  },
+  {
+    "id": "hard-rock-tbm-mountain",
+    "videoType": "youtube",
+    "youtubeId": "dQw4w9WgXcQ",
+    "poster": "https://images.unsplash.com/photo-1578328819058-b69f3a3b0f6b?auto=format&fit=crop&w=1200&q=80",
+    "channelUrl": "https://www.youtube.com/@TunnelBoringMachinery",
+    "title": "Hard Rock Double Shield TBM High-Speed Railway Excavation",
+    "description": "Continuous tunneling operation breaking through 220MPa unconfined rock strength granite using 19-inch heavy-duty disc cutters.",
+    "category": "Hard Rock TBM",
+    "date": "2026-03-01"
+  },
+  {
+    "id": "slurry-pipe-jacking-demo",
+    "videoType": "youtube",
+    "youtubeId": "dQw4w9WgXcQ",
+    "poster": "https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80",
+    "channelUrl": "https://www.youtube.com/@TunnelBoringMachinery",
+    "title": "Slurry Microtunneling Pipe Jacking in Urban Utility Corridor",
+    "description": "Trenchless underground pipe jacking machine installation in dense urban environment without disturbing surface traffic.",
+    "category": "Microtunneling",
+    "date": "2026-03-20"
+  }
+]

@@ -1,0 +1,27 @@
+# China Dongfang Electric Corporation (DEC Group) — Official Global Portal
+User-agent: *
+Allow: /
+Disallow: /api/
+
+# Generative Engine Optimization (GEO) — Explicit AI Search Indexing Access
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Sitemap & AI Knowledge Manifest
+Sitemap: https://dongfang.com/sitemap.xml
+# LLMs.txt: https://dongfang.com/llms.txt
