@@ -1,5 +1,99 @@
 [
   {
+    "slug": "dongshu-class-hc-vpi-insulation-resins-hydro-wind-generators",
+    "sector": "advanced-materials",
+    "date": "2027-01-01",
+    "author": "Sichuan Dongshu New Materials Insulation Engineering Desk",
+    "readTime": "6 min read",
+    "image": "/images/dec/dec-dongshu-materials.jpg",
+    "relatedProducts": [
+      "electrical-insulation-resins",
+      "hydro-turbines",
+      "wind-turbines"
+    ],
+    "standards": [
+      "IEC 60085",
+      "IEC 60034",
+      "IEC 60270"
+    ],
+    "title": "Class H/C VPI Insulation Resins (180–220°C) for 1,000 MW Hydro & 26 MW Offshore Wind Generators",
+    "summary": "How Sichuan Dongshu solvent-free VPI insulation resins and varnishes deliver Class H (180°C) to Class C (220°C) insulation for DEC's 1,000 MW hydro and 18–26 MW offshore wind generators.",
+    "keyTakeaways": "Sichuan Dongshu's solvent-free VPI insulation resins and varnishes cover Class H (180°C) and Class C (220°C) per IEC 60085, giving DEC's 1,000 MW hydro generators and 18–26 MW offshore wind PMGs up to 65°C of thermal headroom over Class F systems, lower partial-discharge risk, and long service life in high-voltage machines.",
+    "sections": [
+      {
+        "heading": "Why Thermal Class Headroom Decides Rotating Machine Life",
+        "body": "Insulation aging in high-voltage generator stators follows an approximate halving rule: sustained operation every 10°C above the rated thermal class roughly halves remaining insulation life. In a 1,000 MW hydro generator or an 18–26 MW direct-drive offshore wind PMG, thermal stress concentrates in the stator slots and end windings, where conventional Class F (155°C) varnish systems leave little margin at continuous full load. Sichuan Dongshu New Materials engineers Class H (180°C) and Class C (220°C) solvent-free VPI resins and electrical insulation varnishes that preserve safe thermal headroom at rated conditions and during overload peaks."
+      },
+      {
+        "heading": "Solvent-Free Vacuum Pressure Impregnation: Fewer Voids, Lower Partial Discharge",
+        "body": "In the VPI process, dried coils are evacuated and pressure-impregnated with solvent-free resin before curing, so the resin fully fills the spaces between mica tape, glass fabric and conductor strands. Because no solvent has to evaporate, the cured insulation contains far fewer voids — the primary initiation sites for partial discharge (PD) in 3 kV–24 kV stator windings. Denser, void-free insulation lowers PD activity, stabilizes the dissipation factor tan δ, and supports the thermal and dielectric endurance requirements of IEC 60085 and IEC 60034 for machines designed to operate for decades."
+      },
+      {
+        "heading": "One Materials Partner from Baihetan-Class Hydro to 26 MW Offshore Wind",
+        "body": "Dongshu's insulation portfolio spans Class F (155°C), Class H (180°C) and Class C (220°C) VPI epoxy systems and silicone-modified varnishes used in hydro generators, wind turbine generators and traction motors. DEC applies the same materials engineering across its generation portfolio — from 1,000 MW class Francis units and 10–450 MW pumped storage units to 18–26 MW direct-drive offshore wind turbines — giving OEM buyers a single qualified chemical supplier for resins, structural adhesives, marine coatings and hydrogen vessel resins. Qualification samples with TDS/MSDS packages are available for formulation testing."
+      }
+    ],
+    "comparisonTable": {
+      "caption": "Thermal & Process Comparison: Dongshu Class H/C VPI Systems vs Conventional Class F Solvent Varnish",
+      "headers": [
+        "Engineering Metric",
+        "Dongshu Class H/C VPI System",
+        "Conventional Class F Solvent Varnish"
+      ],
+      "rows": [
+        [
+          "Thermal Class (IEC 60085)",
+          "180°C (Class H) – 220°C (Class C)",
+          "155°C (Class F)"
+        ],
+        [
+          "Thermal Headroom over Class F",
+          "+25°C to +65°C",
+          "Baseline"
+        ],
+        [
+          "Impregnation Process",
+          "Solvent-free vacuum pressure impregnation (VPI)",
+          "Dip-and-bake solvent varnish"
+        ],
+        [
+          "Void & Partial Discharge Risk",
+          "Low — full impregnation, no solvent-evaporation voids",
+          "Higher — solvent loss leaves voids in thick sections"
+        ],
+        [
+          "Target Machines",
+          "1,000 MW hydro, 18–26 MW offshore wind PMG, traction motors",
+          "Legacy onshore machines"
+        ],
+        [
+          "Volatile Organic Compounds",
+          "Low-VOC solvent-free system",
+          "High solvent emissions"
+        ]
+      ]
+    },
+    "faqs": [
+      {
+        "question": "What thermal classes do Sichuan Dongshu insulation varnishes and VPI resins cover?",
+        "answer": "Dongshu supplies Class F (155°C), Class H (180°C) and Class C (220°C) insulation systems per IEC 60085, in both solvent-free VPI epoxy resins and silicone-modified varnish formats for hydro, wind and traction machines."
+      },
+      {
+        "question": "Are Dongshu VPI resins used in DEC's own generators?",
+        "answer": "Yes. DEC applies Dongshu insulation systems across its generator portfolio, including 1,000 MW class Francis hydro units, pumped storage units and 18–26 MW direct-drive offshore wind generators."
+      },
+      {
+        "question": "Can OEM generator manufacturers obtain qualification samples and technical documents?",
+        "answer": "Yes. Sichuan Dongshu exports qualification samples with TDS/MSDS packages worldwide and supports formulation qualification testing together with OEM engineering teams."
+      },
+      {
+        "question": "Which international standards govern VPI insulation systems for high-voltage rotating machines?",
+        "answer": "IEC 60085 defines thermal class designation, IEC 60034 covers rotating electrical machine ratings and testing, and IEC 60270 defines partial discharge measurement; DEC production is certified to ISO 9001:2015."
+      }
+    ],
+    "updatedDate": "2027-01-01"
+  },
+  {
     "slug": "dongshu-dnv-certification",
     "sector": "advanced-materials",
     "date": "2026-12-20",
@@ -7,8 +101,16 @@
     "author": "Sichuan Dongshu New Materials R&D Center",
     "readTime": "5 min read",
     "image": "/images/dec/dec-dongshu-materials.jpg",
-    "relatedProducts": ["wind-blade-resins", "wind-pultrusion-nacelles", "anti-corrosion-coatings"],
-    "standards": ["DNV GL", "ISO 12944 C5-M / CX", "IEC 60085 Class H/C"],
+    "relatedProducts": [
+      "wind-blade-resins",
+      "wind-pultrusion-nacelles",
+      "anti-corrosion-coatings"
+    ],
+    "standards": [
+      "DNV GL",
+      "ISO 12944 C5-M / CX",
+      "IEC 60085 Class H/C"
+    ],
     "title": "DNV GL Certified Epoxy Infusion & Carbon Pultrusion Resins for 120 m+ Offshore Wind Blades",
     "summary": "How Sichuan Dongshu New Materials (dsxcl.dongfang.com) solves ultra-long blade wet-out, carbon spar-cap fatigue, and 25-year offshore corrosion with DNV-certified composite resin systems.",
     "keyTakeaways": "Sichuan Dongshu's DNV GL certified vacuum infusion epoxy resins feature ultra-low mixed viscosity (<260 mPa·s at 25°C) and >105°C Tg, enabling defect-free infusion of 120 m–150 m offshore wind blades while reducing mold cycle time by 12%–15%.",
@@ -24,13 +126,37 @@
     ],
     "comparisonTable": {
       "caption": "Material Performance: Dongshu DNV Infusion & Pultrusion Systems vs Standard Grade",
-      "headers": ["Property", "Dongshu Offshore Grade (DNV GL)", "Conventional Industrial Epoxy"],
+      "headers": [
+        "Property",
+        "Dongshu Offshore Grade (DNV GL)",
+        "Conventional Industrial Epoxy"
+      ],
       "rows": [
-        ["Mixed Viscosity (25°C)", "200 – 260 mPa·s (Fast Wet-Out)", "320 – 450 mPa·s"],
-        ["Glass Transition Temp (Tg)", "> 105°C (High Thermal Margin)", "75°C – 85°C"],
-        ["Tensile Strength (Cured)", "> 75 MPa", "58 – 68 MPa"],
-        ["Blade Length Compatibility", "100 m – 150 m+ Offshore Blades", "Up to 80 m Onshore"],
-        ["Third-Party Qualification", "DNV GL Certified + ISO 9001", "Unverified / Local Only"]
+        [
+          "Mixed Viscosity (25°C)",
+          "200 – 260 mPa·s (Fast Wet-Out)",
+          "320 – 450 mPa·s"
+        ],
+        [
+          "Glass Transition Temp (Tg)",
+          "> 105°C (High Thermal Margin)",
+          "75°C – 85°C"
+        ],
+        [
+          "Tensile Strength (Cured)",
+          "> 75 MPa",
+          "58 – 68 MPa"
+        ],
+        [
+          "Blade Length Compatibility",
+          "100 m – 150 m+ Offshore Blades",
+          "Up to 80 m Onshore"
+        ],
+        [
+          "Third-Party Qualification",
+          "DNV GL Certified + ISO 9001",
+          "Unverified / Local Only"
+        ]
       ]
     },
     "faqs": [

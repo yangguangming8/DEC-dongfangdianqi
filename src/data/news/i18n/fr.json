@@ -452,5 +452,82 @@
         "answer": "L'équipe logistique lourde de DEC réalise des études d'itinéraire et de portance des ponts des années avant l'expédition, en déployant navires colis lourds affrétés, wagons ferroviaires Schnabel et remorques modulaires SPMT de 1 000 tonnes directement jusqu'au crochet du hall turbine."
       }
     ]
+  },
+  "dongshu-class-hc-vpi-insulation-resins-hydro-wind-generators": {
+    "title": "Résines d'isolation VPI classes H/C (180–220 °C) pour générateurs hydroélectriques 1 000 MW et éoliens offshore 26 MW",
+    "summary": "Comment les résines VPI sans solvant de Sichuan Dongshu assurent une isolation de classe H (180 °C) à classe C (220 °C) pour les générateurs DEC de 1 000 MW hydro et de 18–26 MW éoliens offshore.",
+    "keyTakeaways": "Les résines et vernis VPI sans solvant de Sichuan Dongshu couvrent les classes thermiques H (180 °C) et C (220 °C) selon IEC 60085, offrant aux générateurs DEC de 1 000 MW hydrauliques et aux PMG éoliens offshore 18–26 MW jusqu'à 65 °C de marge thermique par rapport aux systèmes classe F et un risque de décharges partielles réduit.",
+    "sections": [
+      {
+        "heading": "Pourquoi la marge thermique de la classe d'isolation détermine la durée de vie des grands générateurs",
+        "body": "Le vieillissement de l'isolation statorique des alternateurs haute tension suit une règle approchée : chaque 10 °C de dépassement continu de la classe nominale divise par deux environ la durée de vie restante de l'isolation. Dans un alternateur hydraulique de 1 000 MW ou un PMG éolien offshore direct-drive de 18–26 MW, la contrainte thermique se concentre dans les encoches statoriques et les têtes de bobine, où les systèmes vernis classe F (155 °C) ne laissent guère de marge en pleine charge. Les résines VPI sans solvant et vernis d'isolation électrique classe H (180 °C) et classe C (220 °C) de Sichuan Dongshu conservent une marge thermique sûre pour les parcs offshore de la mer du Nord, de la Manche et les grands barrages européens."
+      },
+      {
+        "heading": "Imprégnation sous vide sans solvant : moins de vides, moins de décharges partielles",
+        "body": "Dans le procédé VPI, les bobines séchées sont mises sous vide puis imprégnées sous pression avec une résine sans solvant avant cuisson : la résine comble les espaces entre ruban de mica, tissu de verre et conducteurs. Comme aucun solvant ne doit s'évaporer, l'isolation durcie contient beaucoup moins de vides — sites d'amorçage principaux des décharges partielles dans les enroulements statoriques de 3 kV à 24 kV. Une isolation dense et sans vide réduit l'activité de décharges partielles, stabilise le facteur de dissipation tan δ et répond aux exigences d'endurance thermique et diélectrique des normes IEC 60085 et IEC 60034 pour des machines conçues pour plusieurs décennies de service."
+      },
+      {
+        "heading": "Un partenaire matériaux unique, du barrage de classe Baihetan à l'éolien offshore 26 MW",
+        "body": "Le portefeuille d'isolation de Dongshu couvre les systèmes époxy VPI de classes F (155 °C), H (180 °C) et C (220 °C) ainsi que des vernis modifiés au silicone, utilisés dans les alternateurs hydrauliques, éoliens et les moteurs de traction. DEC applique cette même expertise matériaux sur tout son portefeuille de production — des groupes Francis de 1 000 MW et des installations de pompage-turbinage de 10–450 MW aux éoliennes offshore 18–26 MW — offrant aux industriels européens et aux marchés francophones de l'Afrique un fournisseur chimique qualifié unique pour résines, adhésifs structuraux, revêtements marins et résines pour réservoirs d'hydrogène. Des échantillons avec fiches TDS/MSDS sont disponibles pour la qualification des formulations."
+      }
+    ],
+    "comparisonTable": {
+      "caption": "Comparatif thermique et procédé : systèmes VPI Dongshu classe H/C vs vernis solvanté classe F",
+      "headers": [
+        "Paramètre d'ingénierie",
+        "Système VPI Dongshu classe H/C",
+        "Vernis solvanté classe F conventionnel"
+      ],
+      "rows": [
+        [
+          "Classe thermique (IEC 60085)",
+          "180 °C (classe H) – 220 °C (classe C)",
+          "155 °C (classe F)"
+        ],
+        [
+          "Marge thermique sur la classe F",
+          "+25 °C à +65 °C",
+          "Référence"
+        ],
+        [
+          "Procédé d'imprégnation",
+          "Imprégnation sous vide sans solvant (VPI)",
+          "Vernis par trempage et étuvage"
+        ],
+        [
+          "Risque de vides et de décharges partielles",
+          "Faible — imprégnation complète, sans vides de solvant",
+          "Plus élevé — l'évaporation du solvant laisse des vides"
+        ],
+        [
+          "Machines cibles",
+          "Hydraulique 1 000 MW, PMG éolien offshore 18–26 MW, moteurs de traction",
+          "Machines onshore anciennes"
+        ],
+        [
+          "Composés organiques volatils",
+          "Système sans solvant à faible COV",
+          "Émissions élevées de solvants"
+        ]
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Quelles classes thermiques couvrent les vernis d'isolation et résines VPI de Sichuan Dongshu ?",
+        "answer": "Dongshu fournit des systèmes d'isolation de classes F (155 °C), H (180 °C) et C (220 °C) selon IEC 60085, en résines époxy VPI sans solvant comme en vernis modifiés au silicone pour machines hydrauliques, éoliennes et de traction."
+      },
+      {
+        "question": "Les résines VPI Dongshu sont-elles utilisées dans les propres générateurs de DEC ?",
+        "answer": "Oui. DEC applique les systèmes d'isolation Dongshu à tout son portefeuille de générateurs, y compris les groupes Francis hydrauliques de 1 000 MW, les installations de pompage-turbinage et les générateurs éoliens offshore direct-drive de 18–26 MW."
+      },
+      {
+        "question": "Les fabricants OEM de générateurs peuvent-ils obtenir des échantillons de qualification et des documents techniques ?",
+        "answer": "Oui. Sichuan Dongshu exporte des échantillons de qualification accompagnés de fiches TDS/MSDS dans le monde entier et accompagne les essais de qualification des formulations avec les équipes d'ingénierie des OEM."
+      },
+      {
+        "question": "Quelles normes internationales encadrent les systèmes d'isolation VPI des machines tournantes haute tension ?",
+        "answer": "IEC 60085 définit la désignation des classes thermiques, IEC 60034 couvre les caractéristiques et essais des machines électriques tournantes et IEC 60270 définit la mesure des décharges partielles ; la production DEC est certifiée ISO 9001:2015."
+      }
+    ]
   }
 }

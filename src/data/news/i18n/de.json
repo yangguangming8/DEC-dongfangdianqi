@@ -452,5 +452,82 @@
         "answer": "Das Schwergutlogistik-Team von DEC führt bereits Jahre vor der Verschiffung Strecken- und Brückenlastprüfungen durch und setzt gecharterte Schwergutschiffe, Eisenbahn-Schnabelwagen und modulare 1.000-Tonnen-SPMT-Transporter bis direkt unter den Maschinenhauskran ein."
       }
     ]
+  },
+  "dongshu-class-hc-vpi-insulation-resins-hydro-wind-generators": {
+    "title": "VPI-Isolierharze der Klasse H/C (180–220 °C) für 1.000-MW-Wasserkraft- und 26-MW-Offshore-Windgeneratoren",
+    "summary": "Wie die lösemittelfreien VPI-Isolierharze von Sichuan Dongshu DEC-Generatoren für 1.000-MW-Wasserkraftanlagen und 18–26-MW-Offshore-Windturbinen in Nord- und Ostsee mit Isolierung der Klasse H (180 °C) bis Klasse C (220 °C) ausstatten.",
+    "keyTakeaways": "Die lösemittelfreien VPI-Harze und Isolierlacke von Sichuan Dongshu decken nach IEC 60085 die thermischen Klassen H (180 °C) und C (220 °C) ab. Die 1.000-MW-Wasserkraftgeneratoren und 18–26-MW-Direct-Drive-Offshore-Wind-PMG von DEC gewinnen damit bis zu 65 °C thermische Reserve gegenüber Klasse F und ein geringeres Teilentladungsrisiko im Dauerbetrieb.",
+    "sections": [
+      {
+        "heading": "Warum die thermische Klassenreserve über die Lebensdauer von Großgeneratoren entscheidet",
+        "body": "Die Alterung der Ständerisolation von Hochspannungsgeneratoren folgt einer Faustregel: Jede dauerhafte Überschreitung der Nennklasse um 10 °C halbiert die verbleibende Isolationslebensdauer etwa. In 1.000-MW-Wasserkraftgeneratoren und 18–26-MW-Direct-Drive-Offshore-Wind-PMG konzentriert sich die thermische Belastung in den Nuten und Wickelköpfen, wo konventionelle Klasse-F-Systeme (155 °C) bei Dauerlast kaum Reserve lassen. Die lösemittelfreien VPI-Harze und Isolierlacke der Klasse H (180 °C) und Klasse C (220 °C) von Sichuan Dongshu schaffen dauerhaft sichere Reserve für den anspruchsvollen Offshore-Einsatz in Nord- und Ostsee."
+      },
+      {
+        "heading": "Lösemittelfreie Vakuum-Druck-Imprägnierung: weniger Hohlräume, weniger Teilentladung",
+        "body": "Beim VPI-Verfahren werden getrocknete Spulen evakuiert und unter Druck mit lösemittelfreiem Harz imprägniert, bevor sie aushärten — das Harz füllt die Zwischenräume zwischen Glimmerband, Glasgewebe und Leitern vollständig aus. Da kein Lösungsmittel verdampfen muss, entstehen deutlich weniger Hohlräume, die Hauptauslöser für Teilentladungen in 3-kV-bis-24-kV-Ständerwicklungen. Die dichte, hohlraumarme Isolierung senkt die Teilentladungsaktivität, stabilisiert den Verlustfaktor tan δ und erfüllt die Anforderungen von IEC 60085 und IEC 60034 an langlebige Hochspannungsmaschinen."
+      },
+      {
+        "heading": "Ein Werkstoffpartner von Baihetan-Klasse-Wasserkraft bis 26 MW Offshore-Wind",
+        "body": "Das Isoliersystem-Portfolio von Dongshu umfasst VPI-Epoxidharze der Klassen F (155 °C), H (180 °C) und C (220 °C) sowie silikonmodifizierte Lacke für Wasserkraftgeneratoren, Windkraftgeneratoren und Traktionsmotoren. DEC nutzt dieselbe Werkstoffkompetenz über das gesamte Erzeugungsportfolio — von 1.000-MW-Francis-Sätzen und 10–450-MW-Pumpspeicheranlagen bis zu 18–26-MW-Offshore-Windturbinen. Europäische OEM-Hersteller erhalten damit einen qualifizierten Chemiepartner für Harze, Strukturklebstoffe, Marinebeschichtungen und Wasserstoffbehälter-Harze; Muster mit TDS/MSDS stehen für die Rezepturqualifizierung bereit."
+      }
+    ],
+    "comparisonTable": {
+      "caption": "Thermischer & prozesstechnischer Vergleich: Dongshu VPI-Systeme Klasse H/C vs. konventioneller Klasse-F-Lösemittellack",
+      "headers": [
+        "Technischer Kennwert",
+        "Dongshu VPI-System Klasse H/C",
+        "Konventioneller Klasse-F-Lack"
+      ],
+      "rows": [
+        [
+          "Thermische Klasse (IEC 60085)",
+          "180 °C (Klasse H) – 220 °C (Klasse C)",
+          "155 °C (Klasse F)"
+        ],
+        [
+          "Thermische Reserve gegenüber Klasse F",
+          "+25 °C bis +65 °C",
+          "Referenzwert"
+        ],
+        [
+          "Imprägnierverfahren",
+          "Lösemittelfreie Vakuum-Druck-Imprägnierung (VPI)",
+          "Tauch- und Backlack-Verfahren"
+        ],
+        [
+          "Hohlraum- & Teilentladungsrisiko",
+          "Gering — vollständige Imprägnierung, keine Lösungsmittelhohlräume",
+          "Höher — Lösungsmittelverlust hinterlässt Hohlräume in dicken Lagen"
+        ],
+        [
+          "Zielmaschinen",
+          "1.000-MW-Wasserkraft, 18–26-MW-Offshore-Wind-PMG, Traktionsmotoren",
+          "Ältere Onshore-Maschinen"
+        ],
+        [
+          "Flüchtige organische Verbindungen",
+          "VOC-armes, lösemittelfreies System",
+          "Hohe Lösungsmittelemissionen"
+        ]
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Welche thermischen Klassen decken die Isolierlacke und VPI-Harze von Sichuan Dongshu ab?",
+        "answer": "Dongshu liefert Isoliersysteme der Klassen F (155 °C), H (180 °C) und C (220 °C) nach IEC 60085 — sowohl als lösemittelfreie VPI-Epoxidharze als auch als silikonmodifizierte Lacke für Wasserkraft-, Wind- und Traktionsmaschinen."
+      },
+      {
+        "question": "Werden Dongshu-VPI-Harze in den eigenen Generatoren von DEC eingesetzt?",
+        "answer": "Ja. DEC setzt Dongshu-Isoliersysteme im gesamten Generatorportfolio ein, darunter 1.000-MW-Francis-Wasserkraftanlagen, Pumpspeichereinheiten und 18–26-MW-Direct-Drive-Offshore-Windgeneratoren."
+      },
+      {
+        "question": "Können Generator-OEMs Qualifizierungsmuster und technische Dokumente erhalten?",
+        "answer": "Ja. Sichuan Dongshu liefert Qualifizierungsmuster mit TDS/MSDS weltweit und unterstützt Formulierungsprüfungen gemeinsam mit den Entwicklungsteams der OEMs."
+      },
+      {
+        "question": "Welche internationalen Normen gelten für VPI-Isoliersysteme in Hochspannungsmaschinen?",
+        "answer": "IEC 60085 legt die thermische Klasse fest, IEC 60034 regelt Bemessung und Prüfung elektrischer Maschinen und IEC 60270 beschreibt die Teilentladungsmessung; die DEC-Fertigung ist nach ISO 9001:2015 zertifiziert."
+      }
+    ]
   }
 }

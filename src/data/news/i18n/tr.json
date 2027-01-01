@@ -452,5 +452,82 @@
         "answer": "DEC’in ağır ekipman lojistik ekibi, sevkiyattan yıllar önce güzergah ve köprü yük etütleri gerçekleştirerek kiralık ağır yük gemileri, özel demiryolu vagonları ve 1.000 tonluk modüler SPMT treylerlerle doğrudan türbin binası vincine teslimat yapar."
       }
     ]
+  },
+  "dongshu-class-hc-vpi-insulation-resins-hydro-wind-generators": {
+    "title": "Sınıf H/C VPI Yalıtım Reçineleri (180–220 °C): 1.000 MW Hidro ve 26 MW Açık Deniz Rüzgâr Jeneratörleri İçin",
+    "summary": "Sichuan Dongshu'nun solventsiz VPI yalıtım reçineleri, DEC'in 1.000 MW hidroelektrik ve 18–26 MW açık deniz rüzgâr jeneratörlerine Sınıf H (180 °C) ile Sınıf C (220 °C) yalıtım sağlıyor.",
+    "keyTakeaways": "Sichuan Dongshu'nun solventsiz VPI yalıtım reçineleri ve vernikleri, IEC 60085'e göre Sınıf H (180 °C) ve Sınıf C (220 °C) termal sınıflarını kapsar. DEC'in 1.000 MW hidroelektrik jeneratörleri ve 18–26 MW açık deniz rüzgâr PMG'leri, Sınıf F sistemlere kıyasla 65 °C'ye kadar termal marj ve daha düşük kısmi deşarj riski kazanır.",
+    "sections": [
+      {
+        "heading": "Termal sınıf marjı büyük jeneratörlerin ömrünü neden belirler?",
+        "body": "Yüksek gerilimli jeneratör stator yalıtımının yaşlanması yaklaşık bir kural izler: nominal termal sınıfın 10 °C üzerinde sürekli çalışmak, kalan yalıtım ömrünü yaklaşık yarıya indirir. 1.000 MW'lık bir hidroelektrik jeneratörde veya 18–26 MW'lık direkt tahrikli açık deniz rüzgâr PMG'sinde termal gerilme stator oluklarında ve bobin başlarında yoğunlaşır; geleneksel Sınıf F (155 °C) vernik sistemleri tam yükte neredeyse hiç marj bırakmaz. Sichuan Dongshu'nun solventsiz VPI reçineleri ile Sınıf H (180 °C) ve Sınıf C (220 °C) yalıtım vernikleri, özellikle Türkiye'nin Avrasya rüzgâr kanadı üretim üssü ve bölgesel enerji pazarına tedarik edilen makinelerde güvenli termal marj sağlar."
+      },
+      {
+        "heading": "Solventsiz vakum basınç emdirme: daha az boşluk, daha az kısmi deşarj",
+        "body": "VPI sürecinde kurutulmuş bobinler vakumlanır ve kürlenmeden önce solventsiz reçine ile basınç altında emdirilir; reçine mika bant, cam elyaf ve iletkenler arasındaki boşlukları tamamen doldurur. Buharlaşacak solvent olmadığından kürlenmiş yalıtımda çok daha az boşluk kalır — 3 kV–24 kV stator sargılarında kısmi deşarjın (PD) ana başlangıç noktaları. Yoğun ve boşluksuz yalıtım, kısmi deşarj aktivitesini azaltır, tan δ kayıp faktörünü stabilize eder ve onlarca yıl servis için tasarlanan makinelerde IEC 60085 ile IEC 60034'ün termal ve dielektrik dayanım gereksinimlerini karşılar."
+      },
+      {
+        "heading": "Baihetan sınıfı hidroelektrikten 26 MW açık deniz rüzgârına tek malzeme ortağı",
+        "body": "Dongshu'nun yalıtım portföyü, hidroelektrik jeneratörler, rüzgâr türbini jeneratörleri ve çekiş motorlarında kullanılan Sınıf F (155 °C), Sınıf H (180 °C) ve Sınıf C (220 °C) VPI epoksi sistemleri ile silikon modifiyeli vernikleri kapsar. DEC, aynı malzeme mühendisliğini tüm üretim portföyünde uygular — 1.000 MW sınıfı Francis üniteleri ve 10–450 MW pompaj depolamalı santrallerden 18–26 MW açık deniz rüzgâr türbinlerine kadar. OEM üreticileri; reçineler, yapısal yapıştırıcılar, deniz boyları ve hidrojen tankı reçineleri için tek bir kalifiye kimya tedarikçisine sahip olur. TDS/MSDS paketli numuneler formülasyon kalifikasyonu için sunulmaktadır."
+      }
+    ],
+    "comparisonTable": {
+      "caption": "Termal ve süreç karşılaştırması: Dongshu Sınıf H/C VPI sistemleri vs geleneksel Sınıf F solventli vernik",
+      "headers": [
+        "Mühendislik Parametresi",
+        "Dongshu Sınıf H/C VPI Sistemi",
+        "Geleneksel Sınıf F Solventli Vernik"
+      ],
+      "rows": [
+        [
+          "Termal Sınıf (IEC 60085)",
+          "180 °C (Sınıf H) – 220 °C (Sınıf C)",
+          "155 °C (Sınıf F)"
+        ],
+        [
+          "Sınıf F Üzerindeki Termal Marj",
+          "+25 °C ila +65 °C",
+          "Referans"
+        ],
+        [
+          "Emdirme Süreci",
+          "Solventsiz vakum basınç emdirme (VPI)",
+          "Daldırma ve pişirme vernik yöntemi"
+        ],
+        [
+          "Boşluk ve Kısmi Deşarj Riski",
+          "Düşük — tam emdirme, solvent buharı kaynaklı boşluk yok",
+          "Daha yüksek — solvent kaybı kalın kesitlerde boşluk bırakır"
+        ],
+        [
+          "Hedef Makineler",
+          "1.000 MW hidroelektrik, 18–26 MW açık deniz rüzgâr PMG, çekiş motorları",
+          "Eski karasal makineler"
+        ],
+        [
+          "Uçucu Organik Bileşikler",
+          "Düşük VOC'li solventsiz sistem",
+          "Yüksek solvent emisyonu"
+        ]
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Sichuan Dongshu yalıtım vernikleri ve VPI reçineleri hangi termal sınıfları kapsar?",
+        "answer": "Dongshu, IEC 60085'e göre Sınıf F (155 °C), Sınıf H (180 °C) ve Sınıf C (220 °C) yalıtım sistemlerini solventsiz VPI epoksi reçineleri ve silikon modifiyeli vernik formatlarında hidroelektrik, rüzgâr ve çekiş makineleri için sunar."
+      },
+      {
+        "question": "Dongshu VPI reçineleri DEC'in kendi jeneratörlerinde kullanılıyor mu?",
+        "answer": "Evet. DEC, Dongshu yalıtım sistemlerini 1.000 MW sınıfı Francis hidroelektrik üniteler, pompaj depolamalı üniteler ve 18–26 MW direkt tahrikli açık deniz rüzgâr jeneratörleri dahil tüm jeneratör portföyünde uygular."
+      },
+      {
+        "question": "Jeneratör OEM üreticileri kalifikasyon numuneleri ve teknik dokümanları temin edebilir mi?",
+        "answer": "Evet. Sichuan Dongshu, TDS/MSDS paketli kalifikasyon numunelerini dünya geneline ihraç eder ve OEM mühendislik ekipleriyle birlikte formülasyon kalifikasyon testlerini destekler."
+      },
+      {
+        "question": "Yüksek gerilimli döner makinelerde VPI yalıtım sistemleri hangi uluslararası standartlara tabidir?",
+        "answer": "IEC 60085 termal sınıf tanımlamasını, IEC 60034 döner elektrik makinelerinin anma değerleri ve testlerini, IEC 60270 ise kısmi deşarj ölçümünü tanımlar; DEC üretimi ISO 9001:2015 sertifikalıdır."
+      }
+    ]
   }
 }

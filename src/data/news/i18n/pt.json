@@ -452,5 +452,82 @@
         "answer": "A equipe de logística pesada da DEC realiza levantamentos de rotas e capacidade de pontes anos antes do embarque, mobilizando navios heavy-lift afretados, vagões ferroviários schnabel e carretas modulares SPMT de 1.000 toneladas diretamente até o gancho da casa de força."
       }
     ]
+  },
+  "dongshu-class-hc-vpi-insulation-resins-hydro-wind-generators": {
+    "title": "Resinas de isolamento VPI Classe H/C (180–220 °C) para geradores hidrelétricos de 1.000 MW e eólicos offshore de 26 MW",
+    "summary": "Como as resinas VPI sem solvente da Sichuan Dongshu entregam isolamento Classe H (180 °C) a Classe C (220 °C) para os geradores DEC de 1.000 MW hidrelétricos e eólicos offshore de 18–26 MW.",
+    "keyTakeaways": "As resinas e vernizes VPI sem solvente da Sichuan Dongshu cobrem as classes térmicas H (180 °C) e C (220 °C) conforme a IEC 60085, dando aos geradores hidrelétricos de 1.000 MW e aos PMGs eólicos offshore de 18–26 MW da DEC até 65 °C de folga térmica sobre sistemas Classe F e menor risco de descargas parciais.",
+    "sections": [
+      {
+        "heading": "Por que a folga da classe térmica decide a vida útil de geradores de grande porte",
+        "body": "O envelhecimento do isolamento do estator em geradores de alta tensão segue uma regra aproximada: cada 10 °C de operação contínua acima da classe térmica nominal reduz pela metade a vida útil restante do isolamento. Em um gerador hidrelétrico de 1.000 MW ou em um PMG eólico offshore direct-drive de 18–26 MW, o estresse térmico concentra-se nas ranhuras do estator e nas cabeças de bobina, onde sistemas convencionais a verniz Classe F (155 °C) deixam pouca margem em plena carga. As resinas VPI sem solvente e vernizes de isolamento elétrico Classe H (180 °C) e Classe C (220 °C) da Sichuan Dongshu preservam folga térmica segura para a operação em parques eólicos offshore no Brasil e em grandes hidrelétricas da América Latina."
+      },
+      {
+        "heading": "Impregnação a vácuo sem solvente: menos vazios, menos descargas parciais",
+        "body": "No processo VPI, as bobinas secas são evacuadas e impregnadas sob pressão com resina sem solvente antes da cura, de modo que a resina preenche totalmente os espaços entre fita de mica, tecido de vidro e condutores. Como nenhum solvente precisa evaporar, o isolamento curado contém muito menos vazios — principais pontos de iniciação de descargas parciais em enrolamentos estatóricos de 3 kV a 24 kV. Um isolamento denso e sem vazios reduz a atividade de descargas parciais, estabiliza o fator de dissipação tan δ e atende aos requisitos de resistência térmica e dielétrica das normas IEC 60085 e IEC 60034 para máquinas projetadas para décadas de operação."
+      },
+      {
+        "heading": "Um parceiro único de materiais, da hidrelétrica classe Baihetan à eólica offshore de 26 MW",
+        "body": "O portfólio de isolamento da Dongshu abrange sistemas epóxi VPI das classes F (155 °C), H (180 °C) e C (220 °C) e vernizes modificados com silicone empregados em geradores hidrelétricos, geradores eólicos e motores de tração. A DEC aplica a mesma engenharia de materiais em todo o seu portfólio de geração — de unidades Francis de 1.000 MW e usinas reversíveis de 10–450 MW a turbinas eólicas offshore de 18–26 MW — oferecendo aos fabricantes OEM um fornecedor químico qualificado para resinas, adesivos estruturais, revestimentos marítimos e resinas para vasos de hidrogênio. Amostras de qualificação com TDS/MSDS estão disponíveis para testes de formulação."
+      }
+    ],
+    "comparisonTable": {
+      "caption": "Comparativo térmico e de processo: sistemas VPI Dongshu Classe H/C vs verniz a solvente Classe F",
+      "headers": [
+        "Parâmetro de engenharia",
+        "Sistema VPI Dongshu Classe H/C",
+        "Verniz a solvente Classe F convencional"
+      ],
+      "rows": [
+        [
+          "Classe térmica (IEC 60085)",
+          "180 °C (Classe H) – 220 °C (Classe C)",
+          "155 °C (Classe F)"
+        ],
+        [
+          "Folga térmica sobre a Classe F",
+          "+25 °C a +65 °C",
+          "Referência"
+        ],
+        [
+          "Processo de impregnação",
+          "Impregnação a vácuo sem solvente (VPI)",
+          "Verniz por imersão e estufa"
+        ],
+        [
+          "Risco de vazios e descargas parciais",
+          "Baixo — impregnação completa, sem vazios de solvente",
+          "Maior — a evaporação do solvente deixa vazios"
+        ],
+        [
+          "Máquinas-alvo",
+          "Hidrelétrica 1.000 MW, PMG eólico offshore 18–26 MW, motores de tração",
+          "Máquinas onshore antigas"
+        ],
+        [
+          "Compostos orgânicos voláteis",
+          "Sistema sem solvente de baixo COV",
+          "Altas emissões de solventes"
+        ]
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Quais classes térmicas os vernizes de isolamento e resinas VPI da Sichuan Dongshu cobrem?",
+        "answer": "A Dongshu fornece sistemas de isolamento das classes F (155 °C), H (180 °C) e C (220 °C) conforme a IEC 60085, tanto em resinas epóxi VPI sem solvente quanto em vernizes modificados com silicone para máquinas hidrelétricas, eólicas e de tração."
+      },
+      {
+        "question": "As resinas VPI Dongshu são utilizadas nos próprios geradores da DEC?",
+        "answer": "Sim. A DEC aplica os sistemas de isolamento Dongshu em todo o seu portfólio de geradores, incluindo unidades Francis hidrelétricas de 1.000 MW, usinas reversíveis e geradores eólicos offshore direct-drive de 18–26 MW."
+      },
+      {
+        "question": "Fabricantes OEM de geradores podem obter amostras de qualificação e documentos técnicos?",
+        "answer": "Sim. A Sichuan Dongshu exporta amostras de qualificação com fichas TDS/MSDS para todo o mundo e apoia testes de qualificação de formulações junto às equipes de engenharia dos OEMs."
+      },
+      {
+        "question": "Quais normas internacionais regem os sistemas de isolamento VPI para máquinas rotativas de alta tensão?",
+        "answer": "A IEC 60085 define a designação das classes térmicas, a IEC 60034 cobre especificações e ensaios de máquinas elétricas rotativas e a IEC 60270 define a medição de descargas parciais; a produção da DEC é certificada pela ISO 9001:2015."
+      }
+    ]
   }
 }
