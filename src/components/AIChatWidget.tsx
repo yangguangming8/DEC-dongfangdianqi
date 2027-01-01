@@ -18,9 +18,7 @@ export default function AIChatWidget() {
   const [input, setInput] = useState('');
   const [isLoading, setIsLoading] = useState(false);
 
-  const messagesRef = useRef<HTMLDivElement>(null);
-  const [keyboard, setKeyboard] = useState<{ gap: number; visibleHeight: number } | null>(null);
-
+  const messagesEndRef = useRef<HTMLDivElement>(null);
   const sessionId = useRef<string>(
     typeof crypto !== 'undefined' && crypto.randomUUID
       ? crypto.randomUUID()
@@ -32,29 +30,10 @@ export default function AIChatWidget() {
   }, [loc.chat.welcome]);
 
   useEffect(() => {
-    if (isOpen && messagesRef.current) {
-      const el = messagesRef.current;
-      el.scrollTo({ top: el.scrollHeight, behavior: 'smooth' });
+    if (isOpen) {
+      messagesEndRef.current?.scrollIntoView({ behavior: 'smooth' });
     }
   }, [messages, isOpen]);
-
-  // Mobile: lift the panel above the on-screen keyboard (iOS/Android visual viewport)
-  useEffect(() => {
-    const vv = (window as any).visualViewport;
-    if (!vv) return;
-    const update = () => {
-      const gap = Math.max(0, window.innerHeight - vv.height - vv.offsetTop);
-      // Ignore small differences (URL bar show/hide); only react to a real keyboard
-      setKeyboard(gap > 100 ? { gap, visibleHeight: vv.height } : null);
-    };
-    vv.addEventListener('resize', update);
-    vv.addEventListener('scroll', update);
-    update();
-    return () => {
-      vv.removeEventListener('resize', update);
-      vv.removeEventListener('scroll', update);
-    };
-  }, []);
 
   const handleSend = async () => {
     if (!input.trim()) return;
@@ -115,15 +94,9 @@ export default function AIChatWidget() {
   };
 
   return (
-    <div
-      className="fixed bottom-4 ltr:right-4 rtl:left-4 sm:bottom-6 sm:ltr:right-6 sm:rtl:left-6 z-40 flex flex-col ltr:items-end rtl:items-start font-sans max-w-[calc(100vw-2rem)]"
-      style={keyboard ? { bottom: keyboard.gap + 12 } : undefined}
-    >
+    <div className="fixed bottom-6 ltr:right-6 rtl:left-6 z-40 flex flex-col ltr:items-end rtl:items-start font-sans">
       {isOpen && (
-        <div
-          className="w-[calc(100vw-2rem)] sm:w-96 mb-3 bg-white border border-slate-200 shadow-2xl flex flex-col overflow-hidden h-[480px] max-h-[calc(100dvh-7rem)]"
-          style={keyboard ? { maxHeight: `calc(${keyboard.visibleHeight}px - 5rem)` } : undefined}
-        >
+        <div className="w-80 sm:w-96 mb-3 bg-white border border-slate-200 shadow-2xl flex flex-col overflow-hidden h-[480px] max-h-[78vh]">
           <div className="bg-[#002F6C] text-white px-4 py-3.5 flex justify-between items-center border-b border-white/10">
             <div className="flex items-center gap-2.5">
               <div className="w-7 h-7 bg-[#004EA2] flex items-center justify-center text-white">
@@ -144,7 +117,7 @@ export default function AIChatWidget() {
             </button>
           </div>
 
-          <div ref={messagesRef} className="flex-1 overflow-y-auto overscroll-contain p-4 bg-[#F4F7FA] flex flex-col gap-3.5">
+          <div className="flex-1 overflow-y-auto p-4 bg-[#F4F7FA] flex flex-col gap-3.5">
             {messages.map((msg) => (
               <div
                 key={msg.id}
@@ -163,7 +136,7 @@ export default function AIChatWidget() {
                 </div>
                 <div
                   className={cn(
-                    'px-3.5 py-2.5 text-sm leading-relaxed',
+                    'px-3.5 py-2.5 text-xs sm:text-sm leading-relaxed',
                     msg.role === 'user'
                       ? 'bg-[#004EA2] text-white'
                       : 'bg-white border border-slate-200 text-slate-700'
@@ -185,6 +158,7 @@ export default function AIChatWidget() {
                 </div>
               </div>
             )}
+            <div ref={messagesEndRef} />
           </div>
 
           <div className="p-3 bg-white border-t border-slate-200 flex gap-2">
@@ -194,7 +168,7 @@ export default function AIChatWidget() {
               onChange={(e) => setInput(e.target.value)}
               onKeyDown={(e) => e.key === 'Enter' && handleSend()}
               placeholder={loc.chat.placeholder}
-              className="flex-1 min-w-0 border border-slate-300 px-3 py-2 text-base text-slate-900 focus:outline-none focus:border-[#004EA2]"
+              className="flex-1 border border-slate-300 px-3 py-2 text-sm text-slate-900 focus:outline-none focus:border-[#004EA2]"
             />
             <button
               type="button"
